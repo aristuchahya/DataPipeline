@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: config-sc-stamet-bmkg
+data:   
+  config.ini: |
+    [postgresql]
+    username = aioperator
+    password = cvA5zSp2ouqhvZY
+    dbname = kementan
+    host = 192.168.24.54
+
+    [kafka]
+    topic = sc-stamet-riau-bmkg
+    boostrap_servers = kafka01.prod.bt:9092,kafka02.prod.bt:9092,kafka03.prod.bt:9092,kafka04.prod.bt:9092
+
+    [beanstalk]
+    host = 10.12.123.9
+    port = 11300
+
+
+    [MongoDB]
+    mongoo_uri = mongodb://sniff:5n1ff%2540m0ng90@192.168.20.191:27017/?authSource=scrapper-engineer
+    database = scrapper-engineer
+
+    [RabbitMQ]
+    host= 192.168.20.105
+    port= 5672
+    user= dev
+    password= rahasia2020
+    vHost= /dev

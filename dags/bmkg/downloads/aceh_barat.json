@@ -1,0 +1,2940 @@
+{
+    "tahun": 2025,
+    "provinsi": "Aceh",
+    "pemda": "Kab. Aceh Barat",
+    "rincian": [
+        {
+            "uraian": "I. DANA DESA",
+            "sub_uraian": null,
+            "jumlah_desa": "321",
+            "alokasi": "226.338.041"
+        },
+        {
+            "uraian": "I. DANA DESA",
+            "sub_uraian": "1. Alokasi Dasar (AD)",
+            "jumlah_desa": "321",
+            "alokasi": "161.315.953"
+        },
+        {
+            "uraian": "I. DANA DESA",
+            "sub_uraian": "2. Alokasi Afirmasi (AA)",
+            "jumlah_desa": "24",
+            "alokasi": "2.743.303"
+        },
+        {
+            "uraian": "I. DANA DESA",
+            "sub_uraian": "3. Alokasi Kinerja (AK)",
+            "jumlah_desa": "49",
+            "alokasi": "10.133.592"
+        },
+        {
+            "uraian": "I. DANA DESA",
+            "sub_uraian": "4. Alokasi Formula (AF)",
+            "jumlah_desa": "321",
+            "alokasi": "52.145.193"
+        },
+        {
+            "uraian": "II. INSENTIF DESA",
+            "sub_uraian": null,
+            "jumlah_desa": "-",
+            "alokasi": "-"
+        },
+        {
+            "uraian": "III. TOTAL I + II",
+            "sub_uraian": null,
+            "jumlah_desa": "321",
+            "alokasi": "226.338.041"
+        }
+    ],
+    "rincian_dana_desa": [
+        {
+            "no": "1",
+            "desa": "1105012001 - Suak Indrapuri",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "80.997",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "827.921"
+        },
+        {
+            "no": "2",
+            "desa": "1105012002 - Kampung Belakang",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "169.023",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "776.145"
+        },
+        {
+            "no": "3",
+            "desa": "1105012003 - Ujong Kalak",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "189.219",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.070.156"
+        },
+        {
+            "no": "4",
+            "desa": "1105012006 - Rundeng",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "249.612",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "923.741"
+        },
+        {
+            "no": "5",
+            "desa": "1105012007 - Drien Rampak",
+            "alokasi_dasar": "741.136",
+            "alokasi_formula": "265.650",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.213.594"
+        },
+        {
+            "no": "6",
+            "desa": "1105012008 - Pasir",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "130.638",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "603.747"
+        },
+        {
+            "no": "7",
+            "desa": "1105012009 - Pasar Aceh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "106.533",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "786.450"
+        },
+        {
+            "no": "8",
+            "desa": "1105012010 - Padang Seurahet",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "241.155",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "848.277"
+        },
+        {
+            "no": "9",
+            "desa": "1105012011 - Panggong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "133.584",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "880.508"
+        },
+        {
+            "no": "10",
+            "desa": "1105012012 - Seuneubok",
+            "alokasi_dasar": "741.136",
+            "alokasi_formula": "256.104",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.204.048"
+        },
+        {
+            "no": "11",
+            "desa": "1105012013 - Gampong Darat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "135.459",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "882.383"
+        },
+        {
+            "no": "12",
+            "desa": "1105012014 - Gampa",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "207.552",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "881.681"
+        },
+        {
+            "no": "13",
+            "desa": "1105012015 - Lapang",
+            "alokasi_dasar": "741.136",
+            "alokasi_formula": "278.871",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.226.815"
+        },
+        {
+            "no": "14",
+            "desa": "1105012016 - Blang Beurandang",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "240.945",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "915.074"
+        },
+        {
+            "no": "15",
+            "desa": "1105012017 - Suak Ribee",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "175.596",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.056.533"
+        },
+        {
+            "no": "16",
+            "desa": "1105012018 - Suak Raya",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "127.272",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "667.388"
+        },
+        {
+            "no": "17",
+            "desa": "1105012019 - Suak Nie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "137.433",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "610.542"
+        },
+        {
+            "no": "18",
+            "desa": "1105012020 - Leuhan",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "305.658",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.186.595"
+        },
+        {
+            "no": "19",
+            "desa": "1105012021 - Suak Sigadeng",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "121.908",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "868.832"
+        },
+        {
+            "no": "20",
+            "desa": "1105022001 - Keude Aron",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "109.125",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "649.241"
+        },
+        {
+            "no": "21",
+            "desa": "1105022002 - Kampong Mesjid",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "116.697",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "656.813"
+        },
+        {
+            "no": "22",
+            "desa": "1105012005 - Ujong Baroh",
+            "alokasi_dasar": "741.136",
+            "alokasi_formula": "259.545",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.207.489"
+        },
+        {
+            "no": "23",
+            "desa": "1105022005 - Alue Tampak",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "146.970",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "687.086"
+        },
+        {
+            "no": "24",
+            "desa": "1105022006 - Beureugang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "112.578",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "859.502"
+        },
+        {
+            "no": "25",
+            "desa": "1105022007 - Marek",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "144.063",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "617.172"
+        },
+        {
+            "no": "26",
+            "desa": "1105022008 - Pasi Jambu",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "112.209",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "652.325"
+        },
+        {
+            "no": "27",
+            "desa": "1105022009 - Meunasah Ara",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "126.621",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "599.730"
+        },
+        {
+            "no": "28",
+            "desa": "1105022010 - Meunasah Rayeuk",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "131.721",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "671.837"
+        },
+        {
+            "no": "29",
+            "desa": "1105022011 - Simpang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "174.804",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "647.913"
+        },
+        {
+            "no": "30",
+            "desa": "1105022012 - Peunia",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "167.427",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "707.543"
+        },
+        {
+            "no": "31",
+            "desa": "1105022013 - Tumpok Ladang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "144.465",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "684.581"
+        },
+        {
+            "no": "32",
+            "desa": "1105022014 - Pasi Teungoh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "169.554",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "916.478"
+        },
+        {
+            "no": "33",
+            "desa": "1105022015 - Putim",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "110.088",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "583.197"
+        },
+        {
+            "no": "34",
+            "desa": "1105022016 - Meunasah Rambot",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "94.812",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "567.921"
+        },
+        {
+            "no": "35",
+            "desa": "1105022017 - Pasi Jeumpa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "141.708",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "614.817"
+        },
+        {
+            "no": "36",
+            "desa": "1105022018 - Palimbungan",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "154.509",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "741.448"
+        },
+        {
+            "no": "37",
+            "desa": "1105022019 - Muko",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "180.720",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "653.829"
+        },
+        {
+            "no": "38",
+            "desa": "1105022020 - Meunasah Gantung",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "124.101",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "597.210"
+        },
+        {
+            "no": "39",
+            "desa": "1105022021 - Blang Geunang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "191.628",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "778.567"
+        },
+        {
+            "no": "40",
+            "desa": "1105022022 - Puuk",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "120.873",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "593.982"
+        },
+        {
+            "no": "41",
+            "desa": "1105022004 - Meunasah Buloh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "110.157",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "650.273"
+        },
+        {
+            "no": "42",
+            "desa": "1105022036 - Tanjong Meulaboh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.044",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.153"
+        },
+        {
+            "no": "43",
+            "desa": "1105022037 - Keude Tanjong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "68.733",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "608.849"
+        },
+        {
+            "no": "44",
+            "desa": "1105022038 - Pungkie",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "138.621",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "885.545"
+        },
+        {
+            "no": "45",
+            "desa": "1105022039 - Pucok Pungkie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.883",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.992"
+        },
+        {
+            "no": "46",
+            "desa": "1105022040 - Teladan",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "122.043",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "595.152"
+        },
+        {
+            "no": "47",
+            "desa": "1105022041 - Pasi Ara",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "125.235",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "598.344"
+        },
+        {
+            "no": "48",
+            "desa": "1105022042 - Meunuang Tanjong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "106.647",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "579.756"
+        },
+        {
+            "no": "49",
+            "desa": "1105022043 - Alue Lhee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "181.698",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "654.807"
+        },
+        {
+            "no": "50",
+            "desa": "1105022044 - Blang Dalam",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "149.556",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "622.665"
+        },
+        {
+            "no": "51",
+            "desa": "1105022045 - Teupin Panah",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "160.569",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "700.685"
+        },
+        {
+            "no": "52",
+            "desa": "1105022046 - Drien Caleue",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "166.209",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "753.148"
+        },
+        {
+            "no": "53",
+            "desa": "1105022047 - Alue Peudeung",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "143.739",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "683.855"
+        },
+        {
+            "no": "54",
+            "desa": "1105022048 - Pasi Meugat",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "176.607",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "649.716"
+        },
+        {
+            "no": "55",
+            "desa": "1105022049 - Babah Meulaboh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "133.362",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "606.471"
+        },
+        {
+            "no": "56",
+            "desa": "1105022050 - Pasi Kumbang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "128.601",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "668.717"
+        },
+        {
+            "no": "57",
+            "desa": "1105022051 - Padang Sikabu",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "115.158",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "722.280"
+        },
+        {
+            "no": "58",
+            "desa": "1105022052 - Sawang Teubei",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "103.926",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "850.850"
+        },
+        {
+            "no": "59",
+            "desa": "1105022053 - Alue Lhok",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "129.432",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "669.548"
+        },
+        {
+            "no": "60",
+            "desa": "1105022024 - Alue On",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "119.952",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "593.061"
+        },
+        {
+            "no": "61",
+            "desa": "1105032002 - Sakuy",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "145.314",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "618.423"
+        },
+        {
+            "no": "62",
+            "desa": "1105032003 - Kajeung",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "75.567",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "548.676"
+        },
+        {
+            "no": "63",
+            "desa": "1105032005 - Sarah Perlak",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "125.958",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "599.067"
+        },
+        {
+            "no": "64",
+            "desa": "1105032006 - Tutut",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "136.890",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "609.999"
+        },
+        {
+            "no": "65",
+            "desa": "1105032007 - Drien Sibak",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "231.486",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "704.595"
+        },
+        {
+            "no": "66",
+            "desa": "1105032008 - Tuwi Saya",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "161.493",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "634.602"
+        },
+        {
+            "no": "67",
+            "desa": "1105032009 - Lancong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "826.881",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "1.299.990"
+        },
+        {
+            "no": "68",
+            "desa": "1105032010 - Sipot",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "198.054",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "784.993"
+        },
+        {
+            "no": "69",
+            "desa": "1105032011 - Pungkie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "194.907",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "781.846"
+        },
+        {
+            "no": "70",
+            "desa": "1105032012 - Gunong Buloh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "177.570",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "650.679"
+        },
+        {
+            "no": "71",
+            "desa": "1105032013 - Ramitie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "175.833",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "648.942"
+        },
+        {
+            "no": "72",
+            "desa": "1105032014 - Lubok Beutong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "143.052",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "616.161"
+        },
+        {
+            "no": "73",
+            "desa": "1105032015 - Gleng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "130.641",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "603.750"
+        },
+        {
+            "no": "74",
+            "desa": "1105032016 - Tanoh Mirah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "260.301",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "733.410"
+        },
+        {
+            "no": "75",
+            "desa": "1105032017 - Gaseu",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "143.721",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "616.830"
+        },
+        {
+            "no": "76",
+            "desa": "1105032018 - Lueng Baro",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "197.607",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "603.709"
+        },
+        {
+            "no": "77",
+            "desa": "1105042001 - Kuala Bhee",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "72.921",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "613.037"
+        },
+        {
+            "no": "78",
+            "desa": "1105042002 - Pasi Lunak",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.337",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.446"
+        },
+        {
+            "no": "79",
+            "desa": "1105032001 - Tungkop",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "181.938",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "655.047"
+        },
+        {
+            "no": "80",
+            "desa": "1105042005 - Aron Baroh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "147.162",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "620.271"
+        },
+        {
+            "no": "81",
+            "desa": "1105042006 - Pasi Pandan",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "149.088",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "622.197"
+        },
+        {
+            "no": "82",
+            "desa": "1105042007 - Ranto Panyang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.371",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.480"
+        },
+        {
+            "no": "83",
+            "desa": "1105042008 - Geumpa Raya",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "159.036",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "632.145"
+        },
+        {
+            "no": "84",
+            "desa": "1105042009 - Padang Jawa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "122.115",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "595.224"
+        },
+        {
+            "no": "85",
+            "desa": "1105042010 - Ie Itam Tunong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "130.065",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "603.174"
+        },
+        {
+            "no": "86",
+            "desa": "1105042011 - Ie Itam Baroh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "129.975",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "603.084"
+        },
+        {
+            "no": "87",
+            "desa": "1105042012 - Tingkeum Panyang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "111.960",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "585.069"
+        },
+        {
+            "no": "88",
+            "desa": "1105042014 - Lueng Tanoh Tho",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "143.358",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "683.474"
+        },
+        {
+            "no": "89",
+            "desa": "1105042015 - Gunong Rambong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "175.128",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "762.067"
+        },
+        {
+            "no": "90",
+            "desa": "1105042016 - Drien Mangko",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "118.752",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "591.861"
+        },
+        {
+            "no": "91",
+            "desa": "1105042017 - Gunong Hampa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "162.627",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "635.736"
+        },
+        {
+            "no": "92",
+            "desa": "1105042018 - Lueng Jawa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "152.001",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "625.110"
+        },
+        {
+            "no": "93",
+            "desa": "1105042019 - Blang Mee",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "125.055",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "665.171"
+        },
+        {
+            "no": "94",
+            "desa": "1105042020 - Alue Blang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "164.100",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "637.209"
+        },
+        {
+            "no": "95",
+            "desa": "1105042021 - Paya Dua",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "152.229",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "692.345"
+        },
+        {
+            "no": "96",
+            "desa": "1105042022 - Paya Luah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "200.292",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "673.401"
+        },
+        {
+            "no": "97",
+            "desa": "1105042023 - Pasi Ara",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "144.729",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "617.838"
+        },
+        {
+            "no": "98",
+            "desa": "1105042004 - Aron Tunong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "143.088",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "616.197"
+        },
+        {
+            "no": "99",
+            "desa": "1105042026 - Keuleumbah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "101.118",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "574.227"
+        },
+        {
+            "no": "100",
+            "desa": "1105042027 - Jawa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.532",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.641"
+        },
+        {
+            "no": "101",
+            "desa": "1105042028 - Pulo Ie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "148.593",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "621.702"
+        },
+        {
+            "no": "102",
+            "desa": "1105042029 - Alue Panyang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "170.682",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "643.791"
+        },
+        {
+            "no": "103",
+            "desa": "1105042030 - Cot Keumude",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.176",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.285"
+        },
+        {
+            "no": "104",
+            "desa": "1105042031 - Seumantok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "115.287",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "588.396"
+        },
+        {
+            "no": "105",
+            "desa": "1105042032 - Cot Situah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "146.460",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "619.569"
+        },
+        {
+            "no": "106",
+            "desa": "1105042033 - Jawi",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.694",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.803"
+        },
+        {
+            "no": "107",
+            "desa": "1105042034 - Panton",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.668",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.777"
+        },
+        {
+            "no": "108",
+            "desa": "1105042035 - Pasi Birah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "147.780",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "620.889"
+        },
+        {
+            "no": "109",
+            "desa": "1105042036 - Alue Sundak",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "139.389",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "545.491"
+        },
+        {
+            "no": "110",
+            "desa": "1105042037 - Teumarom",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "171.105",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "758.044"
+        },
+        {
+            "no": "111",
+            "desa": "1105042038 - Cot Murong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "167.868",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "640.977"
+        },
+        {
+            "no": "112",
+            "desa": "1105042039 - Glee Siblah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.428",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.537"
+        },
+        {
+            "no": "113",
+            "desa": "1105042040 - Suak Trieng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "188.376",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "661.485"
+        },
+        {
+            "no": "114",
+            "desa": "1105042041 - Cot Lagan Bubon",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "117.480",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "590.589"
+        },
+        {
+            "no": "115",
+            "desa": "1105042042 - Bakat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "152.667",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "692.783"
+        },
+        {
+            "no": "116",
+            "desa": "1105042043 - Lueng Buloh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "138.972",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "612.081"
+        },
+        {
+            "no": "117",
+            "desa": "1105052001 - Alue Raya",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "135.945",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "882.869"
+        },
+        {
+            "no": "118",
+            "desa": "1105052004 - Cot Seumeureung",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "147.306",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "687.422"
+        },
+        {
+            "no": "119",
+            "desa": "1105052005 - Cot Mesjid",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "136.179",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "609.288"
+        },
+        {
+            "no": "120",
+            "desa": "1105052006 - Cot Lampise",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "169.677",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "849.594"
+        },
+        {
+            "no": "121",
+            "desa": "1105052007 - Cot Seulamat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "144.006",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "890.930"
+        },
+        {
+            "no": "122",
+            "desa": "1105052008 - Cot Amun",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "144.843",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "617.952"
+        },
+        {
+            "no": "123",
+            "desa": "1105052009 - Deuah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "136.506",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "816.423"
+        },
+        {
+            "no": "124",
+            "desa": "1105052010 - Gampong Teungoh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "119.496",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "866.420"
+        },
+        {
+            "no": "125",
+            "desa": "1105052011 - Gampong Ladang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "113.193",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "793.110"
+        },
+        {
+            "no": "126",
+            "desa": "1105052012 - Gampong Cot",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "89.874",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "769.791"
+        },
+        {
+            "no": "127",
+            "desa": "1105052013 - Keureuseng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "161.103",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "634.212"
+        },
+        {
+            "no": "128",
+            "desa": "1105052014 - Krueng Tinggai",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "114.282",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "587.391"
+        },
+        {
+            "no": "129",
+            "desa": "1105052015 - Kuala Bubon",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "127.920",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "807.837"
+        },
+        {
+            "no": "130",
+            "desa": "1105052016 - Leubok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "161.766",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "634.875"
+        },
+        {
+            "no": "131",
+            "desa": "1105052018 - Leukeun",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "131.427",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "811.344"
+        },
+        {
+            "no": "132",
+            "desa": "1105052019 - Mesjid baro",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.931",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "838.848"
+        },
+        {
+            "no": "133",
+            "desa": "1105052020 - Paya Lumpat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "155.934",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "696.050"
+        },
+        {
+            "no": "134",
+            "desa": "1105052021 - Pinem",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "150.957",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "624.066"
+        },
+        {
+            "no": "135",
+            "desa": "1105052022 - Pange",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "152.811",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "625.920"
+        },
+        {
+            "no": "136",
+            "desa": "1105052003 - Cot Pluh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "141.678",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "681.794"
+        },
+        {
+            "no": "137",
+            "desa": "1105052025 - Reusak",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "114.996",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "655.112"
+        },
+        {
+            "no": "138",
+            "desa": "1105052026 - Suak Pandan",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "131.454",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "878.378"
+        },
+        {
+            "no": "139",
+            "desa": "1105052027 - Suak Seuke",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "100.989",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "847.913"
+        },
+        {
+            "no": "140",
+            "desa": "1105052028 - Suak Pante Breuh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "107.964",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "648.080"
+        },
+        {
+            "no": "141",
+            "desa": "1105052029 - Suak Geudeubang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "99.135",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "572.244"
+        },
+        {
+            "no": "142",
+            "desa": "1105052030 - Suak Seumaseh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "141.801",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "614.910"
+        },
+        {
+            "no": "143",
+            "desa": "1105052031 - Suak Timah",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "127.596",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "667.712"
+        },
+        {
+            "no": "144",
+            "desa": "1105052032 - Ujong Nga",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "143.055",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "616.164"
+        },
+        {
+            "no": "145",
+            "desa": "1105062001 - Alue Lhok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "154.251",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "627.360"
+        },
+        {
+            "no": "146",
+            "desa": "1105062002 - Alue Bakong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "213.951",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "687.060"
+        },
+        {
+            "no": "147",
+            "desa": "1105062003 - Beurawang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "152.952",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "693.068"
+        },
+        {
+            "no": "148",
+            "desa": "1105062005 - Cot Keumuneng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "166.923",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "640.032"
+        },
+        {
+            "no": "149",
+            "desa": "1105062006 - Cot Lada",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "160.803",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "633.912"
+        },
+        {
+            "no": "150",
+            "desa": "1105062007 - Gunong Panah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "159.417",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "632.526"
+        },
+        {
+            "no": "151",
+            "desa": "1105062008 - Kuta Padang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "137.193",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "677.309"
+        },
+        {
+            "no": "152",
+            "desa": "1105062009 - Kuala Pling",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "195.381",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "668.490"
+        },
+        {
+            "no": "153",
+            "desa": "1105062010 - Layung",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "189.234",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "869.151"
+        },
+        {
+            "no": "154",
+            "desa": "1105062011 - Liceh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "172.728",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "645.837"
+        },
+        {
+            "no": "155",
+            "desa": "1105052024 - Rangkileh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.943",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "629.052"
+        },
+        {
+            "no": "156",
+            "desa": "1105062014 - Seumuleng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "200.718",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "673.827"
+        },
+        {
+            "no": "157",
+            "desa": "1105062015 - Suak Pangkat",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "135.756",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "608.865"
+        },
+        {
+            "no": "158",
+            "desa": "1105062016 - Seuneubok Trap",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.838",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.947"
+        },
+        {
+            "no": "159",
+            "desa": "1105062017 - Ulee Blang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "200.817",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "673.926"
+        },
+        {
+            "no": "160",
+            "desa": "1105072001 - Arongan",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "138.708",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "818.625"
+        },
+        {
+            "no": "161",
+            "desa": "1105072002 - Alue Bagok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "138.351",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "725.290"
+        },
+        {
+            "no": "162",
+            "desa": "1105072003 - Alue Sundak",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "150.720",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "623.829"
+        },
+        {
+            "no": "163",
+            "desa": "1105072004 - Alue Batee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "181.545",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "768.484"
+        },
+        {
+            "no": "164",
+            "desa": "1105072005 - Cot Buloh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "161.883",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "634.992"
+        },
+        {
+            "no": "165",
+            "desa": "1105072006 - Cot Kumbang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "168.099",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "755.038"
+        },
+        {
+            "no": "166",
+            "desa": "1105072007 - Cot Juru Mudi",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "154.062",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "627.171"
+        },
+        {
+            "no": "167",
+            "desa": "1105072008 - Drien Rampak",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "89.772",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "629.888"
+        },
+        {
+            "no": "168",
+            "desa": "1105072009 - Kubu",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "140.469",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "613.578"
+        },
+        {
+            "no": "169",
+            "desa": "1105072010 - Keub",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "183.411",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "723.527"
+        },
+        {
+            "no": "170",
+            "desa": "1105072011 - Pante Mutia",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "131.853",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "604.962"
+        },
+        {
+            "no": "171",
+            "desa": "1105072012 - Peuribu",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "220.128",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "967.052"
+        },
+        {
+            "no": "172",
+            "desa": "1105072013 - Panton Makmu",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "113.889",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "586.998"
+        },
+        {
+            "no": "173",
+            "desa": "1105072014 - Panton Bahagia",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "142.593",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "615.702"
+        },
+        {
+            "no": "174",
+            "desa": "1105062013 - Rambong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "135.321",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "722.260"
+        },
+        {
+            "no": "175",
+            "desa": "1105072017 - Suak Keumudee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "150.378",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "830.295"
+        },
+        {
+            "no": "176",
+            "desa": "1105072018 - Seuneubok Lhong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "152.334",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "625.443"
+        },
+        {
+            "no": "177",
+            "desa": "1105072019 - Suak Ie Beuso",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "154.686",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "627.795"
+        },
+        {
+            "no": "178",
+            "desa": "1105072020 - Suak Bidok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "104.673",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "577.782"
+        },
+        {
+            "no": "179",
+            "desa": "1105072021 - Simpang peut",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "146.091",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "686.207"
+        },
+        {
+            "no": "180",
+            "desa": "1105072022 - Seuneubok Teungoh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "141.621",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "681.737"
+        },
+        {
+            "no": "181",
+            "desa": "1105072023 - Teupin Peraho",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "118.440",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "865.364"
+        },
+        {
+            "no": "182",
+            "desa": "1105072024 - Ujong Beusa",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "166.689",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "639.798"
+        },
+        {
+            "no": "183",
+            "desa": "1105072025 - Ujong Simpang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "211.164",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "751.280"
+        },
+        {
+            "no": "184",
+            "desa": "1105072026 - Gunong Pulo",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "164.109",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "751.048"
+        },
+        {
+            "no": "185",
+            "desa": "1105072027 - Karang Hampa",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "234.303",
+            "alokasi_afirmasi": "125.213",
+            "alokasi_kinerja": "0",
+            "total": "765.618"
+        },
+        {
+            "no": "186",
+            "desa": "1105082001 - Seumara",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "150.708",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "690.824"
+        },
+        {
+            "no": "187",
+            "desa": "1105082002 - Babah Lueng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "150.972",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "624.081"
+        },
+        {
+            "no": "188",
+            "desa": "1105082003 - Babah Iseung",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "168.798",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "641.907"
+        },
+        {
+            "no": "189",
+            "desa": "1105082004 - Seumantok",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "179.211",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "719.327"
+        },
+        {
+            "no": "190",
+            "desa": "1105082005 - Alue Keumang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "164.691",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "751.630"
+        },
+        {
+            "no": "191",
+            "desa": "1105082006 - Meunuang Kinco",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "98.310",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "638.426"
+        },
+        {
+            "no": "192",
+            "desa": "1105082007 - Lango",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "178.977",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "925.901"
+        },
+        {
+            "no": "193",
+            "desa": "1105072016 - Rimba Langgeh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "132.366",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "672.482"
+        },
+        {
+            "no": "194",
+            "desa": "1105082010 - Canggai",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "394.131",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "867.240"
+        },
+        {
+            "no": "195",
+            "desa": "1105082011 - Manjeng",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "129.576",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "876.500"
+        },
+        {
+            "no": "196",
+            "desa": "1105082012 - Keutambang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "122.367",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "662.483"
+        },
+        {
+            "no": "197",
+            "desa": "1105082013 - Pante Ceuremen",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "133.875",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "673.991"
+        },
+        {
+            "no": "198",
+            "desa": "1105082014 - Pulo Teungoh Manjeng",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "172.176",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "712.292"
+        },
+        {
+            "no": "199",
+            "desa": "1105082015 - Jambak",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "258.087",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "845.026"
+        },
+        {
+            "no": "200",
+            "desa": "1105082016 - Tegal Sari",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "162.969",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "703.085"
+        },
+        {
+            "no": "201",
+            "desa": "1105082017 - Gunong Tarok",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "128.400",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "601.509"
+        },
+        {
+            "no": "202",
+            "desa": "1105082018 - Suak Awe",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "115.476",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "655.592"
+        },
+        {
+            "no": "203",
+            "desa": "1105082019 - Kreung Beukah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "130.989",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "604.098"
+        },
+        {
+            "no": "204",
+            "desa": "1105082020 - Lhok Sari",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "138.801",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "678.917"
+        },
+        {
+            "no": "205",
+            "desa": "1105082021 - Babah Krueng Tep Lep",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "184.404",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "657.513"
+        },
+        {
+            "no": "206",
+            "desa": "1105082022 - Berdikari",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "160.746",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "633.855"
+        },
+        {
+            "no": "207",
+            "desa": "1105082023 - Lhok Guci",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "149.478",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "689.594"
+        },
+        {
+            "no": "208",
+            "desa": "1105082024 - Keude Suak Awe",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "128.349",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "601.458"
+        },
+        {
+            "no": "209",
+            "desa": "1105082025 - Sawang Rambot",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.610",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.719"
+        },
+        {
+            "no": "210",
+            "desa": "1105092001 - Ranto Panyang Barat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "141.414",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "681.530"
+        },
+        {
+            "no": "211",
+            "desa": "1105092002 - Ranto Panyang Timur",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "211.485",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "818.607"
+        },
+        {
+            "no": "212",
+            "desa": "1105082009 - Lawet",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "270.267",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "857.206"
+        },
+        {
+            "no": "213",
+            "desa": "1105092005 - Pasi Aceh Tunong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "173.829",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "920.753"
+        },
+        {
+            "no": "214",
+            "desa": "1105092006 - Pasi Aceh Baroh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "172.158",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "919.082"
+        },
+        {
+            "no": "215",
+            "desa": "1105092007 - Buloh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "169.104",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "642.213"
+        },
+        {
+            "no": "216",
+            "desa": "1105092008 - Pulo Teungoh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "160.023",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "633.132"
+        },
+        {
+            "no": "217",
+            "desa": "1105092010 - Ranub Dong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "167.523",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "707.639"
+        },
+        {
+            "no": "218",
+            "desa": "1105092011 - Pasi Pinang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "132.000",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "878.924"
+        },
+        {
+            "no": "219",
+            "desa": "1105092012 - Pasi Mesjid",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "165.162",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "912.086"
+        },
+        {
+            "no": "220",
+            "desa": "1105092013 - Meureubo",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "185.106",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "999.036"
+        },
+        {
+            "no": "221",
+            "desa": "1105092014 - Langung",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "173.238",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "987.168"
+        },
+        {
+            "no": "222",
+            "desa": "1105092015 - Gunong Kleng",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "204.900",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "812.022"
+        },
+        {
+            "no": "223",
+            "desa": "1105092016 - Ujong Drien",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "99.753",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "639.869"
+        },
+        {
+            "no": "224",
+            "desa": "1105092017 - Peunaga Rayeuk",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "156.096",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "970.026"
+        },
+        {
+            "no": "225",
+            "desa": "1105092018 - Peunaga Pasi",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "137.946",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "817.863"
+        },
+        {
+            "no": "226",
+            "desa": "1105092019 - Peunaga Cut Ujong",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "166.053",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "773.175"
+        },
+        {
+            "no": "227",
+            "desa": "1105092020 - Reudeup",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "161.208",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "634.317"
+        },
+        {
+            "no": "228",
+            "desa": "1105092021 - Balee",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "181.437",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "928.361"
+        },
+        {
+            "no": "229",
+            "desa": "1105092022 - Paya Peunaga",
+            "alokasi_dasar": "674.129",
+            "alokasi_formula": "255.114",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "929.243"
+        },
+        {
+            "no": "230",
+            "desa": "1105092023 - Ujong Tanjong",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "178.902",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "786.024"
+        },
+        {
+            "no": "231",
+            "desa": "1105092004 - Ujong Tanoh Darat",
+            "alokasi_dasar": "607.122",
+            "alokasi_formula": "289.125",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "896.247"
+        },
+        {
+            "no": "232",
+            "desa": "1105092026 - Bukit Jaya",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "205.650",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "745.766"
+        },
+        {
+            "no": "233",
+            "desa": "1105102001 - Blang Luah LM",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "177.624",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "717.740"
+        },
+        {
+            "no": "234",
+            "desa": "1105102002 - Cot Rambong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "143.691",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "616.800"
+        },
+        {
+            "no": "235",
+            "desa": "1105102003 - Lhok Malee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "105.618",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "578.727"
+        },
+        {
+            "no": "236",
+            "desa": "1105102004 - Pasi Malee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "156.984",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "630.093"
+        },
+        {
+            "no": "237",
+            "desa": "1105102005 - Napai",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "164.229",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "637.338"
+        },
+        {
+            "no": "238",
+            "desa": "1105102006 - Blang Cot Mameh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "171.990",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "645.099"
+        },
+        {
+            "no": "239",
+            "desa": "1105102007 - Blang Cot Rubek",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "170.268",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "643.377"
+        },
+        {
+            "no": "240",
+            "desa": "1105102008 - Alue Leuhob",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.007",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.116"
+        },
+        {
+            "no": "241",
+            "desa": "1105102009 - Leubok Pasi Ara",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "123.936",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "597.045"
+        },
+        {
+            "no": "242",
+            "desa": "1105102010 - Ulee Pasi Ara",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "135.615",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "608.724"
+        },
+        {
+            "no": "243",
+            "desa": "1105102011 - Cot Lagan LM",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "154.695",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "694.811"
+        },
+        {
+            "no": "244",
+            "desa": "1105102012 - Lueng Baro",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.440",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.549"
+        },
+        {
+            "no": "245",
+            "desa": "1105102013 - Kulam Kaju",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "142.005",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "615.114"
+        },
+        {
+            "no": "246",
+            "desa": "1105102014 - Alue Perman",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "147.846",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "620.955"
+        },
+        {
+            "no": "247",
+            "desa": "1105102015 - Peuleukueng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.172",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.281"
+        },
+        {
+            "no": "248",
+            "desa": "1105102016 - Pasi Jeut",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "171.231",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "644.340"
+        },
+        {
+            "no": "249",
+            "desa": "1105102017 - Mon Pasong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "179.064",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "719.180"
+        },
+        {
+            "no": "250",
+            "desa": "1105092025 - Sumber Batu",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "191.442",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "664.551"
+        },
+        {
+            "no": "251",
+            "desa": "1105102020 - Ie Sayang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "160.260",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "633.369"
+        },
+        {
+            "no": "252",
+            "desa": "1105102021 - Ulee Pulo",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "153.750",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "626.859"
+        },
+        {
+            "no": "253",
+            "desa": "1105102022 - Pasi Panyang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.667",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.776"
+        },
+        {
+            "no": "254",
+            "desa": "1105102023 - Alue Keumuning",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "187.587",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "660.696"
+        },
+        {
+            "no": "255",
+            "desa": "1105102024 - Simpang Teumarom",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "213.318",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "686.427"
+        },
+        {
+            "no": "256",
+            "desa": "1105112001 - Seuradeuk",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "162.060",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "748.999"
+        },
+        {
+            "no": "257",
+            "desa": "1105112002 - Lubuk Panyang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "176.967",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "763.906"
+        },
+        {
+            "no": "258",
+            "desa": "1105112003 - Paya Baro",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "206.445",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "679.554"
+        },
+        {
+            "no": "259",
+            "desa": "1105112004 - Kubu Capang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "197.535",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "670.644"
+        },
+        {
+            "no": "260",
+            "desa": "1105112005 - Pasi Ara WT",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "181.041",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "767.980"
+        },
+        {
+            "no": "261",
+            "desa": "1105112006 - Gampong Baro WT",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "197.715",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "670.824"
+        },
+        {
+            "no": "262",
+            "desa": "1105112007 - Rambong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "208.956",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "682.065"
+        },
+        {
+            "no": "263",
+            "desa": "1105112008 - Cot Punti",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "162.906",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "636.015"
+        },
+        {
+            "no": "264",
+            "desa": "1105112009 - Alue Eumpeuk",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "146.247",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "552.349"
+        },
+        {
+            "no": "265",
+            "desa": "1105112010 - Alue Bilie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "199.023",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "672.132"
+        },
+        {
+            "no": "266",
+            "desa": "1105112011 - Pasi Janeng",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "229.071",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "975.995"
+        },
+        {
+            "no": "267",
+            "desa": "1105112012 - Tangkeh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "170.229",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "850.146"
+        },
+        {
+            "no": "268",
+            "desa": "1105112013 - Alue Kuyun",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "192.126",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "732.242"
+        },
+        {
+            "no": "269",
+            "desa": "1105102019 - Karak",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "182.598",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "722.714"
+        },
+        {
+            "no": "270",
+            "desa": "1105112016 - Teumiket Ranom",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "194.667",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "667.776"
+        },
+        {
+            "no": "271",
+            "desa": "1105112017 - Blang Makmue",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "166.395",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "639.504"
+        },
+        {
+            "no": "272",
+            "desa": "1105112018 - Gampong Baro KB",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "162.033",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "635.142"
+        },
+        {
+            "no": "273",
+            "desa": "1105112019 - Alue Meuganda",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "135.885",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "608.994"
+        },
+        {
+            "no": "274",
+            "desa": "1105112020 - Alue Seuralen",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "147.381",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "553.483"
+        },
+        {
+            "no": "275",
+            "desa": "1105112021 - Rambong Pinto",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "165.129",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "638.238"
+        },
+        {
+            "no": "276",
+            "desa": "1105112022 - Tuwi Eumpeuk",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "155.412",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "628.521"
+        },
+        {
+            "no": "277",
+            "desa": "1105112023 - Blang Luah KB",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "131.946",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "605.055"
+        },
+        {
+            "no": "278",
+            "desa": "1105112024 - Seuneubok Dalam",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "159.024",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "565.126"
+        },
+        {
+            "no": "279",
+            "desa": "1105112025 - Paya Meugendrang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "153.303",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "626.412"
+        },
+        {
+            "no": "280",
+            "desa": "1105112026 - Gunong Panyang",
+            "alokasi_dasar": "406.102",
+            "alokasi_formula": "148.077",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "554.179"
+        },
+        {
+            "no": "281",
+            "desa": "1105122001 - Meutulang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "207.423",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "954.347"
+        },
+        {
+            "no": "282",
+            "desa": "1105122002 - Mugo Cut",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "171.687",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "644.796"
+        },
+        {
+            "no": "283",
+            "desa": "1105122003 - Mugo Rayeuk",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "175.587",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "648.696"
+        },
+        {
+            "no": "284",
+            "desa": "1105122004 - Baro Paya",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "167.100",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "640.209"
+        },
+        {
+            "no": "285",
+            "desa": "1105122005 - Sibintang",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "241.725",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "714.834"
+        },
+        {
+            "no": "286",
+            "desa": "1105122006 - Blang Teungoh",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "173.619",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "646.728"
+        },
+        {
+            "no": "287",
+            "desa": "1105122007 - Antong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "199.023",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "785.962"
+        },
+        {
+            "no": "288",
+            "desa": "1105112015 - Blang Dalam",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "201.108",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "674.217"
+        },
+        {
+            "no": "289",
+            "desa": "1105122010 - Tuwi Buya",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "191.118",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "664.227"
+        },
+        {
+            "no": "290",
+            "desa": "1105122011 - Kuala Manyeu",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "174.714",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "647.823"
+        },
+        {
+            "no": "291",
+            "desa": "1105122012 - Manggie",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "202.347",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "742.463"
+        },
+        {
+            "no": "292",
+            "desa": "1105122013 - Gampong Baro",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "181.668",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "654.777"
+        },
+        {
+            "no": "293",
+            "desa": "1105122014 - Tamping",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "132.717",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "605.826"
+        },
+        {
+            "no": "294",
+            "desa": "1105122015 - Cot Manggie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "191.892",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "665.001"
+        },
+        {
+            "no": "295",
+            "desa": "1105122016 - Blang Balee",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "159.681",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "632.790"
+        },
+        {
+            "no": "296",
+            "desa": "1105122017 - Babah Krueng Manggie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "165.120",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "638.229"
+        },
+        {
+            "no": "297",
+            "desa": "1105122018 - Gunong Mata Ie",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "166.608",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "639.717"
+        },
+        {
+            "no": "298",
+            "desa": "1105122019 - Lek-Lek",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.505",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.614"
+        },
+        {
+            "no": "299",
+            "desa": "1105122008 - Ujong Raja",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "176.181",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "649.290"
+        },
+        {
+            "no": "300",
+            "desa": "1105022003 - Padang Mancang",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "102.780",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "642.896"
+        },
+        {
+            "no": "301",
+            "desa": "1105022023 - Tanjong Bungong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "136.956",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "610.065"
+        },
+        {
+            "no": "302",
+            "desa": "1105022063 - Keuramat",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "115.890",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "588.999"
+        },
+        {
+            "no": "303",
+            "desa": "1105032004 - Geudong",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "139.503",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "612.612"
+        },
+        {
+            "no": "304",
+            "desa": "1105042003 - Pasi Aceh",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "162.381",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "702.497"
+        },
+        {
+            "no": "305",
+            "desa": "1105042013 - Lueng Teungku Yah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "163.770",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "750.709"
+        },
+        {
+            "no": "306",
+            "desa": "1105042024 - Alue Sikaya",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "167.754",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "640.863"
+        },
+        {
+            "no": "307",
+            "desa": "1105052002 - Cot Darat",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "139.326",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "886.250"
+        },
+        {
+            "no": "308",
+            "desa": "1105052017 - Lhok Bubon",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "134.445",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "607.554"
+        },
+        {
+            "no": "309",
+            "desa": "1105052023 - Pucok Lueng",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "158.829",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "631.938"
+        },
+        {
+            "no": "310",
+            "desa": "1105062004 - Blang Sibeutong",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "222.558",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "876.504"
+        },
+        {
+            "no": "311",
+            "desa": "1105062012 - Peulanteu SP",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "180.342",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "834.288"
+        },
+        {
+            "no": "312",
+            "desa": "1105072015 - Peulanteu LB",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "166.914",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "707.030"
+        },
+        {
+            "no": "313",
+            "desa": "1105082008 - Sikundo",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "378.597",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "851.706"
+        },
+        {
+            "no": "314",
+            "desa": "1105092003 - Mesjid Tuha",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "158.760",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "698.876"
+        },
+        {
+            "no": "315",
+            "desa": "1105092009 - Paya Baro Ranto P",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "192.153",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "665.262"
+        },
+        {
+            "no": "316",
+            "desa": "1105092024 - Pucok Reudeup",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "174.933",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "648.042"
+        },
+        {
+            "no": "317",
+            "desa": "1105102018 - Pasi Mali",
+            "alokasi_dasar": "540.116",
+            "alokasi_formula": "109.524",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "649.640"
+        },
+        {
+            "no": "318",
+            "desa": "1105112014 - Bukit Meugajah",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "194.781",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "667.890"
+        },
+        {
+            "no": "319",
+            "desa": "1105012004 - Kuta Padang",
+            "alokasi_dasar": "741.136",
+            "alokasi_formula": "254.994",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "206.808",
+            "total": "1.202.938"
+        },
+        {
+            "no": "320",
+            "desa": "1105042025 - Darul Huda",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "168.960",
+            "alokasi_afirmasi": "113.830",
+            "alokasi_kinerja": "0",
+            "total": "755.899"
+        },
+        {
+            "no": "321",
+            "desa": "1105122009 - Paya Baro Meuko",
+            "alokasi_dasar": "473.109",
+            "alokasi_formula": "180.153",
+            "alokasi_afirmasi": "0",
+            "alokasi_kinerja": "0",
+            "total": "653.262"
+        }
+    ]
+}

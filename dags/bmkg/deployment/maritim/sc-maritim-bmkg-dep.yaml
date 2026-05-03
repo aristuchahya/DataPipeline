@@ -1,0 +1,83 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: smart-crawler
+    kind: sc-bmkg-perairan-daily
+  name: sc-bmkg-perairan-daily
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: smart-crawler
+      kind: sc-bmkg-perairan-daily
+  template:
+    metadata:
+      labels:
+        app: smart-crawler
+        kind: sc-bmkg-perairan-daily
+    spec:
+      hostAliases:
+        - ip: "192.168.24.201"
+          hostnames:
+            - "kafka01.production02.bt"
+        - ip: "192.168.24.202"
+          hostnames:
+            - "kafka02.production02.bt"
+        - ip: "192.168.24.203"
+          hostnames:
+            - "kafka03.production02.bt"
+        - ip: "192.168.24.204"
+          hostnames:
+            - "kafka04.production02.bt"
+        - ip: "192.168.24.205"
+          hostnames:
+            - "kafka05.production02.bt"
+        - ip: "192.168.24.206"
+          hostnames:
+            - "kafka06.production02.bt"
+        - ip: "192.168.180.31"
+          hostnames:
+            - "kafka01.prod.bt"
+        - ip: "192.168.180.32"
+          hostnames:
+            - "kafka02.prod.bt"
+        - ip: "192.168.180.33"
+          hostnames:
+            - "kafka03.prod.bt"
+        - ip: "192.168.180.34"
+          hostnames:
+            - "kafka04.prod.bt"
+      imagePullSecrets:
+        - name: registryclipperndc
+      containers:
+        - name: sc-bmkg-perairan-daily
+          image: registry.blackeye.id/crawler/smart-crawler/sc-bmkg-perairan-daily:0.0.1
+          imagePullPolicy: IfNotPresent
+          args:
+            - "--input=jobs_bmkg_perairan"
+            - "--source=beanstalk"
+            - "--beanstalk-host=10.12.123.9"
+            - "--beanstalk-port=11300"
+            - "--destination=kafka"
+            - "--output=sc-maritim-bmkg-perairan"
+            - "--bootstrap-servers=kafka01.prod.bt:9092,kafka02.prod.bt:9092,kafka03.prod.bt:9092,kafka04.prod.bt:9092"
+            - crawler
+            - "--mode=maritim"
+            - "--type=daily"
+          resources:
+            limits:
+              cpu: "3"
+              memory: "3Gi"
+            requests:
+              cpu: "128m"
+              memory: "256Mi"
+          volumeMounts:
+            - mountPath: /app/config.ini
+              name: config
+              subPath: config.ini
+
+      volumes:
+        - configMap:
+            name: config-sc-maritim-bmkg
+          name: config

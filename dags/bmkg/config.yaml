@@ -1,0 +1,15 @@
+project:
+  name: sc-bmkg-maritim-perairan
+  pic: aristu
+  deployment_base_dir: deployment/maritim
+  docker:
+    image:
+      name: sc-bmkg-maritim-perairan
+    registry:
+      address: registry.blackeye.id
+      protocol: http
+      credential: harbor-credentials
+    namespace: clipper/smart-crawler
+  kubernetes:
+    cluster: ph
+    namespace: dev-crawler

@@ -1,0 +1,1877 @@
+[
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Aceh Besar - Meulaboh"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Sabang Banda Aceh"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Aceh Utara - Aceh Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Utara Pidie Jaya - Aceh Besar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Selatan Simeulue"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Aceh Singkil Pulo Banyak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Tamiang - Langsa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Aceh",
+    "area_name": "Perairan Aceh Barat Daya - Simeulue"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Perairan Selatan P. Bali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Selat Badung"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Perairan Utara P. Bali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Selat Lombok Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Selat Lombok Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bali",
+    "area_name": "Selat Bali Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Perairan Utara Serang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Perairan Utara Tangerang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Selat Sunda Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Selat Sunda Barat Pandeglang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Perairan Selatan Pandeglang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Banten",
+    "area_name": "Perairan Selatan Lebak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bengkulu",
+    "area_name": "Perairan Bengkulu Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bengkulu",
+    "area_name": "Perairan Bengkulu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bengkulu",
+    "area_name": "Perairan Bengkulu Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Bengkulu",
+    "area_name": "Perairan P. Enggano"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "area_name": "Perairan Gunungkidul"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "area_name": "Perairan Kulonprogo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "area_name": "Perairan Bantul"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "area_name": "Perairan Kep. Seribu Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "area_name": "Teluk Jakarta"
+  },
+  {
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "area_name": "Perairan Kep. Seribu Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Gorontalo",
+    "area_name": "Perairan Utara Gorontalo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Gorontalo",
+    "area_name": "Teluk Tomini Selatan Gorontalo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Arafuru bagian tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan NTT"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Pasifik utara Papua"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Malaka bagian tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia barat Aceh"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia barat Kep. Nias"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia barat Kep. Mentawai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia barat Bengkulu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Banda"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia barat Lampung"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Maluku"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan Jawa Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan Jawa Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Malaka bagian utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Natuna Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Jawa bagian tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Jawa bagian timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Bali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Teluk Bone"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Makassar bagian selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Seram"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Arafuru bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Flores"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Karimata bagian selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Karimata bagian utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan Banten"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan Jawa Tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan DI Yogyakarta"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan Bali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Hindia selatan NTB"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Jawa bagian barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Sumbawa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Makassar bagian utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Selat Makassar bagian tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Sulawesi bagian timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Sulawesi bagian barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Sulawesi bagian tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Pasifik utara Maluku"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Pasifik utara Papua Barat Daya"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Arafuru bagian barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Laut Arafuru bagian timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "",
+    "area_name": "Samudra Pasifik utara Papua Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jambi",
+    "area_name": "Perairan Sadu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jambi",
+    "area_name": "Perairan Tungkal"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jambi",
+    "area_name": "Perairan Mendahara Ilir"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jambi",
+    "area_name": "Perairan Sabak Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jambi",
+    "area_name": "Perairan NIpah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Pangandaran"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Indramayu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Bekasi - Karawang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Subang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Cirebon"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Sukabumi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Cianjur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Garut"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "area_name": "Perairan Tasikmalaya"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Cilacap"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Pati - Rembang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Kep. Karimunjawa Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Kep. Karimunjawa Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Brebes"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Tegal"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Pemalang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Pekalongan - Kendal"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Semarang - Demak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Jepara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Kebumen"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "area_name": "Perairan Purworejo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Selat Bali bagian utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Kep. Kangean  Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairain Bawean Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Banyuwangi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Masalembo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Alur Penyeberangan Barat Surabaya (APBS)"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Gresik Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Situbondo Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Selatan Sampang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Sumenep Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Kep. Sapudi Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Kep. Sapudi Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Kep. Kangean Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Kep. Kangean Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairain Bawean Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Tuban"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Lamongan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Utara Bangkalan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Utara Sampang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Utara Pamengkasan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Sumenep Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Selatan Pamengkasan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Surabaya - Bangkalan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Sidoarjo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Pasuruan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Probolinggo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Situbondo Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Pacitan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Trenggalek"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Tulungagung"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Blitar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Malang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Lumajang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "area_name": "Perairan Jember"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Kayong Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Sambas"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Kubu Raya"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Ketapang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Pontianak - Mempawah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Barat",
+    "area_name": "Perairan Singkawang - Bengkayang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Selatan",
+    "area_name": "Perairan Kotabaru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Selatan",
+    "area_name": "Perairan Tanah Laut"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Selatan",
+    "area_name": "Perairan Banjarmasin"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Selatan",
+    "area_name": "Perairan Tanah Bumbu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Teluk Sampit"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Kuala Jelai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Kumai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Panglalan Bun"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Kuala Pembuang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Tengah",
+    "area_name": "Perairan Kuala Kapuas"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Berau"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Paser"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Penajam - Balikpapan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Kutai Kartanegara - Bontang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Kutai Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "area_name": "Perairan Maratua"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Utara",
+    "area_name": "Perairan Tanjung Selor"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Utara",
+    "area_name": "Perairan Tarakan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kalimantan Utara",
+    "area_name": "Perairan Nunukan - Sebatik"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Selat Gelasa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Barat Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan P. Belitung Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan P. Belitung Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan P. Belitung Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Barat Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Tengah Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Tengah Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Selatan Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Bangka Belitung",
+    "area_name": "Perairan Bangka Selatan Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Lingga"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Barat Kep. Natuna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Tambelan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Karimun"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Batam"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Bintan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Selatan Kep. Anambas"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Utara Kep. Natuna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Timur Kep. Natuna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Selatan Kep. Natuna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Subi - Serasan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Kep. Natuna - Anambas"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Kep. Riau",
+    "area_name": "Perairan Utara Kep. Anambas"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Perairan Barat Lampung"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Perairan Timur Lampung Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Perairan Teluk Lampung Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Perairan Teluk Lampung Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Perairan Timur Lampung Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Lampung",
+    "area_name": "Selat Sunda Selatan Lampung"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Kep. Sermata - Kep. Leti"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Kep. Banda Neira"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Utara P. Buru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Utara Kep. Aru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Kep. Kai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Barat Kep. Tanimbar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Kep. Babar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Selatan P. Buru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Seram Bagian Timur (P. Gorong)"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Utara Maluku Tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Seram Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan P. Ambon - P. Lease"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Selatan Maluku Tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Selatan Kep. Aru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Timur Kep. Tanimbar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Wetar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Seram Bagian Timur (Utara)"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku",
+    "area_name": "Perairan Seram Bagian Timur (Selatan)"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Kep. Halmahera"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Tenggara Morotai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Halmahera Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Kep. Loloda"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Selatan Taliabu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Utara Mangole"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Obi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Teluk Weda"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Kep. Batang Dua"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Ternate"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Kayoa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Kayoa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Bacan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Bacan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Laut Obi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Daya Obi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Laut Obi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Tenggara Obi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Sanana"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Sanana"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Utara Taliabu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Gebe"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Teluk Kao"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Laut Morotai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Timur Laut Morotai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Maluku Utara",
+    "area_name": "Perairan Barat Daya Morotai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Perairan Utara P. Sumbawa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Perairan Utara P. Lombok"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Selat Alas Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Selat Alas Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Perairan Selatan P. Lombok"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "area_name": "Perairan Selatan P. Sumbawa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Utara Flores"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Selatan Timor - Rote"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Selatan Flores"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Sape Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Selatan Sumba"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Selatan Sabu - Raijua"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Sumba Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Laut Sawu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Sumba Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Sape Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Alor"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Ombai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Flores - Lamakera"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Pantar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Selatan Alor - Pantar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Utara Sabu - Raijua"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Utara Kupang - Rote"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Selat Pukuafu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Utara Timor"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Labuan Bajo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "area_name": "Perairan Taman Nasional Komodo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Selatan P. Biak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Sarmi - Mamberamo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Utara P. Biak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Timur P. Biak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Utara Serui"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Kep. Mapia"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Jayapura"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Barat P. Biak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua",
+    "area_name": "Perairan Selatan Serui"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Teluk Cenderawasih Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Perairan Selatan Kaimana"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Teluk Bintuni"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Perairan Utara Fakfak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Perairan Utara Manokwari"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Perairan Selatan Fakfak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat",
+    "area_name": "Perairan Timur Manokwari"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat Daya",
+    "area_name": "Perairan Raja Ampat Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat Daya",
+    "area_name": "Perairan Sorong Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat Daya",
+    "area_name": "Perairan Raja Ampat Sorong"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Barat Daya",
+    "area_name": "Perairan Misool"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Selatan",
+    "area_name": "Perairan Merauke"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Selatan",
+    "area_name": "Perairan Asmat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Selatan",
+    "area_name": "Perairan Mappi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Selatan",
+    "area_name": "Perairan Yos Sudarso Bagian Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Selatan",
+    "area_name": "Perairan Yos Sudarso Bagian Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Tengah",
+    "area_name": "Teluk Cenderawasih Bagian Tengah"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Tengah",
+    "area_name": "Perairan Kokonao"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Papua Tengah",
+    "area_name": "Perairan Timika"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Riau",
+    "area_name": "Perairan Dumai - Bengkalis"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Riau",
+    "area_name": "Perairan Kep. Meranti - Pelalawan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Riau",
+    "area_name": "Perairan Rokan Hilir"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Riau",
+    "area_name": "Perairan Indragiri Hilir"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Topoyo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Polewali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Balanipa"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Majene"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Sendana"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Malunda"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Tapalang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Mamuju"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Tikke"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Barat",
+    "area_name": "Perairan Pasangkayu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Kep. Takabonerate"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Pangkep"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Jeneponto"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Bone"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Luwu Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Luwu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Kep. Selayar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Wajo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Sinjai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Bulukumba"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Makassar"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Barru"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "area_name": "Perairan Pinrang"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Donggala - Palu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Tolitoli"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Banggai Laut"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Timur Banggai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Buol"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini Selatan Parigimountong"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini Timur Parigimountong"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini Utara Poso"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini Utara Tojounauna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Kep. Tojounauna"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tomini Utara Banggai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Banggai Kepulauan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Morowali"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Morowali Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Teluk Tolo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tengah",
+    "area_name": "Perairan Selatan Banggai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Laut Banda Timur Wakatobi"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Perairan Buton"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Teluk Bone Barat Kolaka Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Labengki"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Laut Labengki"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Teluk Kendari - Moramo"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Wawoni"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Perairan Utara Wawoni"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Laut Banda Timur Wawoni"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Cempedak"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Buton"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Tiworo Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Selat Tiworo Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Teluk Bone Barat Kolaka"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Teluk Bone Barat Kabaena"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Perairan Baubau"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Laut Flores Selatan Buton"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Perairan Wakatobi Bagian Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "area_name": "Perairan Wakatobi Bagian Timur"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Utara Sulawesi Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Kep. Talaud"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Kep. Sangihe"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Kep. Sitaro"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Selatan Sulawesi Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "area_name": "Perairan Minahasa Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Pesisir Selatan"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Barat Pagai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Timur Pagai"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Agam - Pasaman Barat"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Padang - Padang Pariaman"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Timur Siberut"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Barat Siberut"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Timur Sipora"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Barat",
+    "area_name": "Perairan Barat Sipora"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Selatan",
+    "area_name": "Perairan Ogan Komering Ilir"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Selatan",
+    "area_name": "Perairan Banyuasin"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Timur Sumatera Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Barat Kep. Nias"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Barat Sumatra Utara"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Timur Kep. Nias"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Barat Kep. Batu"
+  },
+  {
+    "country": "Indonesia",
+    "province": "Sumatra Utara",
+    "area_name": "Perairan Kep. Batu"
+  }
+]

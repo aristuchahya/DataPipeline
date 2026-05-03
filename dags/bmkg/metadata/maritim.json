@@ -1,0 +1,31 @@
+{
+  "link": "https://maritim.bmkg.go.id/cuaca/perairan/perairan-sabang-banda-aceh",
+  "tags": [
+    "maritim.bmkg.go.id",
+    "deskriptif",
+    "pemerintah"
+  ],
+  "source": "maritim.bmkg.go.id",
+  "title": "Daftar Cuaca Perairan di Indonesia yang di dukung oleh informasi BMKG",
+  "sub_title": null,
+  "range_data": null,
+  "create_date": 1776240221,
+  "update_date": 1776240221,
+  "description": null,
+  "category": "Meteorologi Maritim",
+  "sub_category": null,
+  "path_data": "sc-maritim-bmkg-perairan",
+  "path": [
+    "sc-maritim-bmkg-perairan"
+  ],
+  "crawling_time": 1776240221,
+  "region": "Indonesia",
+  "level": "Nasional",
+  "stage": "Crawling data",
+  "schedule_interval": "daily",
+  "crawl_method": "API",
+  "content_type": [
+    "json"
+  ],
+  "file_size": 0
+}

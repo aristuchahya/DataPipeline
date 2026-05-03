@@ -1,0 +1,71 @@
+apiVersion: batch/v1beta1
+kind: CronJob
+metadata:
+  name: sc-maritim-bmkg-perairan-daily
+  labels:
+    app: smart-crawler
+    kind: sc-maritim-bmkg-perairan-daily
+spec:
+  schedule: "0 5 * * *"
+  concurrencyPolicy: Allow
+  suspend: false
+  jobTemplate:
+    spec:
+      template:
+        metadata:
+          labels:
+            app: smart-crawler
+            kind: sc-maritim-bmkg-perairan-daily
+        spec:
+          hostAliases:
+            - ip: "192.168.24.201"
+              hostnames:
+                - "kafka01.production02.bt"
+            - ip: "192.168.24.202"
+              hostnames:
+                - "kafka02.production02.bt"
+            - ip: "192.168.24.203"
+              hostnames:
+                - "kafka03.production02.bt"
+            - ip: "192.168.24.204"
+              hostnames:
+                - "kafka04.production02.bt"
+            - ip: "192.168.24.205"
+              hostnames:
+                - "kafka05.production02.bt"
+            - ip: "192.168.24.206"
+              hostnames:
+                - "kafka06.production02.bt"
+            - ip: "192.168.180.31"
+              hostnames:
+                - "kafka01.prod.bt"
+            - ip: "192.168.180.32"
+              hostnames:
+                - "kafka02.prod.bt"
+            - ip: "192.168.180.33"
+              hostnames:
+                - "kafka03.prod.bt"
+            - ip: "192.168.180.34"
+              hostnames:
+                - "kafka04.prod.bt"
+          containers:
+            - name: sc-maritim-bmkg-perairan-daily
+              image: registry.blackeye.id/clipper/smart-crawler/sc-maritim-bmkg-perairan-daily:0.0.5
+              imagePullPolicy: Always
+              args:
+                - "--output=jobs_bmkg_perairan"
+                - "--destination=beanstalk"
+                - "--beanstalk-host=10.12.123.9"
+                - "--beanstalk-port=11300"
+                - crawler
+                - "--mode=maritim"
+                - "--type=pusher"
+              volumeMounts:
+                - name: config
+                  mountPath: /app/config.ini
+                  subPath: config.ini
+          restartPolicy: Never
+          volumes:
+            - name: config
+              configMap:
+                name: config-sc-maritim-bmkg

@@ -1,0 +1,58 @@
+apiVersion: batch/v1beta1
+kind: CronJob
+metadata:
+  name: sc-stamet-bmkg-daily
+  labels:
+    app: smart-crawler
+    kind: sc-stamet-bmkg-daily
+spec:
+  schedule: "0 9 * * *"
+  concurrencyPolicy: Allow
+  suspend: false
+  jobTemplate:
+    spec:
+      template:
+        metadata:
+          labels:
+            app: smart-crawler
+            kind: sc-stamet-bmkg-daily
+        spec:
+          hostAliases:
+            - ip: "192.168.24.201"
+              hostnames:
+                - "kafka01.production02.bt"
+            - ip: "192.168.24.202"
+              hostnames:
+                - "kafka02.production02.bt"
+            - ip: "192.168.24.203"
+              hostnames:
+                - "kafka03.production02.bt"
+            - ip: "192.168.24.204"
+              hostnames:
+                - "kafka04.production02.bt"
+            - ip: "192.168.24.205"
+              hostnames:
+                - "kafka05.production02.bt"
+            - ip: "192.168.24.206"
+              hostnames:
+                - "kafka06.production02.bt"
+          containers:
+          - name: sc-stamet-bmkg-daily
+            image: registry.blackeye.id/clipper/smart-crawler/sc-stamet-bmkg-daily:0.0.5
+            imagePullPolicy: Always
+            args:
+              - '--output=sc-stamet-riau-bmkg'
+              - '--destination=kafka'
+              - '--bootstrap-servers=kafka01.prod.bt:9092,kafka02.prod.bt:9092,kafka03.prod.bt:9092,kafka04.prod.bt:9092'
+              - crawler
+              - '--mode=statemet'
+              - '--type=daily'
+            volumeMounts:
+            - name: config
+              mountPath: /app/config.ini
+              subPath: config.ini
+          restartPolicy: Never
+          volumes:
+          - name: config
+            configMap:
+              name: config-sc-stamet-bmkg

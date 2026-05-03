@@ -1,0 +1,6515 @@
+[
+  {
+    "id": "mf.map",
+    "latitude": "1",
+    "longitude": null
+  },
+  {
+    "id": "mHqrJSJATB8",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "467031761F000001",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. ALAFAN",
+    "deskripsi": "KEC. ALAFAN \n https://docs.google.com/spreadsheets/d/1epwxkz_YeMkuz_d7iLS9TRCSPTV1zs_a63YjSKu4M88/edit#gid=0\n FID 6 \n KECAMATAN KEC. ALAFAN \n LUAS 191869109* \n luas_1 191869109,82"
+  },
+  {
+    "id": "4670317634000002",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. SALANG",
+    "deskripsi": "KEC. SALANG \n https://docs.google.com/spreadsheets/d/1-uUmUa7FF5zGZBjY11R847eC_IbqpsVle5HHhvJJS2U/edit#gid=0\n FID 3 \n KECAMATAN KEC. SALANG \n LUAS 198955457* \n luas_1 198955457,25"
+  },
+  {
+    "id": "4670317642000003",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. SIMEULUE BARAT",
+    "deskripsi": "KEC. SIMEULUE BARAT \n https://docs.google.com/spreadsheets/d/1b7bMVeXMMVts59zYjb3Jl_pqRpjPypClsUVhNZMpX5k/edit#gid=0\n FID 0 \n KECAMATAN KEC. SIMEULUE BARAT \n LUAS 446073952* \n luas_1 446073952,87"
+  },
+  {
+    "id": "4670317659000004",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. SIMEULUE CUT",
+    "deskripsi": "KEC. SIMEULUE CUT \n https://docs.google.com/spreadsheets/d/117aQUfIjzQjWjlDX5y6fQYQa7Z4rvPWrkhhYrNkVd3A/edit#gid=0\n FID 4 \n KECAMATAN KEC. SIMEULUE CUT \n LUAS 35399230,* \n luas_1 35399230,98"
+  },
+  {
+    "id": "467031766C000005",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. SIMEULUE TENGAH",
+    "deskripsi": "KEC. SIMEULUE TENGAH \n https://docs.google.com/spreadsheets/d/1ygQCKMkbVGwQ5vhHM6ngZZsz1f-d_93f3KiIq3xZaSg/edit#gid=0\n FID 2 \n KECAMATAN KEC. SIMEULUE TENGAH \n LUAS 112483316* \n luas_1 112483316,97"
+  },
+  {
+    "id": "4670317678000006",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. SIMEULUE TIMUR",
+    "deskripsi": "KEC. SIMEULUE TIMUR \n https://docs.google.com/spreadsheets/d/1NjEK6Ze0hNu3vCha3nSzQFp8yuDGx0E4DXHUtzhFA1U/edit#gid=0\n FID 5 \n KECAMATAN KEC. SIMEULUE TIMUR \n LUAS 175972512* \n luas_1 175972512,36"
+  },
+  {
+    "id": "4670317696000007",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. TELUK DALAM",
+    "deskripsi": "KEC. TELUK DALAM \n https://docs.google.com/spreadsheets/d/1sHa3w9zeRT5Q703-Uu122lpmDCG9SmzqfwCxzM54v3k/edit#gid=0\n FID 1 \n KECAMATAN KEC. TELUK DALAM \n LUAS 224677483* \n luas_1 224677483,39"
+  },
+  {
+    "id": "46703176CC000008",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. TEUPAH BARAT",
+    "deskripsi": "KEC. TEUPAH BARAT \n https://docs.google.com/spreadsheets/d/1y3OJHsGJjmYAS8dN-0g_A9QTW0nAEMGxfvCQtkX9gRw/edit#gid=0\n FID 7 \n KECAMATAN KEC. TEUPAH BARAT \n LUAS 146730554* \n luas_1 146730554,91"
+  },
+  {
+    "id": "46703176DC000009",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. TEUPAH SELATAN",
+    "deskripsi": "KEC. TEUPAH SELATAN \n https://docs.google.com/spreadsheets/d/1GvAWCtNBd3pjwvHBphr5u_ziNIC4DQ2vc7Q91-JX0gY/edit#gid=0\n FID 9 \n KECAMATAN KEC. TEUPAH SELATAN \n LUAS 222237933* \n luas_1 222237933,96"
+  },
+  {
+    "id": "467031770B00000A",
+    "latitude": null,
+    "longitude": null,
+    "nama": "KEC. TEUPAH TENGAH",
+    "deskripsi": "KEC. TEUPAH TENGAH \n https://docs.google.com/spreadsheets/d/17duyYdtqoL9MsmDXrCpL_a3fyqmfz-ew6hY3ReCxycA/edit#gid=0\n FID 8 \n KECAMATAN KEC. TEUPAH TENGAH \n LUAS 83695471,* \n luas_1 83695471,72"
+  },
+  {
+    "id": "yBuD_964Tnk",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "56250C59C9000001",
+    "latitude": 2.4232427999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Abail"
+  },
+  {
+    "id": "56250C59C9000002",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Air Dingin"
+  },
+  {
+    "id": "56250C59C9000003",
+    "latitude": 2.5541948,
+    "longitude": 96.22697629999999,
+    "nama_desa": "Air Pinang"
+  },
+  {
+    "id": "56250C59C9000004",
+    "latitude": 2.7068966999999997,
+    "longitude": 95.7905653,
+    "nama_desa": "Along"
+  },
+  {
+    "id": "56250C59C9000005",
+    "latitude": 2.3715317,
+    "longitude": 96.3811207,
+    "nama_desa": "Alus Alus"
+  },
+  {
+    "id": "56250C59C9000006",
+    "latitude": 2.8577329,
+    "longitude": 95.85121,
+    "nama_desa": "Amabaan"
+  },
+  {
+    "id": "56250C59C9000007",
+    "latitude": 2.4821535,
+    "longitude": 96.3624968,
+    "nama_desa": "Amaiteng Mulia"
+  },
+  {
+    "id": "56250C59C9000008",
+    "latitude": 2.5814616,
+    "longitude": 95.9370081,
+    "nama_desa": "Amarabu"
+  },
+  {
+    "id": "56250C59C9000009",
+    "latitude": 2.4636677,
+    "longitude": 96.3718081,
+    "nama_desa": "Ameria Bahagia"
+  },
+  {
+    "id": "56250C59C900000A",
+    "latitude": 2.442414,
+    "longitude": 96.44767949999999,
+    "nama_desa": "Ana Ao"
+  },
+  {
+    "id": "56250C59C900000B",
+    "latitude": 2.5298430000000005,
+    "longitude": 96.1686077,
+    "nama_desa": "Angkeo"
+  },
+  {
+    "id": "56250C59C900000C",
+    "latitude": 2.4678554,
+    "longitude": 96.2668046,
+    "nama_desa": "Awe Kecil"
+  },
+  {
+    "id": "56250C59C900000D",
+    "latitude": 2.4726729,
+    "longitude": 96.2880569,
+    "nama_desa": "Awe Seubal"
+  },
+  {
+    "id": "56250C59C900000E",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama_desa": "Babul Makmur"
+  },
+  {
+    "id": "56250C59C900000F",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama_desa": "Babussalam"
+  },
+  {
+    "id": "56250C59C9000010",
+    "latitude": 2.3443215,
+    "longitude": 96.431699,
+    "nama_desa": "Badegong"
+  },
+  {
+    "id": "56250C59C9000011",
+    "latitude": 2.4381079999999997,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Batu-Batu"
+  },
+  {
+    "id": "56250C59C9000012",
+    "latitude": 2.7684838000000003,
+    "longitude": 95.85121,
+    "nama_desa": "Batu Ragi"
+  },
+  {
+    "id": "56250C59C9000013",
+    "latitude": 2.3739234,
+    "longitude": 96.39442679999999,
+    "nama_desa": "Batu Ralang"
+  },
+  {
+    "id": "56250C59C9000014",
+    "latitude": 2.42027,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Blang Sebel"
+  },
+  {
+    "id": "56250C59C9000015",
+    "latitude": 2.6012849,
+    "longitude": 95.9185182,
+    "nama_desa": "Borengan"
+  },
+  {
+    "id": "56250C59C9000016",
+    "latitude": 2.5818582,
+    "longitude": 95.9487972,
+    "nama_desa": "Bubuhan"
+  },
+  {
+    "id": "56250C59C9000017",
+    "latitude": 2.6287194,
+    "longitude": 96.11559319999999,
+    "nama_desa": "Bulu Hadik"
+  },
+  {
+    "id": "56250C59C9000018",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Bunga"
+  },
+  {
+    "id": "56250C59C9000019",
+    "latitude": 2.5275189,
+    "longitude": 96.13944409999999,
+    "nama_desa": "Bunon"
+  },
+  {
+    "id": "56250C59C900001A",
+    "latitude": 2.3938023000000004,
+    "longitude": 96.3412192,
+    "nama_desa": "Busung Indah"
+  },
+  {
+    "id": "56250C59C900001B",
+    "latitude": 2.5595075,
+    "longitude": 96.1473964,
+    "nama_desa": "Dihit"
+  },
+  {
+    "id": "56250C59C900001C",
+    "latitude": 2.633488,
+    "longitude": 95.89475379999999,
+    "nama_desa": "Ganang Pusako"
+  },
+  {
+    "id": "56250C59C900001D",
+    "latitude": 2.5365256,
+    "longitude": 96.3146324,
+    "nama_desa": "Ganting"
+  },
+  {
+    "id": "56250C59C900001E",
+    "latitude": 2.6903734,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Gunung Putih"
+  },
+  {
+    "id": "56250C59C900001F",
+    "latitude": 2.4927041,
+    "longitude": 96.2137058,
+    "nama_desa": "Inor"
+  },
+  {
+    "id": "56250C59C9000020",
+    "latitude": 2.6719258,
+    "longitude": 95.8644018,
+    "nama_desa": "Jaya Baru"
+  },
+  {
+    "id": "56250C59C9000021",
+    "latitude": 2.3643802,
+    "longitude": 96.3359009,
+    "nama_desa": "Kahad"
+  },
+  {
+    "id": "56250C59C9000022",
+    "latitude": 2.6368836000000004,
+    "longitude": 95.9594678,
+    "nama_desa": "Kampung Aie"
+  },
+  {
+    "id": "56250C59C9000023",
+    "latitude": 2.7091297,
+    "longitude": 95.84065869999999,
+    "nama_desa": "Karya Bakti"
+  },
+  {
+    "id": "56250C59C9000024",
+    "latitude": 2.3737996999999997,
+    "longitude": 96.4210475,
+    "nama_desa": "Kebun Baru"
+  },
+  {
+    "id": "56250C59C9000025",
+    "latitude": 2.661813,
+    "longitude": 95.9119161,
+    "nama_desa": "Kenangan Jaya"
+  },
+  {
+    "id": "56250C59C9000026",
+    "latitude": 2.4597822,
+    "longitude": 96.4130601,
+    "nama_desa": "Kota Batu"
+  },
+  {
+    "id": "56250C59C9000027",
+    "latitude": 2.6486264,
+    "longitude": 96.0838065,
+    "nama_desa": "Kuala Bakti"
+  },
+  {
+    "id": "56250C59C9000028",
+    "latitude": 2.5789692,
+    "longitude": 96.2004383,
+    "nama_desa": "Kuala Baru"
+  },
+  {
+    "id": "56250C59C9000029",
+    "latitude": 2.5489308999999998,
+    "longitude": 96.29602829999999,
+    "nama_desa": "Kuala Makmur"
+  },
+  {
+    "id": "56250C59C900002A",
+    "latitude": 2.6516254,
+    "longitude": 95.9753267,
+    "nama_desa": "Kuta Baru"
+  },
+  {
+    "id": "56250C59C900002B",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama_desa": "Kuta Inang"
+  },
+  {
+    "id": "56250C59C900002C",
+    "latitude": 2.5913410999999997,
+    "longitude": 95.9343664,
+    "nama_desa": "Kuta Padang"
+  },
+  {
+    "id": "56250C59C900002D",
+    "latitude": 2.5198922,
+    "longitude": 96.1898262,
+    "nama_desa": "Laayon"
+  },
+  {
+    "id": "56250C59C900002E",
+    "latitude": 2.4231427,
+    "longitude": 96.36781739999999,
+    "nama_desa": "Labuah"
+  },
+  {
+    "id": "56250C59C900002F",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama_desa": "Labuhan Bajau"
+  },
+  {
+    "id": "56250C59C9000030",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama_desa": "Labuhan Bakti"
+  },
+  {
+    "id": "56250C59C9000031",
+    "latitude": 2.3833382999999997,
+    "longitude": 96.4796528,
+    "nama_desa": "Labuhan Jaya"
+  },
+  {
+    "id": "56250C59C9000032",
+    "latitude": 2.7342559,
+    "longitude": 95.761583,
+    "nama_desa": "Lafakha"
+  },
+  {
+    "id": "56250C59C9000033",
+    "latitude": 2.5923315,
+    "longitude": 95.98590159999999,
+    "nama_desa": "Lakubang"
+  },
+  {
+    "id": "56250C59C9000034",
+    "latitude": 2.6618637,
+    "longitude": 95.90135409999999,
+    "nama_desa": "Lalla Bahagia"
+  },
+  {
+    "id": "56250C59C9000035",
+    "latitude": 2.797843,
+    "longitude": 95.92512110000001,
+    "nama_desa": "Lamamek"
+  },
+  {
+    "id": "56250C59C9000036",
+    "latitude": 2.6564889,
+    "longitude": 95.9911897,
+    "nama_desa": "Lamayang"
+  },
+  {
+    "id": "56250C59C9000037",
+    "latitude": 2.6340443,
+    "longitude": 96.0361574,
+    "nama_desa": "Lambaya"
+  },
+  {
+    "id": "56250C59C9000038",
+    "latitude": 2.8878984,
+    "longitude": 95.7773898,
+    "nama_desa": "Lamerem"
+  },
+  {
+    "id": "56250C59C9000039",
+    "latitude": 2.816823,
+    "longitude": 95.739082,
+    "nama_desa": "Langi"
+  },
+  {
+    "id": "56250C59C900003A",
+    "latitude": 2.4678052,
+    "longitude": 96.2774298,
+    "nama_desa": "Lantik"
+  },
+  {
+    "id": "56250C59CA00003B",
+    "latitude": 2.4183805,
+    "longitude": 96.3359009,
+    "nama_desa": "Lanting"
+  },
+  {
+    "id": "56250C59CA00003C",
+    "latitude": 2.408607,
+    "longitude": 96.3252658,
+    "nama_desa": "Lasikin"
+  },
+  {
+    "id": "56250C59CA00003D",
+    "latitude": 2.5926055999999997,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Latak Ayah"
+  },
+  {
+    "id": "56250C59CA00003E",
+    "latitude": 2.4596278,
+    "longitude": 96.4450158,
+    "nama_desa": "Lataling"
+  },
+  {
+    "id": "56250C59CA00003F",
+    "latitude": 2.6416441,
+    "longitude": 95.99647829999999,
+    "nama_desa": "Latitik"
+  },
+  {
+    "id": "56250C59CA000040",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "56250C59CA000041",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "56250C59CA000042",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "56250C59CA000043",
+    "latitude": 2.5794826,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lauke"
+  },
+  {
+    "id": "56250C59CA000044",
+    "latitude": 2.598543,
+    "longitude": 95.9766484,
+    "nama_desa": "Lauree"
+  },
+  {
+    "id": "56250C59CA000045",
+    "latitude": 2.7130096,
+    "longitude": 96.0573302,
+    "nama_desa": "Layabaung"
+  },
+  {
+    "id": "56250C59CA000046",
+    "latitude": 2.4431975,
+    "longitude": 96.28274309999999,
+    "nama_desa": "Leubang"
+  },
+  {
+    "id": "56250C59CA000047",
+    "latitude": 2.4726224,
+    "longitude": 96.2986857,
+    "nama_desa": "Leubang Hulu"
+  },
+  {
+    "id": "56250C59CA000048",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama_desa": "Lewak"
+  },
+  {
+    "id": "56250C59CA000049",
+    "latitude": 2.8698566,
+    "longitude": 95.90663479999999,
+    "nama_desa": "Lhok Bikhau"
+  },
+  {
+    "id": "56250C59CA00004A",
+    "latitude": 2.7690004,
+    "longitude": 95.7457805,
+    "nama_desa": "Lhok Dalam"
+  },
+  {
+    "id": "56250C59CA00004B",
+    "latitude": 2.8777511,
+    "longitude": 95.8195616,
+    "nama_desa": "Lhok Makmur"
+  },
+  {
+    "id": "56250C59CA00004C",
+    "latitude": 2.8680355,
+    "longitude": 95.7773898,
+    "nama_desa": "Lhok Pauh"
+  },
+  {
+    "id": "56250C59CA00004D",
+    "latitude": 2.5093305999999997,
+    "longitude": 96.33856,
+    "nama_desa": "Linggi"
+  },
+  {
+    "id": "56250C59CA00004E",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama_desa": "Luan Balu"
+  },
+  {
+    "id": "56250C59CA00004F",
+    "latitude": 2.6289783,
+    "longitude": 96.06262459999999,
+    "nama_desa": "Luan Sorep"
+  },
+  {
+    "id": "56250C59CA000050",
+    "latitude": 2.7938052,
+    "longitude": 95.7405139,
+    "nama_desa": "Lubuk Baik"
+  },
+  {
+    "id": "56250C59CA000051",
+    "latitude": 2.4920690999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Lugu"
+  },
+  {
+    "id": "56250C59CA000052",
+    "latitude": 2.6881014999999997,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lugu Sebahak"
+  },
+  {
+    "id": "56250C59CA000053",
+    "latitude": 2.7883023,
+    "longitude": 95.85121,
+    "nama_desa": "Malasin"
+  },
+  {
+    "id": "56250C59CA000054",
+    "latitude": 2.3939007,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Matanurung"
+  },
+  {
+    "id": "56250C59CA000055",
+    "latitude": 2.4803655,
+    "longitude": 96.22166779999999,
+    "nama_desa": "Maudil"
+  },
+  {
+    "id": "56250C59CA000056",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama_desa": "Meunafa"
+  },
+  {
+    "id": "56250C59CA000057",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama_desa": "Miteum"
+  },
+  {
+    "id": "56250C59CA000058",
+    "latitude": 2.7177153,
+    "longitude": 96.1049958,
+    "nama_desa": "Muara Aman"
+  },
+  {
+    "id": "56250C59CA000059",
+    "latitude": 2.6969271999999997,
+    "longitude": 95.8063797,
+    "nama_desa": "Mutiara"
+  },
+  {
+    "id": "56250C59CA00005A",
+    "latitude": 2.495863,
+    "longitude": 96.174797,
+    "nama_desa": "Naibos"
+  },
+  {
+    "id": "56250C59CA00005B",
+    "latitude": 2.4827627999999997,
+    "longitude": 96.2349399,
+    "nama_desa": "Nancala"
+  },
+  {
+    "id": "56250C59CA00005C",
+    "latitude": 2.4010800999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Nancawa"
+  },
+  {
+    "id": "56250C59CA00005D",
+    "latitude": 2.6518799,
+    "longitude": 95.9224799,
+    "nama_desa": "Nasreuhe"
+  },
+  {
+    "id": "56250C59CA00005E",
+    "latitude": 2.6870103999999997,
+    "longitude": 95.8116522,
+    "nama_desa": "Padang Unoi"
+  },
+  {
+    "id": "56250C59CA00005F",
+    "latitude": 2.7068461999999998,
+    "longitude": 95.8011078,
+    "nama_desa": "Panton Lawe"
+  },
+  {
+    "id": "56250C59CA000060",
+    "latitude": 2.3625805,
+    "longitude": 96.4943309,
+    "nama_desa": "Pasir Tinggi"
+  },
+  {
+    "id": "56250C59CA000061",
+    "latitude": 2.4768741999999997,
+    "longitude": 96.4370254,
+    "nama_desa": "Pulau Bangkalak"
+  },
+  {
+    "id": "56250C59CA000062",
+    "latitude": 2.6496098999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Pulau Siumat"
+  },
+  {
+    "id": "56250C59CA000063",
+    "latitude": 2.3525366,
+    "longitude": 96.24290450000001,
+    "nama_desa": "Pulau Teupah"
+  },
+  {
+    "id": "56250C59CA000064",
+    "latitude": 2.5993149,
+    "longitude": 96.0732146,
+    "nama_desa": "Putra Jaya"
+  },
+  {
+    "id": "56250C59CA000065",
+    "latitude": 2.4581203,
+    "longitude": 96.2455597,
+    "nama_desa": "Salur"
+  },
+  {
+    "id": "56250C59CA000066",
+    "latitude": 2.4532531,
+    "longitude": 96.2349399,
+    "nama_desa": "Salur Lasengalu"
+  },
+  {
+    "id": "56250C59CA000067",
+    "latitude": 2.4973981,
+    "longitude": 96.2614927,
+    "nama_desa": "Salur Latun"
+  },
+  {
+    "id": "56250C59CA000068",
+    "latitude": 2.6186914999999997,
+    "longitude": 96.1473964,
+    "nama_desa": "Sambay"
+  },
+  {
+    "id": "56250C59CA000069",
+    "latitude": 2.897344,
+    "longitude": 95.8723182,
+    "nama_desa": "Sanggiran"
+  },
+  {
+    "id": "56250C59CA00006A",
+    "latitude": 2.6588173999999998,
+    "longitude": 96.0202827,
+    "nama_desa": "Sebbe"
+  },
+  {
+    "id": "56250C59CA00006B",
+    "latitude": 2.5217274,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Sefoyan"
+  },
+  {
+    "id": "56250C59CA00006C",
+    "latitude": 2.7330109,
+    "longitude": 96.01499199999999,
+    "nama_desa": "Sembilan"
+  },
+  {
+    "id": "56250C59CA00006D",
+    "latitude": 2.3520556999999997,
+    "longitude": 96.3491975,
+    "nama_desa": "Seneubuk"
+  },
+  {
+    "id": "56250C59CA00006E",
+    "latitude": 2.8282295,
+    "longitude": 95.79847199999999,
+    "nama_desa": "Serafon"
+  },
+  {
+    "id": "56250C59CA00006F",
+    "latitude": 2.6073858,
+    "longitude": 95.93304549999999,
+    "nama_desa": "Sibuluh"
+  },
+  {
+    "id": "56250C59CA000070",
+    "latitude": 2.7533385,
+    "longitude": 95.9092754,
+    "nama_desa": "Sigulai"
+  },
+  {
+    "id": "56250C59CA000071",
+    "latitude": 2.5373961,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Silengas"
+  },
+  {
+    "id": "56250C59CA000072",
+    "latitude": 2.4318592,
+    "longitude": 96.34254890000001,
+    "nama_desa": "Simpang Abail"
+  },
+  {
+    "id": "56250C59CA000073",
+    "latitude": 2.4718899999999997,
+    "longitude": 96.36839300000001,
+    "nama_desa": "Sinabang"
+  },
+  {
+    "id": "56250C59CA000074",
+    "latitude": 2.7481505999999998,
+    "longitude": 95.956825,
+    "nama_desa": "Sinar Bahagia"
+  },
+  {
+    "id": "56250C59CA000075",
+    "latitude": 2.457845,
+    "longitude": 96.3040008,
+    "nama_desa": "Sital"
+  },
+  {
+    "id": "56250C59CA000076",
+    "latitude": 2.4430727000000005,
+    "longitude": 96.3093164,
+    "nama_desa": "Situbuk"
+  },
+  {
+    "id": "56250C59CA000077",
+    "latitude": 2.5309322,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Situfa Jaya"
+  },
+  {
+    "id": "56250C59CA000078",
+    "latitude": 2.5911418999999998,
+    "longitude": 95.9766484,
+    "nama_desa": "Suak Baru"
+  },
+  {
+    "id": "56250C59CA000079",
+    "latitude": 2.4304487,
+    "longitude": 96.3811207,
+    "nama_desa": "Suak Buluh"
+  },
+  {
+    "id": "56250C59CA00007A",
+    "latitude": 2.3716299999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Suak Lamatan"
+  },
+  {
+    "id": "56250C59CA00007B",
+    "latitude": 2.6273335,
+    "longitude": 95.890794,
+    "nama_desa": "Suak Manang"
+  },
+  {
+    "id": "56250C59CA00007C",
+    "latitude": 2.4331188999999998,
+    "longitude": 96.3359009,
+    "nama_desa": "Sua-Sua"
+  },
+  {
+    "id": "56250C59CA00007D",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama_desa": "Suka Jaya"
+  },
+  {
+    "id": "56250C59CA00007E",
+    "latitude": 2.4771837999999997,
+    "longitude": 96.3731384,
+    "nama_desa": "Suka Karya"
+  },
+  {
+    "id": "56250C59CA00007F",
+    "latitude": 2.4811460999999997,
+    "longitude": 96.3801228,
+    "nama_desa": "Suka Maju"
+  },
+  {
+    "id": "56250C59CA000080",
+    "latitude": 2.6693658,
+    "longitude": 95.88287509999999,
+    "nama_desa": "Tameng"
+  },
+  {
+    "id": "56250C59CA000081",
+    "latitude": 2.6819395999999998,
+    "longitude": 95.8380212,
+    "nama_desa": "Tamon Jaya"
+  },
+  {
+    "id": "56250C59CA000082",
+    "latitude": 2.6183769999999997,
+    "longitude": 96.21105209999999,
+    "nama_desa": "Tanjung Raya"
+  },
+  {
+    "id": "56250C59CA000083",
+    "latitude": 2.3553241,
+    "longitude": 96.43835709999999,
+    "nama_desa": "Trans Meranti"
+  },
+  {
+    "id": "56250C59CA000084",
+    "latitude": 2.8873017,
+    "longitude": 95.8934338,
+    "nama_desa": "Ujung Harapan"
+  },
+  {
+    "id": "56250C59CA000085",
+    "latitude": 2.6172835,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Ujung Padang"
+  },
+  {
+    "id": "56250C59CA000086",
+    "latitude": 2.6995888999999997,
+    "longitude": 95.7668515,
+    "nama_desa": "Ujung Salang"
+  },
+  {
+    "id": "56250C59CA000087",
+    "latitude": 2.5490866999999997,
+    "longitude": 96.2641486,
+    "nama_desa": "Ujung Tinggi"
+  },
+  {
+    "id": "56250C59CA000088",
+    "latitude": 2.3787561,
+    "longitude": 96.41039789999999,
+    "nama_desa": "Ulul Mayang"
+  },
+  {
+    "id": "ysqodkkJ2vk",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "57587A5969000001",
+    "latitude": 2.4232427999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Abail"
+  },
+  {
+    "id": "57587A5969000002",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Air Dingin"
+  },
+  {
+    "id": "57587A5969000003",
+    "latitude": 2.5541948,
+    "longitude": 96.22697629999999,
+    "nama_desa": "Air Pinang"
+  },
+  {
+    "id": "57587A5969000004",
+    "latitude": 2.7068966999999997,
+    "longitude": 95.7905653,
+    "nama_desa": "Along"
+  },
+  {
+    "id": "57587A5969000005",
+    "latitude": 2.3715317,
+    "longitude": 96.3811207,
+    "nama_desa": "Alus Alus"
+  },
+  {
+    "id": "57587A5969000006",
+    "latitude": 2.8577329,
+    "longitude": 95.85121,
+    "nama_desa": "Amabaan"
+  },
+  {
+    "id": "57587A5969000007",
+    "latitude": 2.4821535,
+    "longitude": 96.3624968,
+    "nama_desa": "Amaiteng Mulia"
+  },
+  {
+    "id": "57587A5969000008",
+    "latitude": 2.5814616,
+    "longitude": 95.9370081,
+    "nama_desa": "Amarabu"
+  },
+  {
+    "id": "57587A5969000009",
+    "latitude": 2.4636677,
+    "longitude": 96.3718081,
+    "nama_desa": "Ameria Bahagia"
+  },
+  {
+    "id": "57587A596900000A",
+    "latitude": 2.442414,
+    "longitude": 96.44767949999999,
+    "nama_desa": "Ana Ao"
+  },
+  {
+    "id": "57587A596900000B",
+    "latitude": 2.5298430000000005,
+    "longitude": 96.1686077,
+    "nama_desa": "Angkeo"
+  },
+  {
+    "id": "57587A596900000C",
+    "latitude": 2.4678554,
+    "longitude": 96.2668046,
+    "nama_desa": "Awe Kecil"
+  },
+  {
+    "id": "57587A596900000D",
+    "latitude": 2.4726729,
+    "longitude": 96.2880569,
+    "nama_desa": "Awe Seubal"
+  },
+  {
+    "id": "57587A596900000E",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama_desa": "Babul Makmur"
+  },
+  {
+    "id": "57587A596900000F",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama_desa": "Babussalam"
+  },
+  {
+    "id": "57587A5969000010",
+    "latitude": 2.3443215,
+    "longitude": 96.431699,
+    "nama_desa": "Badegong"
+  },
+  {
+    "id": "57587A5969000011",
+    "latitude": 2.4381079999999997,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Batu-Batu"
+  },
+  {
+    "id": "57587A5969000012",
+    "latitude": 2.7684838000000003,
+    "longitude": 95.85121,
+    "nama_desa": "Batu Ragi"
+  },
+  {
+    "id": "57587A5969000013",
+    "latitude": 2.3739234,
+    "longitude": 96.39442679999999,
+    "nama_desa": "Batu Ralang"
+  },
+  {
+    "id": "57587A5969000014",
+    "latitude": 2.42027,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Blang Sebel"
+  },
+  {
+    "id": "57587A5969000015",
+    "latitude": 2.6012849,
+    "longitude": 95.9185182,
+    "nama_desa": "Borengan"
+  },
+  {
+    "id": "57587A5969000016",
+    "latitude": 2.5818582,
+    "longitude": 95.9487972,
+    "nama_desa": "Bubuhan"
+  },
+  {
+    "id": "57587A5969000017",
+    "latitude": 2.6287194,
+    "longitude": 96.11559319999999,
+    "nama_desa": "Bulu Hadik"
+  },
+  {
+    "id": "57587A5969000018",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Bunga"
+  },
+  {
+    "id": "57587A5969000019",
+    "latitude": 2.5275189,
+    "longitude": 96.13944409999999,
+    "nama_desa": "Bunon"
+  },
+  {
+    "id": "57587A596900001A",
+    "latitude": 2.3938023000000004,
+    "longitude": 96.3412192,
+    "nama_desa": "Busung Indah"
+  },
+  {
+    "id": "57587A596900001B",
+    "latitude": 2.5595075,
+    "longitude": 96.1473964,
+    "nama_desa": "Dihit"
+  },
+  {
+    "id": "57587A596900001C",
+    "latitude": 2.633488,
+    "longitude": 95.89475379999999,
+    "nama_desa": "Ganang Pusako"
+  },
+  {
+    "id": "57587A596900001D",
+    "latitude": 2.5365256,
+    "longitude": 96.3146324,
+    "nama_desa": "Ganting"
+  },
+  {
+    "id": "57587A596900001E",
+    "latitude": 2.6903734,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Gunung PUTIH"
+  },
+  {
+    "id": "57587A596900001F",
+    "latitude": 2.4927041,
+    "longitude": 96.2137058,
+    "nama_desa": "Inor"
+  },
+  {
+    "id": "57587A5969000020",
+    "latitude": 2.6719258,
+    "longitude": 95.8644018,
+    "nama_desa": "Jaya Baru"
+  },
+  {
+    "id": "57587A5969000021",
+    "latitude": 2.3643802,
+    "longitude": 96.3359009,
+    "nama_desa": "Kahad"
+  },
+  {
+    "id": "57587A5969000022",
+    "latitude": 2.6368836000000004,
+    "longitude": 95.9594678,
+    "nama_desa": "Kampung Aie"
+  },
+  {
+    "id": "57587A5969000023",
+    "latitude": 2.7091297,
+    "longitude": 95.84065869999999,
+    "nama_desa": "Karya Bakti"
+  },
+  {
+    "id": "57587A5969000024",
+    "latitude": 2.3737996999999997,
+    "longitude": 96.4210475,
+    "nama_desa": "Kebun Baru"
+  },
+  {
+    "id": "57587A5969000025",
+    "latitude": 2.661813,
+    "longitude": 95.9119161,
+    "nama_desa": "Kenangan Jaya"
+  },
+  {
+    "id": "57587A5969000026",
+    "latitude": 2.4597822,
+    "longitude": 96.4130601,
+    "nama_desa": "Kota Batu"
+  },
+  {
+    "id": "57587A5969000027",
+    "latitude": 2.6486264,
+    "longitude": 96.0838065,
+    "nama_desa": "Kuala Bakti"
+  },
+  {
+    "id": "57587A5969000028",
+    "latitude": 2.5789692,
+    "longitude": 96.2004383,
+    "nama_desa": "Kuala Baru"
+  },
+  {
+    "id": "57587A5969000029",
+    "latitude": 2.5489308999999998,
+    "longitude": 96.29602829999999,
+    "nama_desa": "Kuala Makmur"
+  },
+  {
+    "id": "57587A596900002A",
+    "latitude": 2.6516254,
+    "longitude": 95.9753267,
+    "nama_desa": "Kuta Baru"
+  },
+  {
+    "id": "57587A596900002B",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama_desa": "Kuta Inang"
+  },
+  {
+    "id": "57587A596900002C",
+    "latitude": 2.5913410999999997,
+    "longitude": 95.9343664,
+    "nama_desa": "Kuta Padang"
+  },
+  {
+    "id": "57587A596900002D",
+    "latitude": 2.5198922,
+    "longitude": 96.1898262,
+    "nama_desa": "Laayon"
+  },
+  {
+    "id": "57587A596900002E",
+    "latitude": 2.4231427,
+    "longitude": 96.36781739999999,
+    "nama_desa": "Labuah"
+  },
+  {
+    "id": "57587A596900002F",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama_desa": "Labuhan Bajau"
+  },
+  {
+    "id": "57587A5969000030",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama_desa": "Labuhan Bakti"
+  },
+  {
+    "id": "57587A5969000031",
+    "latitude": 2.3833382999999997,
+    "longitude": 96.4796528,
+    "nama_desa": "Labuhan Jaya"
+  },
+  {
+    "id": "57587A5969000032",
+    "latitude": 2.7342559,
+    "longitude": 95.761583,
+    "nama_desa": "Lafakha"
+  },
+  {
+    "id": "57587A5969000033",
+    "latitude": 2.5923315,
+    "longitude": 95.98590159999999,
+    "nama_desa": "Lakubang"
+  },
+  {
+    "id": "57587A5969000034",
+    "latitude": 2.6618637,
+    "longitude": 95.90135409999999,
+    "nama_desa": "Lalla Bahagia"
+  },
+  {
+    "id": "57587A5969000035",
+    "latitude": 2.797843,
+    "longitude": 95.92512110000001,
+    "nama_desa": "Lamamek"
+  },
+  {
+    "id": "57587A5969000036",
+    "latitude": 2.6564889,
+    "longitude": 95.9911897,
+    "nama_desa": "Lamayang"
+  },
+  {
+    "id": "57587A5969000037",
+    "latitude": 2.6340443,
+    "longitude": 96.0361574,
+    "nama_desa": "Lambaya"
+  },
+  {
+    "id": "57587A5969000038",
+    "latitude": 2.8878984,
+    "longitude": 95.7773898,
+    "nama_desa": "Lamerem"
+  },
+  {
+    "id": "57587A5969000039",
+    "latitude": 2.816823,
+    "longitude": 95.739082,
+    "nama_desa": "Langi"
+  },
+  {
+    "id": "57587A596900003A",
+    "latitude": 2.4678052,
+    "longitude": 96.2774298,
+    "nama_desa": "Lantik"
+  },
+  {
+    "id": "57587A596900003B",
+    "latitude": 2.4183805,
+    "longitude": 96.3359009,
+    "nama_desa": "Lanting"
+  },
+  {
+    "id": "57587A596900003C",
+    "latitude": 2.408607,
+    "longitude": 96.3252658,
+    "nama_desa": "Lasikin"
+  },
+  {
+    "id": "57587A596900003D",
+    "latitude": 2.5926055999999997,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Latak Ayah"
+  },
+  {
+    "id": "57587A596900003E",
+    "latitude": 2.4596278,
+    "longitude": 96.4450158,
+    "nama_desa": "Lataling"
+  },
+  {
+    "id": "57587A596900003F",
+    "latitude": 2.6416441,
+    "longitude": 95.99647829999999,
+    "nama_desa": "Latitik"
+  },
+  {
+    "id": "57587A5969000040",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "57587A5969000041",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "57587A5969000042",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "57587A5969000043",
+    "latitude": 2.5794826,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lauke"
+  },
+  {
+    "id": "57587A5969000044",
+    "latitude": 2.598543,
+    "longitude": 95.9766484,
+    "nama_desa": "Lauree"
+  },
+  {
+    "id": "57587A5969000045",
+    "latitude": 2.7130096,
+    "longitude": 96.0573302,
+    "nama_desa": "Layabaung"
+  },
+  {
+    "id": "57587A5969000046",
+    "latitude": 2.4431975,
+    "longitude": 96.28274309999999,
+    "nama_desa": "Leubang"
+  },
+  {
+    "id": "57587A5969000047",
+    "latitude": 2.4726224,
+    "longitude": 96.2986857,
+    "nama_desa": "Leubang Hulu"
+  },
+  {
+    "id": "57587A5969000048",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama_desa": "Lewak"
+  },
+  {
+    "id": "57587A5969000049",
+    "latitude": 2.8698566,
+    "longitude": 95.90663479999999,
+    "nama_desa": "Lhok Bikhau"
+  },
+  {
+    "id": "57587A596900004A",
+    "latitude": 2.7690004,
+    "longitude": 95.7457805,
+    "nama_desa": "Lhok Dalam"
+  },
+  {
+    "id": "57587A596900004B",
+    "latitude": 2.8777511,
+    "longitude": 95.8195616,
+    "nama_desa": "Lhok Makmur"
+  },
+  {
+    "id": "57587A596900004C",
+    "latitude": 2.8680355,
+    "longitude": 95.7773898,
+    "nama_desa": "Lhok Pauh"
+  },
+  {
+    "id": "57587A596900004D",
+    "latitude": 2.5093305999999997,
+    "longitude": 96.33856,
+    "nama_desa": "Linggi"
+  },
+  {
+    "id": "57587A596900004E",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama_desa": "Luan Balu"
+  },
+  {
+    "id": "57587A596900004F",
+    "latitude": 2.6289783,
+    "longitude": 96.06262459999999,
+    "nama_desa": "Luan Sorep"
+  },
+  {
+    "id": "57587A5969000050",
+    "latitude": 2.7938052,
+    "longitude": 95.7405139,
+    "nama_desa": "Lubuk Baik"
+  },
+  {
+    "id": "57587A5969000051",
+    "latitude": 2.4920690999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Lugu"
+  },
+  {
+    "id": "57587A5969000052",
+    "latitude": 2.6881014999999997,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lugu Sebahak"
+  },
+  {
+    "id": "57587A5969000053",
+    "latitude": 2.7883023,
+    "longitude": 95.85121,
+    "nama_desa": "Malasin"
+  },
+  {
+    "id": "57587A5969000054",
+    "latitude": 2.3939007,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Matanurung"
+  },
+  {
+    "id": "57587A5969000055",
+    "latitude": 2.4803655,
+    "longitude": 96.22166779999999,
+    "nama_desa": "Maudil"
+  },
+  {
+    "id": "57587A5969000056",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama_desa": "Meunafa"
+  },
+  {
+    "id": "57587A5969000057",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama_desa": "Miteum"
+  },
+  {
+    "id": "57587A5969000058",
+    "latitude": 2.7177153,
+    "longitude": 96.1049958,
+    "nama_desa": "Muara Aman"
+  },
+  {
+    "id": "57587A5969000059",
+    "latitude": 2.6969271999999997,
+    "longitude": 95.8063797,
+    "nama_desa": "Mutiara"
+  },
+  {
+    "id": "57587A596900005A",
+    "latitude": 2.495863,
+    "longitude": 96.174797,
+    "nama_desa": "Naibos"
+  },
+  {
+    "id": "57587A596900005B",
+    "latitude": 2.4827627999999997,
+    "longitude": 96.2349399,
+    "nama_desa": "Nancala"
+  },
+  {
+    "id": "57587A596900005C",
+    "latitude": 2.4010800999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Nancawa"
+  },
+  {
+    "id": "57587A596900005D",
+    "latitude": 2.6518799,
+    "longitude": 95.9224799,
+    "nama_desa": "Nasreuhe"
+  },
+  {
+    "id": "57587A596900005E",
+    "latitude": 2.6870103999999997,
+    "longitude": 95.8116522,
+    "nama_desa": "Padang Unoi"
+  },
+  {
+    "id": "57587A596900005F",
+    "latitude": 2.7068461999999998,
+    "longitude": 95.8011078,
+    "nama_desa": "Panton Lawe"
+  },
+  {
+    "id": "57587A5969000060",
+    "latitude": 2.1014264,
+    "longitude": 96.6317461,
+    "nama_desa": "Pasir Tinggi"
+  },
+  {
+    "id": "57587A5969000061",
+    "latitude": 2.4768741999999997,
+    "longitude": 96.4370254,
+    "nama_desa": "Pulau Bangkalak"
+  },
+  {
+    "id": "57587A596A000062",
+    "latitude": 2.6496098999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Pulau Siumat"
+  },
+  {
+    "id": "57587A596A000063",
+    "latitude": 2.3525366,
+    "longitude": 96.24290450000001,
+    "nama_desa": "Pulau Teupah"
+  },
+  {
+    "id": "57587A596A000064",
+    "latitude": 2.5993149,
+    "longitude": 96.0732146,
+    "nama_desa": "Putra Jaya"
+  },
+  {
+    "id": "57587A596A000065",
+    "latitude": 2.4581203,
+    "longitude": 96.2455597,
+    "nama_desa": "Salur"
+  },
+  {
+    "id": "57587A596A000066",
+    "latitude": 2.4532531,
+    "longitude": 96.2349399,
+    "nama_desa": "Salur Lasengalu"
+  },
+  {
+    "id": "57587A596A000067",
+    "latitude": 2.4973981,
+    "longitude": 96.2614927,
+    "nama_desa": "Salur Latun"
+  },
+  {
+    "id": "57587A596A000068",
+    "latitude": 2.6186914999999997,
+    "longitude": 96.1473964,
+    "nama_desa": "Sambay"
+  },
+  {
+    "id": "57587A596A000069",
+    "latitude": 2.897344,
+    "longitude": 95.8723182,
+    "nama_desa": "Sanggiran"
+  },
+  {
+    "id": "57587A596A00006A",
+    "latitude": 2.6588173999999998,
+    "longitude": 96.0202827,
+    "nama_desa": "Sebbe"
+  },
+  {
+    "id": "57587A596A00006B",
+    "latitude": 2.5217274,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Sefoyan"
+  },
+  {
+    "id": "57587A596A00006C",
+    "latitude": 2.7330109,
+    "longitude": 96.01499199999999,
+    "nama_desa": "Sembilan"
+  },
+  {
+    "id": "57587A596A00006D",
+    "latitude": 2.3520556999999997,
+    "longitude": 96.3491975,
+    "nama_desa": "Seneubuk"
+  },
+  {
+    "id": "57587A596A00006E",
+    "latitude": 2.8282295,
+    "longitude": 95.79847199999999,
+    "nama_desa": "Serafon"
+  },
+  {
+    "id": "57587A596A00006F",
+    "latitude": 2.6073858,
+    "longitude": 95.93304549999999,
+    "nama_desa": "Sibuluh"
+  },
+  {
+    "id": "57587A596A000070",
+    "latitude": 2.7533385,
+    "longitude": 95.9092754,
+    "nama_desa": "Sigulai"
+  },
+  {
+    "id": "57587A596A000071",
+    "latitude": 2.5373961,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Silengas"
+  },
+  {
+    "id": "57587A596A000072",
+    "latitude": 2.4318592,
+    "longitude": 96.34254890000001,
+    "nama_desa": "Simpang Abail"
+  },
+  {
+    "id": "57587A596A000073",
+    "latitude": 2.4718899999999997,
+    "longitude": 96.36839300000001,
+    "nama_desa": "Sinabang"
+  },
+  {
+    "id": "57587A596A000074",
+    "latitude": 2.7481505999999998,
+    "longitude": 95.956825,
+    "nama_desa": "Sinar Bahagia"
+  },
+  {
+    "id": "57587A596A000075",
+    "latitude": 2.457845,
+    "longitude": 96.3040008,
+    "nama_desa": "Sital"
+  },
+  {
+    "id": "57587A596A000076",
+    "latitude": 2.4430727000000005,
+    "longitude": 96.3093164,
+    "nama_desa": "Situbuk"
+  },
+  {
+    "id": "57587A596A000077",
+    "latitude": 2.5309322,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Situfa Jaya"
+  },
+  {
+    "id": "57587A596A000078",
+    "latitude": 2.5911418999999998,
+    "longitude": 95.9766484,
+    "nama_desa": "Suak Baru"
+  },
+  {
+    "id": "57587A596A000079",
+    "latitude": 2.4304487,
+    "longitude": 96.3811207,
+    "nama_desa": "Suak Buluh"
+  },
+  {
+    "id": "57587A596A00007A",
+    "latitude": 2.3716299999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Suak Lamatan"
+  },
+  {
+    "id": "57587A596A00007B",
+    "latitude": 2.6273335,
+    "longitude": 95.890794,
+    "nama_desa": "Suak Manang"
+  },
+  {
+    "id": "57587A596A00007C",
+    "latitude": 2.4331188999999998,
+    "longitude": 96.3359009,
+    "nama_desa": "Sua-Sua"
+  },
+  {
+    "id": "57587A596A00007D",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama_desa": "Suka Jaya"
+  },
+  {
+    "id": "57587A596A00007E",
+    "latitude": 2.4771837999999997,
+    "longitude": 96.3731384,
+    "nama_desa": "Suka Karya"
+  },
+  {
+    "id": "57587A596A00007F",
+    "latitude": 2.4811460999999997,
+    "longitude": 96.3801228,
+    "nama_desa": "Suka Maju"
+  },
+  {
+    "id": "57587A596A000080",
+    "latitude": 2.6693658,
+    "longitude": 95.88287509999999,
+    "nama_desa": "Tameng"
+  },
+  {
+    "id": "57587A596A000081",
+    "latitude": 2.6819395999999998,
+    "longitude": 95.8380212,
+    "nama_desa": "Tamon Jaya"
+  },
+  {
+    "id": "57587A596A000082",
+    "latitude": 2.6183769999999997,
+    "longitude": 96.21105209999999,
+    "nama_desa": "Tanjung Raya"
+  },
+  {
+    "id": "57587A596A000083",
+    "latitude": 2.3553241,
+    "longitude": 96.43835709999999,
+    "nama_desa": "Trans Meranti"
+  },
+  {
+    "id": "57587A596A000084",
+    "latitude": 2.8873017,
+    "longitude": 95.8934338,
+    "nama_desa": "Ujung Harapan"
+  },
+  {
+    "id": "57587A596A000085",
+    "latitude": 2.6172835,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Ujung Padang"
+  },
+  {
+    "id": "57587A596A000086",
+    "latitude": 2.6995888999999997,
+    "longitude": 95.7668515,
+    "nama_desa": "Ujung Salang"
+  },
+  {
+    "id": "57587A596A000087",
+    "latitude": 2.5490866999999997,
+    "longitude": 96.2641486,
+    "nama_desa": "Ujung Tinggi"
+  },
+  {
+    "id": "57587A596A000088",
+    "latitude": 2.3787561,
+    "longitude": 96.41039789999999,
+    "nama_desa": "Ulul Mayang"
+  },
+  {
+    "id": "57587A596A000089",
+    "latitude": 2.6283236,
+    "longitude": 95.942292,
+    "nama_desa": "Wellangkum"
+  },
+  {
+    "id": "57587A596A00008A",
+    "latitude": 2.6887819,
+    "longitude": 95.956825,
+    "nama_desa": "Wel Wel"
+  },
+  {
+    "id": "DWVekDwCQi0",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "4670305576000001",
+    "latitude": 2.751289,
+    "longitude": 96.079051,
+    "nama": "Layabaung"
+  },
+  {
+    "id": "4670305576000002",
+    "latitude": 2.768705,
+    "longitude": 96.005853,
+    "nama": "Sembilan"
+  },
+  {
+    "id": "4670305577000003",
+    "latitude": 2.428977,
+    "longitude": 96.294333,
+    "nama": "Sital"
+  },
+  {
+    "id": "4670305577000004",
+    "latitude": 2.450548,
+    "longitude": 96.291759,
+    "nama": "Leubang Hulu"
+  },
+  {
+    "id": "4670305577000005",
+    "latitude": 2.432786,
+    "longitude": 96.280583,
+    "nama": "Leubang"
+  },
+  {
+    "id": "4670305577000006",
+    "latitude": 2.434203,
+    "longitude": 96.266656,
+    "nama": "Awe Seubel"
+  },
+  {
+    "id": "4670305577000007",
+    "latitude": 2.828492,
+    "longitude": 95.927321,
+    "nama": "Batu Ragi"
+  },
+  {
+    "id": "4670305577000008",
+    "latitude": 2.439233,
+    "longitude": 96.248992,
+    "nama": "Awe Kecil"
+  },
+  {
+    "id": "4670305577000009",
+    "latitude": 2.442355,
+    "longitude": 96.24154,
+    "nama": "Salur"
+  },
+  {
+    "id": "467030557700000A",
+    "latitude": 2.466153,
+    "longitude": 96.246296,
+    "nama": "Salur Latun"
+  },
+  {
+    "id": "467030557700000B",
+    "latitude": 2.44164,
+    "longitude": 96.2378,
+    "nama": "Salur Lasengalu"
+  },
+  {
+    "id": "467030557700000C",
+    "latitude": 2.830858,
+    "longitude": 95.91339,
+    "nama": "Babul Makmur"
+  },
+  {
+    "id": "467030557700000D",
+    "latitude": 2.849894,
+    "longitude": 95.911937,
+    "nama": "Miteum"
+  },
+  {
+    "id": "467030557700000E",
+    "latitude": 2.450774,
+    "longitude": 96.226567,
+    "nama": "Nancala"
+  },
+  {
+    "id": "467030557700000F",
+    "latitude": 2.467608,
+    "longitude": 96.21438,
+    "nama": "Maudil"
+  },
+  {
+    "id": "4670305577000010",
+    "latitude": 2.897583,
+    "longitude": 95.895663,
+    "nama": "Ujung Harapan"
+  },
+  {
+    "id": "4670305577000011",
+    "latitude": 2.483939,
+    "longitude": 96.194345,
+    "nama": "Inor"
+  },
+  {
+    "id": "4670305577000012",
+    "latitude": 2.488617,
+    "longitude": 96.185139,
+    "nama": "Naibos"
+  },
+  {
+    "id": "4670305577000013",
+    "latitude": 2.903635,
+    "longitude": 95.879456,
+    "nama": "Sanggiran"
+  },
+  {
+    "id": "4670305577000014",
+    "latitude": 2.49074,
+    "longitude": 96.176771,
+    "nama": "Laayon"
+  },
+  {
+    "id": "4670305577000015",
+    "latitude": 2.34206,
+    "longitude": 96.354372,
+    "nama": "Sineubuk"
+  },
+  {
+    "id": "4670305577000016",
+    "latitude": 2.506874,
+    "longitude": 96.165842,
+    "nama": "Angkeo"
+  },
+  {
+    "id": "4670305577000017",
+    "latitude": 2.345556,
+    "longitude": 96.366463,
+    "nama": "Suak Lamatan"
+  },
+  {
+    "id": "4670305577000018",
+    "latitude": 2.518565,
+    "longitude": 96.150388,
+    "nama": "Bunon"
+  },
+  {
+    "id": "4670305577000019",
+    "latitude": 2.86226,
+    "longitude": 95.89449,
+    "nama": "Amabaan"
+  },
+  {
+    "id": "467030557700001A",
+    "latitude": 2.347393,
+    "longitude": 96.372358,
+    "nama": "Alus- Alus"
+  },
+  {
+    "id": "467030557700001B",
+    "latitude": 2.525096,
+    "longitude": 96.12751,
+    "nama": "Silengas"
+  },
+  {
+    "id": "467030557700001C",
+    "latitude": 2.837187,
+    "longitude": 95.913948,
+    "nama": "Malasin"
+  },
+  {
+    "id": "467030557700001D",
+    "latitude": 2.337431,
+    "longitude": 96.400514,
+    "nama": "Batu Ralang"
+  },
+  {
+    "id": "467030557700001E",
+    "latitude": 2.332214,
+    "longitude": 96.409956,
+    "nama": "Ulul Mayang"
+  },
+  {
+    "id": "467030557700001F",
+    "latitude": 2.544501,
+    "longitude": 96.114482,
+    "nama": "Dihit"
+  },
+  {
+    "id": "4670305577000020",
+    "latitude": 2.608484,
+    "longitude": 96.237594,
+    "nama": "Kuala Baru"
+  },
+  {
+    "id": "4670305577000021",
+    "latitude": 2.334243,
+    "longitude": 96.422057,
+    "nama": "Kebun Baru"
+  },
+  {
+    "id": "4670305577000022",
+    "latitude": 2.622554,
+    "longitude": 96.219289,
+    "nama": "Tanjung Raya"
+  },
+  {
+    "id": "4670305577000023",
+    "latitude": 2.332419,
+    "longitude": 96.429496,
+    "nama": "Badegong"
+  },
+  {
+    "id": "4670305577000024",
+    "latitude": 2.554771,
+    "longitude": 96.093875,
+    "nama": "Situfa Jaya"
+  },
+  {
+    "id": "4670305577000025",
+    "latitude": 2.570857,
+    "longitude": 96.280685,
+    "nama": "Ujung TInggi"
+  },
+  {
+    "id": "4670305578000026",
+    "latitude": 2.570641,
+    "longitude": 96.074364,
+    "nama": "Lauke"
+  },
+  {
+    "id": "4670305578000027",
+    "latitude": 2.356463,
+    "longitude": 96.43511,
+    "nama": "Trans Meranti"
+  },
+  {
+    "id": "4670305578000028",
+    "latitude": 2.643288,
+    "longitude": 96.193066,
+    "nama": "Sambai"
+  },
+  {
+    "id": "4670305578000029",
+    "latitude": 2.556488,
+    "longitude": 96.314181,
+    "nama": "Kuala Makmur"
+  },
+  {
+    "id": "467030557800002A",
+    "latitude": 2.359286,
+    "longitude": 96.435462,
+    "nama": "Trans Jerenge"
+  },
+  {
+    "id": "467030557800002B",
+    "latitude": 2.356602,
+    "longitude": 96.442538,
+    "nama": "latiung"
+  },
+  {
+    "id": "467030557800002C",
+    "latitude": 2.632375,
+    "longitude": 96.203881,
+    "nama": "Luan Balu"
+  },
+  {
+    "id": "467030557800002D",
+    "latitude": 2.580931,
+    "longitude": 96.044815,
+    "nama": "Putra Jaya"
+  },
+  {
+    "id": "467030557800002E",
+    "latitude": 2.629875,
+    "longitude": 96.110579,
+    "nama": "Bulu Hadik"
+  },
+  {
+    "id": "467030557800002F",
+    "latitude": 2.548806,
+    "longitude": 96.333822,
+    "nama": "Ganting"
+  },
+  {
+    "id": "4670305578000030",
+    "latitude": 2.357391,
+    "longitude": 96.489947,
+    "nama": "Pasir Tinggi"
+  },
+  {
+    "id": "4670305578000031",
+    "latitude": 2.591496,
+    "longitude": 96.005366,
+    "nama": "Luan Sorep"
+  },
+  {
+    "id": "4670305578000032",
+    "latitude": 2.378067,
+    "longitude": 96.490182,
+    "nama": "Labuhan Jaya"
+  },
+  {
+    "id": "4670305578000033",
+    "latitude": 2.385597,
+    "longitude": 96.490574,
+    "nama": "Labuhan Bajau"
+  },
+  {
+    "id": "4670305578000034",
+    "latitude": 2.589355,
+    "longitude": 95.997191,
+    "nama": "Lambaya"
+  },
+  {
+    "id": "4670305578000035",
+    "latitude": 2.661399,
+    "longitude": 96.092638,
+    "nama": "Kuala Bakti"
+  },
+  {
+    "id": "4670305578000036",
+    "latitude": 2.599416,
+    "longitude": 95.985669,
+    "nama": "Sebbe"
+  },
+  {
+    "id": "4670305578000037",
+    "latitude": 2.531991,
+    "longitude": 96.33525,
+    "nama": "Sefoyan"
+  },
+  {
+    "id": "4670305578000038",
+    "latitude": 2.686673,
+    "longitude": 96.10526,
+    "nama": "Lugu Sekbahak"
+  },
+  {
+    "id": "4670305578000039",
+    "latitude": 2.604811,
+    "longitude": 95.970408,
+    "nama": "Lamayang"
+  },
+  {
+    "id": "467030557800003A",
+    "latitude": 2.516298,
+    "longitude": 96.347449,
+    "nama": "Linggi"
+  },
+  {
+    "id": "467030557800003B",
+    "latitude": 2.600993,
+    "longitude": 95.969617,
+    "nama": "Kuta Baru"
+  },
+  {
+    "id": "467030557800003C",
+    "latitude": 2.692944,
+    "longitude": 96.141566,
+    "nama": "Gunung Putih"
+  },
+  {
+    "id": "467030557900003D",
+    "latitude": 2.593583,
+    "longitude": 95.968628,
+    "nama": "Kampung Aie"
+  },
+  {
+    "id": "467030557900003E",
+    "latitude": 2.496955,
+    "longitude": 96.36359,
+    "nama": "Lugu"
+  },
+  {
+    "id": "467030557900003F",
+    "latitude": 2.700778,
+    "longitude": 96.134813,
+    "nama": "Babussalam"
+  },
+  {
+    "id": "4670305579000040",
+    "latitude": 2.485772,
+    "longitude": 96.370548,
+    "nama": "Amaiteng"
+  },
+  {
+    "id": "4670305579000041",
+    "latitude": 2.588874,
+    "longitude": 95.958339,
+    "nama": "Wel-Wwel"
+  },
+  {
+    "id": "4670305579000042",
+    "latitude": 2.480935,
+    "longitude": 96.375386,
+    "nama": "Suka Karya"
+  },
+  {
+    "id": "4670305579000043",
+    "latitude": 2.428508,
+    "longitude": 96.455544,
+    "nama": "Blang Sebel"
+  },
+  {
+    "id": "4670305579000044",
+    "latitude": 2.709301,
+    "longitude": 96.115362,
+    "nama": "Muara Aman"
+  },
+  {
+    "id": "4670305579000045",
+    "latitude": 2.426905,
+    "longitude": 96.303014,
+    "nama": "Situbuk"
+  },
+  {
+    "id": "4670305579000046",
+    "latitude": 2.590253,
+    "longitude": 95.977353,
+    "nama": "Suak Baru"
+  },
+  {
+    "id": "4670305579000047",
+    "latitude": 2.439262,
+    "longitude": 96.46273,
+    "nama": "Ana'o"
+  },
+  {
+    "id": "4670305579000048",
+    "latitude": 2.603606,
+    "longitude": 95.905227,
+    "nama": "Bunga"
+  },
+  {
+    "id": "4670305579000049",
+    "latitude": 2.456785,
+    "longitude": 96.456755,
+    "nama": "Lataling"
+  },
+  {
+    "id": "467030557900004A",
+    "latitude": 2.424108,
+    "longitude": 96.314565,
+    "nama": "Batu-Batu"
+  },
+  {
+    "id": "467030557900004B",
+    "latitude": 2.720173,
+    "longitude": 95.760185,
+    "nama": "Lafakha"
+  },
+  {
+    "id": "467030557900004C",
+    "latitude": 2.616849,
+    "longitude": 95.89127,
+    "nama": "Nasrehe"
+  },
+  {
+    "id": "467030557900004D",
+    "latitude": 2.752242,
+    "longitude": 95.70721,
+    "nama": "Lhok Dalam"
+  },
+  {
+    "id": "467030557900004E",
+    "latitude": 2.41458,
+    "longitude": 96.319992,
+    "nama": "Sua-Sua"
+  },
+  {
+    "id": "467030557900004F",
+    "latitude": 2.624367,
+    "longitude": 95.891958,
+    "nama": "Suak Manang"
+  },
+  {
+    "id": "4670305579000050",
+    "latitude": 2.631054,
+    "longitude": 95.8901,
+    "nama": "Ganang Pusako"
+  },
+  {
+    "id": "4670305579000051",
+    "latitude": 2.40828,
+    "longitude": 96.325527,
+    "nama": "Lasikin"
+  },
+  {
+    "id": "4670305579000052",
+    "latitude": 2.409272,
+    "longitude": 96.334179,
+    "nama": "Lanting"
+  },
+  {
+    "id": "4670305579000053",
+    "latitude": 2.64428,
+    "longitude": 95.870645,
+    "nama": "Tameng"
+  },
+  {
+    "id": "4670305579000054",
+    "latitude": 2.395366,
+    "longitude": 96.337115,
+    "nama": "Busung Indah"
+  },
+  {
+    "id": "4670305579000055",
+    "latitude": 2.845537,
+    "longitude": 95.779531,
+    "nama": "Serafon"
+  },
+  {
+    "id": "467030557A000056",
+    "latitude": 2.849204,
+    "longitude": 95.769675,
+    "nama": "Lhok Pauh"
+  },
+  {
+    "id": "467030557A000057",
+    "latitude": 2.354945,
+    "longitude": 96.331643,
+    "nama": "Kahad"
+  },
+  {
+    "id": "467030557A000058",
+    "latitude": 2.646871,
+    "longitude": 95.85186,
+    "nama": "Jaya Baru"
+  },
+  {
+    "id": "467030557A000059",
+    "latitude": 2.646783,
+    "longitude": 95.835133,
+    "nama": "Meunafa"
+  },
+  {
+    "id": "467030557A00005A",
+    "latitude": 2.884516,
+    "longitude": 95.771529,
+    "nama": "Lamerem"
+  },
+  {
+    "id": "467030557A00005B",
+    "latitude": 2.389857,
+    "longitude": 96.315485,
+    "nama": "Matanurung"
+  },
+  {
+    "id": "467030557B00005C",
+    "latitude": 2.409877,
+    "longitude": 96.341351,
+    "nama": "Simpang Abail"
+  },
+  {
+    "id": "467030557B00005D",
+    "latitude": 2.414122,
+    "longitude": 96.34712,
+    "nama": "Abail"
+  },
+  {
+    "id": "467030557B00005E",
+    "latitude": 2.654668,
+    "longitude": 95.813028,
+    "nama": "Karya Bakti"
+  },
+  {
+    "id": "467030557B00005F",
+    "latitude": 2.419797,
+    "longitude": 96.356283,
+    "nama": "Labuah"
+  },
+  {
+    "id": "467030557B000060",
+    "latitude": 2.661041,
+    "longitude": 95.798466,
+    "nama": "padang Unoi"
+  },
+  {
+    "id": "467030557B000061",
+    "latitude": 2.922954,
+    "longitude": 95.804079,
+    "nama": "Lewak"
+  },
+  {
+    "id": "467030557B000062",
+    "latitude": 2.66935,
+    "longitude": 95.794965,
+    "nama": "Mutiara"
+  },
+  {
+    "id": "467030557B000063",
+    "latitude": 2.443482,
+    "longitude": 96.374955,
+    "nama": "Suak Buluh"
+  },
+  {
+    "id": "467030557B000064",
+    "latitude": 2.681175,
+    "longitude": 95.786343,
+    "nama": "Panton Lawe"
+  },
+  {
+    "id": "467030557B000065",
+    "latitude": 2.460098,
+    "longitude": 96.378217,
+    "nama": "Air Dingin"
+  },
+  {
+    "id": "467030557B000066",
+    "latitude": 2.582053,
+    "longitude": 95.948454,
+    "nama": "BUbuhan"
+  },
+  {
+    "id": "467030557B000067",
+    "latitude": 2.588765,
+    "longitude": 95.940591,
+    "nama": "Kuta Inang"
+  },
+  {
+    "id": "467030557B000068",
+    "latitude": 2.475951,
+    "longitude": 96.38033,
+    "nama": "Sinabang"
+  },
+  {
+    "id": "467030557B000069",
+    "latitude": 2.588443,
+    "longitude": 95.928708,
+    "nama": "Latak Ayah"
+  },
+  {
+    "id": "467030557B00006A",
+    "latitude": 2.471998,
+    "longitude": 96.378762,
+    "nama": "Suka Jaya"
+  },
+  {
+    "id": "467030557B00006B",
+    "latitude": 2.598025,
+    "longitude": 95.920251,
+    "nama": "Borengan"
+  },
+  {
+    "id": "467030557B00006C",
+    "latitude": 2.604615,
+    "longitude": 95.923857,
+    "nama": "Ujung Padang"
+  },
+  {
+    "id": "467030557B00006D",
+    "latitude": 2.588662,
+    "longitude": 95.936266,
+    "nama": "Kuta Padang"
+  },
+  {
+    "id": "467030557C00006E",
+    "latitude": 2.593967,
+    "longitude": 95.940847,
+    "nama": "Sibuluh"
+  },
+  {
+    "id": "467030557C00006F",
+    "latitude": 2.585876,
+    "longitude": 95.937124,
+    "nama": "Amarabu"
+  },
+  {
+    "id": "467030557C000070",
+    "latitude": 2.595628,
+    "longitude": 95.973063,
+    "nama": "laure'e"
+  },
+  {
+    "id": "467030557C000071",
+    "latitude": 2.608917,
+    "longitude": 95.973327,
+    "nama": "Latitik"
+  },
+  {
+    "id": "467030557C000072",
+    "latitude": 2.464417,
+    "longitude": 96.378545,
+    "nama": "Ameria Bahagia"
+  },
+  {
+    "id": "467030557C000073",
+    "latitude": 2.480695,
+    "longitude": 96.379456,
+    "nama": "Suka Maju"
+  },
+  {
+    "id": "467030557C000074",
+    "latitude": 2.462324,
+    "longitude": 96.411264,
+    "nama": "Kota Batu"
+  },
+  {
+    "id": "467030557C000075",
+    "latitude": 2.407348,
+    "longitude": 96.48291,
+    "nama": "Labuhan Bakti"
+  },
+  {
+    "id": "467030557C000076",
+    "latitude": 2.363342,
+    "longitude": 96.42861,
+    "nama": "Trans Baru"
+  },
+  {
+    "id": "467030557C000077",
+    "latitude": 2.47464,
+    "longitude": 96.429438,
+    "nama": "Pulau Bengkalak"
+  },
+  {
+    "id": "467030557C000078",
+    "latitude": 2.589407,
+    "longitude": 96.247585,
+    "nama": "Air Pinang"
+  },
+  {
+    "id": "467030557C000079",
+    "latitude": 2.789121,
+    "longitude": 95.977829,
+    "nama": "Sinar Bahagia"
+  },
+  {
+    "id": "467030557C00007A",
+    "latitude": 2.807089,
+    "longitude": 95.962977,
+    "nama": "Sigulai"
+  },
+  {
+    "id": "467030557C00007B",
+    "latitude": 2.813224,
+    "longitude": 95.951261,
+    "nama": "Lamamek"
+  },
+  {
+    "id": "467030557C00007C",
+    "latitude": 2.868247,
+    "longitude": 95.913127,
+    "nama": "Lhok Bikhao"
+  },
+  {
+    "id": "467030557C00007D",
+    "latitude": 2.909713,
+    "longitude": 95.839092,
+    "nama": "Lhok Makmur"
+  },
+  {
+    "id": "467030557C00007E",
+    "latitude": 2.823368,
+    "longitude": 95.755888,
+    "nama": "Langi"
+  },
+  {
+    "id": "467030557C00007F",
+    "latitude": 2.805408,
+    "longitude": 95.715418,
+    "nama": "Lubuk Baik"
+  },
+  {
+    "id": "467030557C000080",
+    "latitude": 2.700359,
+    "longitude": 95.764771,
+    "nama": "Ujung Salang"
+  },
+  {
+    "id": "467030557C000081",
+    "latitude": 2.689427,
+    "longitude": 95.77779,
+    "nama": "Along"
+  },
+  {
+    "id": "467030557C000082",
+    "latitude": 2.653752,
+    "longitude": 95.823993,
+    "nama": "Tamon Jaya"
+  },
+  {
+    "id": "467030557C000083",
+    "latitude": 2.633695,
+    "longitude": 95.883292,
+    "nama": "Lalla Bahagia"
+  },
+  {
+    "id": "467030557C000084",
+    "latitude": 2.639431,
+    "longitude": 95.896204,
+    "nama": "Kenangan Jaya"
+  },
+  {
+    "id": "467030557C000085",
+    "latitude": 2.589409,
+    "longitude": 95.952642,
+    "nama": "Wellangkum"
+  },
+  {
+    "id": "467030557C000086",
+    "latitude": 2.587143,
+    "longitude": 95.988548,
+    "nama": "Lakubang"
+  },
+  {
+    "id": "467030557C000087",
+    "latitude": 2.435236,
+    "longitude": 96.259237,
+    "nama": "Lantik"
+  },
+  {
+    "id": "467030557C000088",
+    "latitude": 2.401441,
+    "longitude": 96.35814,
+    "nama": "Nancawa"
+  },
+  {
+    "id": "467030557C000089",
+    "latitude": 2.649589,
+    "longitude": 96.39032,
+    "nama": "Pulau Siumat"
+  },
+  {
+    "id": "467030557C00008A",
+    "latitude": 2.454427,
+    "longitude": 96.397912,
+    "nama": "bts airdingin-kt.batu"
+  },
+  {
+    "id": "467030557C00008B",
+    "latitude": 2.359483,
+    "longitude": 96.241874,
+    "nama": "Pulau Teupah"
+  },
+  {
+    "id": "J7F-wKxG1eE",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "55715131E0000001",
+    "latitude": 2.6903734,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Gunung Putih"
+  },
+  {
+    "id": "55715131E0000002",
+    "latitude": 2.6607913,
+    "longitude": 96.0925817,
+    "nama_desa": "Kahad"
+  },
+  {
+    "id": "55715131E0000003",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama_desa": "Kuta Inang"
+  },
+  {
+    "id": "55715131E0000004",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama_desa": "Labuhan Bajau"
+  },
+  {
+    "id": "55715131E0000005",
+    "latitude": 2.6618637,
+    "longitude": 95.90135409999999,
+    "nama_desa": "Lalla Bahagia"
+  },
+  {
+    "id": "55715131E0000006",
+    "latitude": 2.816823,
+    "longitude": 95.739082,
+    "nama_desa": "Langi"
+  },
+  {
+    "id": "55715131E0000007",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "55715131E0000008",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "55715131E0000009",
+    "latitude": 2.3613744,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Latiung"
+  },
+  {
+    "id": "55715131E000000A",
+    "latitude": 2.7130096,
+    "longitude": 96.0573302,
+    "nama_desa": "Layabaung"
+  },
+  {
+    "id": "55715131E000000B",
+    "latitude": 2.4726224,
+    "longitude": 96.2986857,
+    "nama_desa": "Leubang Hulu"
+  },
+  {
+    "id": "55715131E000000C",
+    "latitude": 2.6881014999999997,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lugu Sebahak"
+  },
+  {
+    "id": "55715131E000000D",
+    "latitude": 2.7883023,
+    "longitude": 95.85121,
+    "nama_desa": "Malasin"
+  },
+  {
+    "id": "55715131E000000E",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama_desa": "Meunafa"
+  },
+  {
+    "id": "55715131E000000F",
+    "latitude": 2.495863,
+    "longitude": 96.174797,
+    "nama_desa": "Naibos"
+  },
+  {
+    "id": "55715131E0000010",
+    "latitude": 2.6518799,
+    "longitude": 95.9224799,
+    "nama_desa": "Nasreuhe"
+  },
+  {
+    "id": "55715131E0000011",
+    "latitude": 2.4973981,
+    "longitude": 96.2614927,
+    "nama_desa": "Salur Latun"
+  },
+  {
+    "id": "55715131E0000012",
+    "latitude": 2.4318592,
+    "longitude": 96.34254890000001,
+    "nama_desa": "Simpang Abail"
+  },
+  {
+    "id": "55715131E0000013",
+    "latitude": 2.6172835,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Ujung Padang"
+  },
+  {
+    "id": "55715131E0000014",
+    "latitude": 2.6995888999999997,
+    "longitude": 95.7668515,
+    "nama_desa": "Ujung Salang"
+  },
+  {
+    "id": "55715131E0000015",
+    "latitude": 2.3787561,
+    "longitude": 96.41039789999999,
+    "nama_desa": "Ulul Mayang"
+  },
+  {
+    "id": "55715131E0000016",
+    "latitude": 2.4232427999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Abail"
+  },
+  {
+    "id": "55715131E0000017",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Air Dingin"
+  },
+  {
+    "id": "55715131E0000018",
+    "latitude": 2.5541948,
+    "longitude": 96.22697629999999,
+    "nama_desa": "Air Pinang"
+  },
+  {
+    "id": "55715131E0000019",
+    "latitude": 2.7068966999999997,
+    "longitude": 95.7905653,
+    "nama_desa": "Along"
+  },
+  {
+    "id": "55715131E000001A",
+    "latitude": 2.3715317,
+    "longitude": 96.3811207,
+    "nama_desa": "Alus Alus"
+  },
+  {
+    "id": "55715131E000001B",
+    "latitude": 2.8577329,
+    "longitude": 95.85121,
+    "nama_desa": "Amabaan"
+  },
+  {
+    "id": "55715131E000001C",
+    "latitude": 2.4821535,
+    "longitude": 96.3624968,
+    "nama_desa": "Amaiteng Mulia"
+  },
+  {
+    "id": "55715131E000001D",
+    "latitude": 2.5814616,
+    "longitude": 95.9370081,
+    "nama_desa": "Amarabu"
+  },
+  {
+    "id": "55715131E000001E",
+    "latitude": 2.4636677,
+    "longitude": 96.3718081,
+    "nama_desa": "Ameria Bahagia"
+  },
+  {
+    "id": "55715131E000001F",
+    "latitude": 2.442414,
+    "longitude": 96.44767949999999,
+    "nama_desa": "Ana Ao"
+  },
+  {
+    "id": "55715131E0000020",
+    "latitude": 2.5298430000000005,
+    "longitude": 96.1686077,
+    "nama_desa": "Angkeo"
+  },
+  {
+    "id": "55715131E0000021",
+    "latitude": 2.4678554,
+    "longitude": 96.2668046,
+    "nama_desa": "Awe Kecil"
+  },
+  {
+    "id": "55715131E0000022",
+    "latitude": 2.4726729,
+    "longitude": 96.2880569,
+    "nama_desa": "Awe Seubal"
+  },
+  {
+    "id": "55715131E0000023",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama_desa": "Babul Makmur"
+  },
+  {
+    "id": "55715131E0000024",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama_desa": "Babussalam"
+  },
+  {
+    "id": "55715131E0000025",
+    "latitude": 2.3443215,
+    "longitude": 96.431699,
+    "nama_desa": "Badegong"
+  },
+  {
+    "id": "55715131E0000026",
+    "latitude": 2.4381079999999997,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Batu-Batu"
+  },
+  {
+    "id": "55715131E0000027",
+    "latitude": 2.7684838000000003,
+    "longitude": 95.85121,
+    "nama_desa": "Batu Ragi"
+  },
+  {
+    "id": "55715131E0000028",
+    "latitude": 2.3739234,
+    "longitude": 96.39442679999999,
+    "nama_desa": "Batu Ralang"
+  },
+  {
+    "id": "55715131E0000029",
+    "latitude": 2.42027,
+    "longitude": 96.45567129999999,
+    "nama_desa": "Blang Sebel"
+  },
+  {
+    "id": "55715131E000002A",
+    "latitude": 2.6012849,
+    "longitude": 95.9185182,
+    "nama_desa": "Borengan"
+  },
+  {
+    "id": "55715131E000002B",
+    "latitude": 2.5818582,
+    "longitude": 95.9487972,
+    "nama_desa": "Bubuhan"
+  },
+  {
+    "id": "55715131E000002C",
+    "latitude": 2.6287194,
+    "longitude": 96.11559319999999,
+    "nama_desa": "Bulu Hadik"
+  },
+  {
+    "id": "55715131E000002D",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Bunga"
+  },
+  {
+    "id": "55715131E000002E",
+    "latitude": 2.5275189,
+    "longitude": 96.13944409999999,
+    "nama_desa": "Bunon"
+  },
+  {
+    "id": "55715131E000002F",
+    "latitude": 2.3938023000000004,
+    "longitude": 96.3412192,
+    "nama_desa": "Busung Indah"
+  },
+  {
+    "id": "55715131E0000030",
+    "latitude": 2.5595075,
+    "longitude": 96.1473964,
+    "nama_desa": "Dihit"
+  },
+  {
+    "id": "55715131E0000031",
+    "latitude": 2.633488,
+    "longitude": 95.89475379999999,
+    "nama_desa": "Ganang Pusako"
+  },
+  {
+    "id": "55715131E0000032",
+    "latitude": 2.5365256,
+    "longitude": 96.3146324,
+    "nama_desa": "Ganting"
+  },
+  {
+    "id": "55715131E0000033",
+    "latitude": 2.4927041,
+    "longitude": 96.2137058,
+    "nama_desa": "Inor"
+  },
+  {
+    "id": "55715131E0000034",
+    "latitude": 2.6719258,
+    "longitude": 95.8644018,
+    "nama_desa": "Jaya Baru"
+  },
+  {
+    "id": "55715131E0000035",
+    "latitude": 2.6368836000000004,
+    "longitude": 95.9594678,
+    "nama_desa": "Kampung Aie"
+  },
+  {
+    "id": "55715131E0000036",
+    "latitude": 2.7091297,
+    "longitude": 95.84065869999999,
+    "nama_desa": "Karya Bakti"
+  },
+  {
+    "id": "55715131E0000037",
+    "latitude": 2.3737996999999997,
+    "longitude": 96.4210475,
+    "nama_desa": "Kebun Baru"
+  },
+  {
+    "id": "55715131E0000038",
+    "latitude": 2.661813,
+    "longitude": 95.9119161,
+    "nama_desa": "Kenangan Jaya"
+  },
+  {
+    "id": "55715131E0000039",
+    "latitude": 2.4597822,
+    "longitude": 96.4130601,
+    "nama_desa": "Kota Batu"
+  },
+  {
+    "id": "55715131E000003A",
+    "latitude": 2.6486264,
+    "longitude": 96.0838065,
+    "nama_desa": "Kuala Bakti"
+  },
+  {
+    "id": "55715131E000003B",
+    "latitude": 2.5789692,
+    "longitude": 96.2004383,
+    "nama_desa": "Kuala Baru"
+  },
+  {
+    "id": "55715131E000003C",
+    "latitude": 2.5489308999999998,
+    "longitude": 96.29602829999999,
+    "nama_desa": "Kuala Makmur"
+  },
+  {
+    "id": "55715131E000003D",
+    "latitude": 2.6516254,
+    "longitude": 95.9753267,
+    "nama_desa": "Kuta Baru"
+  },
+  {
+    "id": "55715131E000003E",
+    "latitude": 2.5913410999999997,
+    "longitude": 95.9343664,
+    "nama_desa": "Kuta Padang"
+  },
+  {
+    "id": "55715131E000003F",
+    "latitude": 2.5198922,
+    "longitude": 96.1898262,
+    "nama_desa": "Laayon"
+  },
+  {
+    "id": "55715131E0000040",
+    "latitude": 2.4231427,
+    "longitude": 96.36781739999999,
+    "nama_desa": "Labuah"
+  },
+  {
+    "id": "55715131E0000041",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama_desa": "Labuhan Bakti"
+  },
+  {
+    "id": "55715131E0000042",
+    "latitude": 2.3833382999999997,
+    "longitude": 96.4796528,
+    "nama_desa": "Labuhan Jaya"
+  },
+  {
+    "id": "55715131E0000043",
+    "latitude": 2.7342559,
+    "longitude": 95.761583,
+    "nama_desa": "Lafakha"
+  },
+  {
+    "id": "55715131E0000044",
+    "latitude": 2.5923315,
+    "longitude": 95.98590159999999,
+    "nama_desa": "Lakubang"
+  },
+  {
+    "id": "55715131E0000045",
+    "latitude": 2.797843,
+    "longitude": 95.92512110000001,
+    "nama_desa": "Lamamek"
+  },
+  {
+    "id": "55715131E0000046",
+    "latitude": 2.6564889,
+    "longitude": 95.9911897,
+    "nama_desa": "Lamayang"
+  },
+  {
+    "id": "55715131E0000047",
+    "latitude": 2.6340443,
+    "longitude": 96.0361574,
+    "nama_desa": "Lambaya"
+  },
+  {
+    "id": "55715131E0000048",
+    "latitude": 2.8878984,
+    "longitude": 95.7773898,
+    "nama_desa": "Lamerem"
+  },
+  {
+    "id": "55715131E0000049",
+    "latitude": 2.4678052,
+    "longitude": 96.2774298,
+    "nama_desa": "Lantik"
+  },
+  {
+    "id": "55715131E000004A",
+    "latitude": 2.4183805,
+    "longitude": 96.3359009,
+    "nama_desa": "Lanting"
+  },
+  {
+    "id": "55715131E000004B",
+    "latitude": 2.408607,
+    "longitude": 96.3252658,
+    "nama_desa": "Lasikin"
+  },
+  {
+    "id": "55715131E000004C",
+    "latitude": 2.5926055999999997,
+    "longitude": 95.92776250000001,
+    "nama_desa": "Latak Ayah"
+  },
+  {
+    "id": "55715131E000004D",
+    "latitude": 2.4596278,
+    "longitude": 96.4450158,
+    "nama_desa": "Lataling"
+  },
+  {
+    "id": "55715131E000004E",
+    "latitude": 2.6416441,
+    "longitude": 95.99647829999999,
+    "nama_desa": "Latitik"
+  },
+  {
+    "id": "55715131E000004F",
+    "latitude": 2.5794826,
+    "longitude": 96.09440029999999,
+    "nama_desa": "Lauke"
+  },
+  {
+    "id": "55715131E0000050",
+    "latitude": 2.598543,
+    "longitude": 95.9766484,
+    "nama_desa": "Lauree"
+  },
+  {
+    "id": "55715131E0000051",
+    "latitude": 2.4431975,
+    "longitude": 96.28274309999999,
+    "nama_desa": "Leubang"
+  },
+  {
+    "id": "55715131E0000052",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama_desa": "Lewak"
+  },
+  {
+    "id": "55715131E0000053",
+    "latitude": 2.8698566,
+    "longitude": 95.90663479999999,
+    "nama_desa": "Lhok Bikhau"
+  },
+  {
+    "id": "55715131E0000054",
+    "latitude": 2.7690004,
+    "longitude": 95.7457805,
+    "nama_desa": "Lhok Dalam"
+  },
+  {
+    "id": "55715131E0000055",
+    "latitude": 2.8777511,
+    "longitude": 95.8195616,
+    "nama_desa": "Lhok Makmur"
+  },
+  {
+    "id": "55715131E0000056",
+    "latitude": 2.8680355,
+    "longitude": 95.7773898,
+    "nama_desa": "Lhok Pauh"
+  },
+  {
+    "id": "55715131E0000057",
+    "latitude": 2.5093305999999997,
+    "longitude": 96.33856,
+    "nama_desa": "Linggi"
+  },
+  {
+    "id": "55715131E0000058",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama_desa": "Luan Balu"
+  },
+  {
+    "id": "55715131E0000059",
+    "latitude": 2.6289783,
+    "longitude": 96.06262459999999,
+    "nama_desa": "Luan Sorep"
+  },
+  {
+    "id": "55715131E000005A",
+    "latitude": 2.7938052,
+    "longitude": 95.7405139,
+    "nama_desa": "Lubuk Baik"
+  },
+  {
+    "id": "55715131E000005B",
+    "latitude": 2.4920690999999997,
+    "longitude": 96.3465379,
+    "nama_desa": "Lugu"
+  },
+  {
+    "id": "55715131E000005C",
+    "latitude": 2.3939007,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Matanurung"
+  },
+  {
+    "id": "55715131E000005D",
+    "latitude": 2.4803655,
+    "longitude": 96.22166779999999,
+    "nama_desa": "Maudil"
+  },
+  {
+    "id": "55715131E000005E",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama_desa": "Miteum"
+  },
+  {
+    "id": "55715131E000005F",
+    "latitude": 2.7177153,
+    "longitude": 96.1049958,
+    "nama_desa": "Muara Aman"
+  },
+  {
+    "id": "55715131E0000060",
+    "latitude": 2.6969271999999997,
+    "longitude": 95.8063797,
+    "nama_desa": "Mutiara"
+  },
+  {
+    "id": "55715131E0000061",
+    "latitude": 2.4827627999999997,
+    "longitude": 96.2349399,
+    "nama_desa": "Nancala"
+  },
+  {
+    "id": "55715131E0000062",
+    "latitude": 2.4010800999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Nancawa"
+  },
+  {
+    "id": "55715131E0000063",
+    "latitude": 2.6870103999999997,
+    "longitude": 95.8116522,
+    "nama_desa": "Padang Unoi"
+  },
+  {
+    "id": "55715131E0000064",
+    "latitude": 2.7068461999999998,
+    "longitude": 95.8011078,
+    "nama_desa": "Panton Lawe"
+  },
+  {
+    "id": "55715131E0000065",
+    "latitude": 2.3622394,
+    "longitude": 96.4944172,
+    "nama_desa": "Pasir Tinggi"
+  },
+  {
+    "id": "55715131E0000066",
+    "latitude": 2.4768741999999997,
+    "longitude": 96.4370254,
+    "nama_desa": "Pulau Bangkalak"
+  },
+  {
+    "id": "55715131E0000067",
+    "latitude": 2.6496098999999997,
+    "longitude": 96.3784598,
+    "nama_desa": "Pulau Siumat"
+  },
+  {
+    "id": "55715131E0000068",
+    "latitude": 2.3525366,
+    "longitude": 96.24290450000001,
+    "nama_desa": "Pulau Teupah"
+  },
+  {
+    "id": "55715131E0000069",
+    "latitude": 2.5993149,
+    "longitude": 96.0732146,
+    "nama_desa": "Putra Jaya"
+  },
+  {
+    "id": "55715131E100006A",
+    "latitude": 2.4581203,
+    "longitude": 96.2455597,
+    "nama_desa": "Salur"
+  },
+  {
+    "id": "55715131E100006B",
+    "latitude": 2.4532531,
+    "longitude": 96.2349399,
+    "nama_desa": "Salur Lasengalu"
+  },
+  {
+    "id": "55715131E100006C",
+    "latitude": 2.6186914999999997,
+    "longitude": 96.1473964,
+    "nama_desa": "Sambay"
+  },
+  {
+    "id": "55715131E100006D",
+    "latitude": 2.897344,
+    "longitude": 95.8723182,
+    "nama_desa": "Sanggiran"
+  },
+  {
+    "id": "55715131E100006E",
+    "latitude": 2.6588173999999998,
+    "longitude": 96.0202827,
+    "nama_desa": "Sebbe"
+  },
+  {
+    "id": "55715131E100006F",
+    "latitude": 2.5217274,
+    "longitude": 96.31994879999999,
+    "nama_desa": "Sefoyan"
+  },
+  {
+    "id": "55715131E1000070",
+    "latitude": 2.7330109,
+    "longitude": 96.01499199999999,
+    "nama_desa": "Sembilan"
+  },
+  {
+    "id": "55715131E1000071",
+    "latitude": 2.3520556999999997,
+    "longitude": 96.3491975,
+    "nama_desa": "Seneubuk"
+  },
+  {
+    "id": "55715131E1000072",
+    "latitude": 2.8282295,
+    "longitude": 95.79847199999999,
+    "nama_desa": "Serafon"
+  },
+  {
+    "id": "55715131E1000073",
+    "latitude": 2.6073858,
+    "longitude": 95.93304549999999,
+    "nama_desa": "Sibuluh"
+  },
+  {
+    "id": "55715131E1000074",
+    "latitude": 2.7533385,
+    "longitude": 95.9092754,
+    "nama_desa": "Sigulai"
+  },
+  {
+    "id": "55715131E1000075",
+    "latitude": 2.5373961,
+    "longitude": 96.13414309999999,
+    "nama_desa": "Silengas"
+  },
+  {
+    "id": "55715131E1000076",
+    "latitude": 2.4718899999999997,
+    "longitude": 96.36839300000001,
+    "nama_desa": "Sinabang"
+  },
+  {
+    "id": "55715131E1000077",
+    "latitude": 2.7481505999999998,
+    "longitude": 95.956825,
+    "nama_desa": "Sinar Bahagia"
+  },
+  {
+    "id": "55715131E1000078",
+    "latitude": 2.457845,
+    "longitude": 96.3040008,
+    "nama_desa": "Sital"
+  },
+  {
+    "id": "55715131E1000079",
+    "latitude": 2.4430727000000005,
+    "longitude": 96.3093164,
+    "nama_desa": "Situbuk"
+  },
+  {
+    "id": "55715131E100007A",
+    "latitude": 2.5309322,
+    "longitude": 95.93568719999999,
+    "nama_desa": "Situfa Jaya"
+  },
+  {
+    "id": "55715131E100007B",
+    "latitude": 2.5911418999999998,
+    "longitude": 95.9766484,
+    "nama_desa": "Suak Baru"
+  },
+  {
+    "id": "55715131E100007C",
+    "latitude": 2.4304487,
+    "longitude": 96.3811207,
+    "nama_desa": "Suak Buluh"
+  },
+  {
+    "id": "55715131E100007D",
+    "latitude": 2.3716299999999997,
+    "longitude": 96.3598367,
+    "nama_desa": "Suak Lamatan"
+  },
+  {
+    "id": "55715131E100007E",
+    "latitude": 2.6273335,
+    "longitude": 95.890794,
+    "nama_desa": "Suak Manang"
+  },
+  {
+    "id": "55715131E100007F",
+    "latitude": 2.4331188999999998,
+    "longitude": 96.3359009,
+    "nama_desa": "Sua-Sua"
+  },
+  {
+    "id": "55715131E1000080",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama_desa": "Suka Jaya"
+  },
+  {
+    "id": "55715131E1000081",
+    "latitude": 2.4771837999999997,
+    "longitude": 96.3731384,
+    "nama_desa": "Suka Karya"
+  },
+  {
+    "id": "55715131E1000082",
+    "latitude": 2.4811460999999997,
+    "longitude": 96.3801228,
+    "nama_desa": "Suka Maju"
+  },
+  {
+    "id": "55715131E1000083",
+    "latitude": 2.6693658,
+    "longitude": 95.88287509999999,
+    "nama_desa": "Tameng"
+  },
+  {
+    "id": "55715131E1000084",
+    "latitude": 2.6819395999999998,
+    "longitude": 95.8380212,
+    "nama_desa": "Tamon Jaya"
+  },
+  {
+    "id": "55715131E1000085",
+    "latitude": 2.6183769999999997,
+    "longitude": 96.21105209999999,
+    "nama_desa": "Tanjung Raya"
+  },
+  {
+    "id": "55715131E1000086",
+    "latitude": 2.3639631,
+    "longitude": 96.426373,
+    "nama_desa": "Trans Baru"
+  },
+  {
+    "id": "55715131E1000087",
+    "latitude": 2.3639136,
+    "longitude": 96.4370254,
+    "nama_desa": "Trans Jernge"
+  },
+  {
+    "id": "55715131E1000088",
+    "latitude": 2.3553241,
+    "longitude": 96.43835709999999,
+    "nama_desa": "Trans Meranti"
+  },
+  {
+    "id": "55715131E1000089",
+    "latitude": 2.8873017,
+    "longitude": 95.8934338,
+    "nama_desa": "Ujung Harapan"
+  },
+  {
+    "id": "55715131E100008A",
+    "latitude": 2.5490866999999997,
+    "longitude": 96.2641486,
+    "nama_desa": "Ujung Tinggi"
+  },
+  {
+    "id": "55715131E100008B",
+    "latitude": 2.6283236,
+    "longitude": 95.942292,
+    "nama_desa": "Wellangkum"
+  },
+  {
+    "id": "55715131E100008C",
+    "latitude": 2.6887819,
+    "longitude": 95.956825,
+    "nama_desa": "Wel Wel"
+  },
+  {
+    "id": "JQuE83jM0ok",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "5802C8A98A000001",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMA NEGERI 2 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98A000003",
+    "latitude": -8.4095178,
+    "longitude": 115.18891599999999,
+    "nama": "KB AL- FATHUL AKBAR"
+  },
+  {
+    "id": "5802C8A98A000004",
+    "latitude": 2.4973981,
+    "longitude": 96.2614927,
+    "nama": "SD NEGERI 12 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98A000005",
+    "latitude": 2.5595075,
+    "longitude": 96.1473964,
+    "nama": "SD NEGERI 2 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98A000006",
+    "latitude": 2.5891655,
+    "longitude": 95.9609438,
+    "nama": "KB KARTIKA BERKAH"
+  },
+  {
+    "id": "5802C8A98A000007",
+    "latitude": 2.4718899999999997,
+    "longitude": 96.36839300000001,
+    "nama": "TK NEGERI PERCONTOHAN SINABANG"
+  },
+  {
+    "id": "5802C8A98A000008",
+    "latitude": 2.4827627999999997,
+    "longitude": 96.2349399,
+    "nama": "PKBM SYEHK BANURRULLAH"
+  },
+  {
+    "id": "5802C8A98A000009",
+    "latitude": 2.5910699,
+    "longitude": 95.9629475,
+    "nama": "SMP NEGERI 1 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98A00000A",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "KB AZZAHRA"
+  },
+  {
+    "id": "5802C8A98A00000C",
+    "latitude": 2.4803655,
+    "longitude": 96.22166779999999,
+    "nama": "KB INANG SMONG"
+  },
+  {
+    "id": "5802C8A98A00000D",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama": "SMA NEGERI 1 SIMEULUE CUT"
+  },
+  {
+    "id": "5802C8A98A00000E",
+    "latitude": 2.6607509,
+    "longitude": 96.09210309999999,
+    "nama": "MTSS DARUTTAQWA"
+  },
+  {
+    "id": "5802C8A98A00000F",
+    "latitude": 2.8824107999999997,
+    "longitude": 95.7707101,
+    "nama": "SMA NEGERI 2 ALAFAN"
+  },
+  {
+    "id": "5802C8A98A000011",
+    "latitude": 2.4266875,
+    "longitude": 96.5246875,
+    "nama": "SMA NEGERI 1 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98A000012",
+    "latitude": 2.8058821999999997,
+    "longitude": 95.7159935,
+    "nama": "SD NEGERI 2 ALAFAN"
+  },
+  {
+    "id": "5802C8A98A000013",
+    "latitude": 2.5875521,
+    "longitude": 95.9387417,
+    "nama": "TK NEGERI ASMAUL HUSNA BUBUHAN"
+  },
+  {
+    "id": "5802C8A98A000014",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMA NEGERI 3 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98A000016",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "TK NEGERI RASA SAYANG KOTA BATU"
+  },
+  {
+    "id": "5802C8A98A000017",
+    "latitude": 2.4033113,
+    "longitude": 96.47886749999999,
+    "nama": "SMP NEGERI 5 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98A000018",
+    "latitude": 2.4718899999999997,
+    "longitude": 96.36839300000001,
+    "nama": "KB AMANAH"
+  },
+  {
+    "id": "5802C8A98A000019",
+    "latitude": 2.466938,
+    "longitude": 96.3769289,
+    "nama": "LKP FAEYZA HANANIA"
+  },
+  {
+    "id": "5802C8A98A00001A",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "SD NEGERI 15 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98A00001B",
+    "latitude": 2.4290301,
+    "longitude": 96.4555742,
+    "nama": "SD NEGERI 5 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98A00001D",
+    "latitude": 2.4266875,
+    "longitude": 96.5246875,
+    "nama": "TK NEGERI SAMBINOE LABUHAN BAJAU"
+  },
+  {
+    "id": "5802C8A98A00001E",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "MIS SIMPANG LANTING"
+  },
+  {
+    "id": "5802C8A98A00001F",
+    "latitude": 2.4009517,
+    "longitude": 96.4729868,
+    "nama": "SMP NEGERI 4 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98A000020",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMA NEGERI 3 SINABANG"
+  },
+  {
+    "id": "5802C8A98A000022",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama": "MIS PASANGGRAHAN"
+  },
+  {
+    "id": "5802C8A98A000023",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SMP NEGERI 2 ALAFAN"
+  },
+  {
+    "id": "5802C8A98A000025",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "TK NEGERI MEKAR SARI LHOK DALAM"
+  },
+  {
+    "id": "5802C8A98A000026",
+    "latitude": 2.5918756999999997,
+    "longitude": 95.9664622,
+    "nama": "MTSN 1 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98B000027",
+    "latitude": 2.4614051999999997,
+    "longitude": 96.3776664,
+    "nama": "SMK NEGERI 2 SINABANG"
+  },
+  {
+    "id": "5802C8A98B000028",
+    "latitude": 2.5978535,
+    "longitude": 95.9690815,
+    "nama": "SD NEGERI 8 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98B000029",
+    "latitude": 2.4810585,
+    "longitude": 96.3748212,
+    "nama": "TK ISLAM AL-FATHUL AKBAR"
+  },
+  {
+    "id": "5802C8A98B00002A",
+    "latitude": 2.8747222,
+    "longitude": 95.89583329999999,
+    "nama": "SMA NEGERI 5 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B00002C",
+    "latitude": 2.6183769999999997,
+    "longitude": 96.21105209999999,
+    "nama": "TK NEGERI BUAH HATI TANJUNG RAYA"
+  },
+  {
+    "id": "5802C8A98B00002D",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama": "SD NEGERI 10 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98B00002E",
+    "latitude": 2.4318592,
+    "longitude": 96.34254890000001,
+    "nama": "SMP NEGERI 1 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98B00002F",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama": "SMP NEGERI 1 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98B000030",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama": "SD NEGERI 1 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98B000032",
+    "latitude": 2.5275189,
+    "longitude": 96.13944409999999,
+    "nama": "SD NEGERI 4 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98B000033",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama": "SD NEGERI 14 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98B000034",
+    "latitude": 2.4721291,
+    "longitude": 96.3686964,
+    "nama": "TK AMANAH"
+  },
+  {
+    "id": "5802C8A98B000035",
+    "latitude": 2.797843,
+    "longitude": 95.92512110000001,
+    "nama": "SD NEGERI 1 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B000036",
+    "latitude": 2.5880932,
+    "longitude": 95.93057979999999,
+    "nama": "KB PUTRI SIMEULUE"
+  },
+  {
+    "id": "5802C8A98B000038",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "TK NEGERI HARAPAN MA I ABAIL"
+  },
+  {
+    "id": "5802C8A98B000039",
+    "latitude": 2.457845,
+    "longitude": 96.3040008,
+    "nama": "KB AL JAZEERAH"
+  },
+  {
+    "id": "5802C8A98B00003A",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama": "SD NEGERI 2 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98B00003B",
+    "latitude": 2.3939007,
+    "longitude": 96.31994879999999,
+    "nama": "SD NEGERI 6 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98B00003C",
+    "latitude": 2.7091297,
+    "longitude": 95.84065869999999,
+    "nama": "SD NEGERI 6 SALANG"
+  },
+  {
+    "id": "5802C8A98B00003D",
+    "latitude": 2.628719,
+    "longitude": 96.11559299999999,
+    "nama": "SMP NEGERI 3 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98B00003E",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SD NEGERI 8 ALAFAN"
+  },
+  {
+    "id": "5802C8A98B00003F",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama": "TK NEGERI MUTIARA BUNDA KUTA INANG"
+  },
+  {
+    "id": "5802C8A98B000040",
+    "latitude": 2.4811460999999997,
+    "longitude": 96.3801228,
+    "nama": "KB NUR QOLBI"
+  },
+  {
+    "id": "5802C8A98B000043",
+    "latitude": 2.8873017,
+    "longitude": 95.8934338,
+    "nama": "SD NEGERI 2 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B000046",
+    "latitude": 2.5105664000000005,
+    "longitude": 96.36022039999999,
+    "nama": "SMK NEGERI PERIKANAN SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B000047",
+    "latitude": 2.4416314999999997,
+    "longitude": 96.24391829999999,
+    "nama": "SMA NEGERI 1 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98B000048",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama": "SD NEGERI 5 ALAFAN"
+  },
+  {
+    "id": "5802C8A98B000049",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "KB SINAR KARYA"
+  },
+  {
+    "id": "5802C8A98B00004A",
+    "latitude": 2.4431975,
+    "longitude": 96.28274309999999,
+    "nama": "TK NEGERI AL-AMANAH LEUBANG"
+  },
+  {
+    "id": "5802C8A98B00004B",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama": "KB SINGA TALIMO"
+  },
+  {
+    "id": "5802C8A98B00004C",
+    "latitude": 2.4789648,
+    "longitude": 96.3803791,
+    "nama": "KB SHAFA MARWAH"
+  },
+  {
+    "id": "5802C8A98B00004D",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama": "RA/BA/TA BABUL ULA"
+  },
+  {
+    "id": "5802C8A98B00004E",
+    "latitude": 2.4415894,
+    "longitude": 96.2377478,
+    "nama": "SD NEGERI 3 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98B000050",
+    "latitude": 2.4678052,
+    "longitude": 96.2774298,
+    "nama": "KB MALLIMO"
+  },
+  {
+    "id": "5802C8A98B000051",
+    "latitude": 2.7533385,
+    "longitude": 95.9092754,
+    "nama": "SD NEGERI 5 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B000052",
+    "latitude": 2.4836899,
+    "longitude": 96.36917679999999,
+    "nama": "SD NEGERI 13 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98B000053",
+    "latitude": 2.4766043,
+    "longitude": 96.3792995,
+    "nama": "SMP NEGERI 3 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98B000054",
+    "latitude": 2.5830527,
+    "longitude": 96.2539149,
+    "nama": "KB BUNGONG SEULANGA"
+  },
+  {
+    "id": "5802C8A98B000055",
+    "latitude": 2.6430625,
+    "longitude": 96.19331249999999,
+    "nama": "MIS SAMBAY"
+  },
+  {
+    "id": "5802C8A98B000059",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SD NEGERI 8 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98B00005A",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama": "TK NEGERI MELATI LABUHAN BAKTI"
+  },
+  {
+    "id": "5802C8A98B00005B",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama": "KB AMANAH BAROQAH"
+  },
+  {
+    "id": "5802C8A98B00005C",
+    "latitude": 2.6362549,
+    "longitude": 95.85659799999999,
+    "nama": "TK NEGERI IBU KANDUNG TAMENG"
+  },
+  {
+    "id": "5802C8A98B00005E",
+    "latitude": 2.3525366,
+    "longitude": 96.24290450000001,
+    "nama": "KB HARAPAN BUNDA"
+  },
+  {
+    "id": "5802C8A98B00005F",
+    "latitude": 2.5830527,
+    "longitude": 96.2539149,
+    "nama": "TK BUNGONG SEULANGA AIR PINANG"
+  },
+  {
+    "id": "5802C8A98B000060",
+    "latitude": 2.3443215,
+    "longitude": 96.431699,
+    "nama": "PKBM KARANG TARUNA"
+  },
+  {
+    "id": "5802C8A98B000061",
+    "latitude": 2.3525366,
+    "longitude": 96.24290450000001,
+    "nama": "SMP SATAP PULAU TEUPAH"
+  },
+  {
+    "id": "5802C8A98B000063",
+    "latitude": 2.7496411999999997,
+    "longitude": 96.0795888,
+    "nama": "TK NEGERI PERTIWI SEMBILAN"
+  },
+  {
+    "id": "5802C8A98B000064",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama": "SD NEGERI 9 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98B000066",
+    "latitude": 2.6309915000000004,
+    "longitude": 95.890345,
+    "nama": "KB PUSAKO MIFE ITA"
+  },
+  {
+    "id": "5802C8A98B000067",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama": "SD NEGERI 4 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98B000068",
+    "latitude": 2.9032253999999997,
+    "longitude": 95.8814809,
+    "nama": "SMP NEGERI 2 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B000069",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "TK NEGERI AZ-ZAHRA AIR DINGIN"
+  },
+  {
+    "id": "5802C8A98B00006A",
+    "latitude": 2.4803655,
+    "longitude": 96.22166779999999,
+    "nama": "SD NEGERI 5 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98B00006B",
+    "latitude": 2.3737996999999997,
+    "longitude": 96.4210475,
+    "nama": "KB AL-WASHLIYAH"
+  },
+  {
+    "id": "5802C8A98B00006D",
+    "latitude": 2.3473959,
+    "longitude": 96.3724182,
+    "nama": "MTSS SUAK LAMATAN"
+  },
+  {
+    "id": "5802C8A98B00006E",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "KB MUTIARA MANDIRI"
+  },
+  {
+    "id": "5802C8A98B00006F",
+    "latitude": 2.5275189,
+    "longitude": 96.13944409999999,
+    "nama": "KB AL HIDAYAH"
+  },
+  {
+    "id": "5802C8A98B000070",
+    "latitude": 2.4809745,
+    "longitude": 96.37534199999999,
+    "nama": "TK NEGERI PERTIWI SUKA KARYA"
+  },
+  {
+    "id": "5802C8A98B000071",
+    "latitude": 2.5489308999999998,
+    "longitude": 96.29602829999999,
+    "nama": "MIN 3 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98B000073",
+    "latitude": 2.4304487,
+    "longitude": 96.3811207,
+    "nama": "MAS MAHAD ASHABIL QURAN"
+  },
+  {
+    "id": "5802C8A98B000074",
+    "latitude": 2.8336251,
+    "longitude": 95.9119103,
+    "nama": "MTSS SIBIGO"
+  },
+  {
+    "id": "5802C8A98B000075",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "KB AL-MADANI"
+  },
+  {
+    "id": "5802C8A98B000077",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama": "MAS SIBIGO"
+  },
+  {
+    "id": "5802C8A98B000078",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "TK ISLAM TERPADU INSAN KAMIL"
+  },
+  {
+    "id": "5802C8A98B000079",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama": "SD NEGERI 17 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98B00007A",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "TK NEGERI NURUL ILMI LANGI"
+  },
+  {
+    "id": "5802C8A98C00007C",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama": "MTSS ALBARAQAH"
+  },
+  {
+    "id": "5802C8A98C00007E",
+    "latitude": 2.4344182,
+    "longitude": 96.3710784,
+    "nama": "SD NEGERI 8 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98C00007F",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SMA NEGERI 1 ALAFAN"
+  },
+  {
+    "id": "5802C8A98C000081",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama": "TK AISYIYAH BUSTANUL ATHFAL"
+  },
+  {
+    "id": "5802C8A98C000082",
+    "latitude": 2.7496411999999997,
+    "longitude": 96.0795888,
+    "nama": "KB AL- HIKMAH"
+  },
+  {
+    "id": "5802C8A98C000084",
+    "latitude": 2.4809733000000005,
+    "longitude": 96.3753301,
+    "nama": "SD NEGERI 14 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C000085",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "KB CURAHAN SAYANG"
+  },
+  {
+    "id": "5802C8A98C000086",
+    "latitude": 2.4079574,
+    "longitude": 96.3265257,
+    "nama": "SMA NEGERI 1 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98C000087",
+    "latitude": 2.6430625,
+    "longitude": 96.19331249999999,
+    "nama": "TK NEGERI ANGGREK SAMBAY"
+  },
+  {
+    "id": "5802C8A98C000088",
+    "latitude": 2.3612839,
+    "longitude": 96.4950496,
+    "nama": "TK NEGERI ALIMONAN PASIR TINGGI"
+  },
+  {
+    "id": "5802C8A98C000089",
+    "latitude": 2.3596545,
+    "longitude": 96.2406944,
+    "nama": "SD SMP SATAP PULAU TEUPAH"
+  },
+  {
+    "id": "5802C8A98C00008A",
+    "latitude": 2.5913410999999997,
+    "longitude": 95.9343664,
+    "nama": "SMP NEGERI 1 SIMEULUE CUT"
+  },
+  {
+    "id": "5802C8A98C00008C",
+    "latitude": 2.9032253999999997,
+    "longitude": 95.8814809,
+    "nama": "KB KARYA BERSAMA"
+  },
+  {
+    "id": "5802C8A98C00008D",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "TK NEGERI MAWAR INDAH DIHIT"
+  },
+  {
+    "id": "5802C8A98C00008E",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SD NEGERI 10 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C00008F",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SMP LEWAK HULU"
+  },
+  {
+    "id": "5802C8A98C000090",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SD LEWAK HULU"
+  },
+  {
+    "id": "5802C8A98C000091",
+    "latitude": 2.8680355,
+    "longitude": 95.7773898,
+    "nama": "SD NEGERI 1 ALAFAN"
+  },
+  {
+    "id": "5802C8A98C000093",
+    "latitude": 2.6439724,
+    "longitude": 96.02557379999999,
+    "nama": "PKBM SEBBE JAYA"
+  },
+  {
+    "id": "5802C8A98C000094",
+    "latitude": 2.6881014999999997,
+    "longitude": 96.09440029999999,
+    "nama": "KB TUNAS BANGSA"
+  },
+  {
+    "id": "5802C8A98C000096",
+    "latitude": 2.7919112000000004,
+    "longitude": 95.95974939999999,
+    "nama": "KB NONO UMAK"
+  },
+  {
+    "id": "5802C8A98C000098",
+    "latitude": 2.4636677,
+    "longitude": 96.3718081,
+    "nama": "KB AL-MUMTAZAH"
+  },
+  {
+    "id": "5802C8A98C00009A",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SD NEGERI 7 ALAFAN"
+  },
+  {
+    "id": "5802C8A98C00009B",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "SMA IT RUHUL ISLAM"
+  },
+  {
+    "id": "5802C8A98C00009D",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SD NEGERI 7 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C00009E",
+    "latitude": 2.7209414,
+    "longitude": 96.0959452,
+    "nama": "SD NEGERI 7 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98C00009F",
+    "latitude": 2.3473959,
+    "longitude": 96.3724182,
+    "nama": "MAS ULUMUDDIN"
+  },
+  {
+    "id": "5802C8A98C0000A2",
+    "latitude": 2.5927697,
+    "longitude": 95.9686049,
+    "nama": "MA BAITUL QUR`AN"
+  },
+  {
+    "id": "5802C8A98C0000A6",
+    "latitude": 2.628719,
+    "longitude": 96.11559299999999,
+    "nama": "SD NEGERI 4 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98C0000A7",
+    "latitude": 2.421345,
+    "longitude": 96.357697,
+    "nama": "SD NEGERI 8 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98C0000A8",
+    "latitude": 2.3833382999999997,
+    "longitude": 96.4796528,
+    "nama": "SD NEGERI 13 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000A9",
+    "latitude": 2.5847648999999997,
+    "longitude": 95.93048209999999,
+    "nama": "SD NEGERI 7 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98C0000AA",
+    "latitude": 2.7496411999999997,
+    "longitude": 96.0795888,
+    "nama": "SD NEGERI 4 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98C0000AB",
+    "latitude": 2.4721291,
+    "longitude": 96.3686964,
+    "nama": "SMK NEGERI 3 SINABANG"
+  },
+  {
+    "id": "5802C8A98C0000AC",
+    "latitude": 2.7883023,
+    "longitude": 95.85121,
+    "nama": "SD NEGERI 10 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98C0000AD",
+    "latitude": 2.8577329,
+    "longitude": 95.85121,
+    "nama": "SD NEGERI 6 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98C0000AE",
+    "latitude": 2.6012849,
+    "longitude": 95.9185182,
+    "nama": "SD NEGERI 3 SIMEULUE CUT"
+  },
+  {
+    "id": "5802C8A98C0000B0",
+    "latitude": 2.422155,
+    "longitude": 96.313611,
+    "nama": "KB BINTANG"
+  },
+  {
+    "id": "5802C8A98C0000B2",
+    "latitude": 2.9002117,
+    "longitude": 95.77668229999999,
+    "nama": "MTSS LEWAK"
+  },
+  {
+    "id": "5802C8A98C0000B6",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama": "SD NEGERI 6 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000B7",
+    "latitude": 2.4708636,
+    "longitude": 96.3814802,
+    "nama": "SD NEGERI 9 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C0000B8",
+    "latitude": 2.7177153,
+    "longitude": 96.1049958,
+    "nama": "TK NEGERI SEHATI MUARA AMAN"
+  },
+  {
+    "id": "5802C8A98C0000B9",
+    "latitude": 2.4835862,
+    "longitude": 96.37415109999999,
+    "nama": "SMP NEGERI 6 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C0000BA",
+    "latitude": 2.4927041,
+    "longitude": 96.2137058,
+    "nama": "MTSS TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98C0000BB",
+    "latitude": 2.4032090999999998,
+    "longitude": 96.47920239999999,
+    "nama": "SD NEGERI 15 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000BD",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "SMP NEGERI 6 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98C0000BE",
+    "latitude": 2.6340443,
+    "longitude": 96.0361574,
+    "nama": "SD NEGERI 9 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98C0000BF",
+    "latitude": 2.3473959,
+    "longitude": 96.3724182,
+    "nama": "TK RAUDATUL MUKHLISIN"
+  },
+  {
+    "id": "5802C8A98C0000C0",
+    "latitude": 2.6122414,
+    "longitude": 96.10444419999999,
+    "nama": "SD SMP SATAP LAUT TAWAR"
+  },
+  {
+    "id": "5802C8A98C0000C2",
+    "latitude": 2.4927041,
+    "longitude": 96.2137058,
+    "nama": "TK NEGERI SITALALE INOR"
+  },
+  {
+    "id": "5802C8A98C0000C3",
+    "latitude": 2.4920690999999997,
+    "longitude": 96.3465379,
+    "nama": "TK NEGERI MALIMO ANAKTA LUGU"
+  },
+  {
+    "id": "5802C8A98C0000C4",
+    "latitude": 2.3919452,
+    "longitude": 96.47565519999999,
+    "nama": "SMK NEGERI 1 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000C5",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "KB SEJAHTRA"
+  },
+  {
+    "id": "5802C8A98C0000C6",
+    "latitude": 2.4624089,
+    "longitude": 96.3787602,
+    "nama": "TK AL-MUMTAZAH"
+  },
+  {
+    "id": "5802C8A98C0000C7",
+    "latitude": 2.5595075,
+    "longitude": 96.1473964,
+    "nama": "KB DAMBAAN HATI"
+  },
+  {
+    "id": "5802C8A98C0000C8",
+    "latitude": 2.3553241,
+    "longitude": 96.43835709999999,
+    "nama": "KB  TAMAN HIDAYAH"
+  },
+  {
+    "id": "5802C8A98C0000C9",
+    "latitude": 2.8698566,
+    "longitude": 95.90663479999999,
+    "nama": "KB BIKHAO FAAKHI"
+  },
+  {
+    "id": "5802C8A98C0000CA",
+    "latitude": 2.4344182,
+    "longitude": 96.3710784,
+    "nama": "SD NEGERI 8 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C0000CC",
+    "latitude": 2.4783969999999997,
+    "longitude": 96.38150859999999,
+    "nama": "SD NEGERI 7 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000CD",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama": "KB USWATUN HASANAH"
+  },
+  {
+    "id": "5802C8A98C0000CF",
+    "latitude": 2.4304487,
+    "longitude": 96.3811207,
+    "nama": "KB MUTIARA HATI"
+  },
+  {
+    "id": "5802C8A98C0000D1",
+    "latitude": 2.4344182,
+    "longitude": 96.3710784,
+    "nama": "SD NEGERI 16 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98C0000D2",
+    "latitude": 2.8878984,
+    "longitude": 95.7773898,
+    "nama": "TK NEGERI HARAPAN BUNDA"
+  },
+  {
+    "id": "5802C8A98C0000D3",
+    "latitude": 2.6273335,
+    "longitude": 95.890794,
+    "nama": "SD NEGERI 7 SALANG"
+  },
+  {
+    "id": "5802C8A98C0000D4",
+    "latitude": 2.5910699,
+    "longitude": 95.9629475,
+    "nama": "SMA NEGERI 1 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98C0000D5",
+    "latitude": 2.3698713,
+    "longitude": 96.3334746,
+    "nama": "KB PELITA HATI BANGSA"
+  },
+  {
+    "id": "5802C8A98C0000D6",
+    "latitude": 2.5597323999999997,
+    "longitude": 96.086839,
+    "nama": "TK NEGERI KARYA BUNDA SITUFA JAYA"
+  },
+  {
+    "id": "5802C8A98C0000D7",
+    "latitude": 2.6288735,
+    "longitude": 95.8883307,
+    "nama": "SMA NEGERI 1 SALANG"
+  },
+  {
+    "id": "5802C8A98C0000D8",
+    "latitude": 2.4597822,
+    "longitude": 96.4130601,
+    "nama": "SD NEGERI 6 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98C0000DA",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "MAS SINABANG"
+  },
+  {
+    "id": "5802C8A98C0000DB",
+    "latitude": 2.5847648999999997,
+    "longitude": 95.93048209999999,
+    "nama": "TK NEGERI RAUDATUL JANNAH WEL-WEL"
+  },
+  {
+    "id": "5802C8A98C0000DC",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SD NEGERI 6 ALAFAN"
+  },
+  {
+    "id": "5802C8A98C0000DD",
+    "latitude": 2.4768741999999997,
+    "longitude": 96.4370254,
+    "nama": "SD NEGERI 10 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98C0000DE",
+    "latitude": 2.4344182,
+    "longitude": 96.3710784,
+    "nama": "KB PERMATA BUNDA"
+  },
+  {
+    "id": "5802C8A98C0000DF",
+    "latitude": 2.6122414,
+    "longitude": 96.10444419999999,
+    "nama": "SD-SMP SATAP LAUT TAWAR"
+  },
+  {
+    "id": "5802C8A98C0000E0",
+    "latitude": 2.3938023000000004,
+    "longitude": 96.3412192,
+    "nama": "TK MALALE ANAK"
+  },
+  {
+    "id": "5802C8A98C0000E1",
+    "latitude": 2.4346766,
+    "longitude": 96.3733999,
+    "nama": "MTSS DARUL AITAMI"
+  },
+  {
+    "id": "5802C8A98D0000E2",
+    "latitude": 2.5950534,
+    "longitude": 95.92186490000002,
+    "nama": "TK NEGERI HARAPAN BANGSA BORENGAN"
+  },
+  {
+    "id": "5802C8A98D0000E3",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMK NEGERI 1 SIMEULUE CUT"
+  },
+  {
+    "id": "5802C8A98D0000E5",
+    "latitude": 2.4726224,
+    "longitude": 96.2986857,
+    "nama": "SD NEGERI 10 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98D0000E6",
+    "latitude": 2.4266875,
+    "longitude": 96.5246875,
+    "nama": "TK HAYATUN NUFUS"
+  },
+  {
+    "id": "5802C8A98D0000E7",
+    "latitude": 2.7481505999999998,
+    "longitude": 95.956825,
+    "nama": "SD NEGERI 9 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D0000E8",
+    "latitude": 2.5105664000000005,
+    "longitude": 96.36022039999999,
+    "nama": "MIS JAYA BAKTI"
+  },
+  {
+    "id": "5802C8A98D0000E9",
+    "latitude": 2.5903267999999997,
+    "longitude": 95.9620161,
+    "nama": "SD NEGERI 1 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98D0000EB",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "SMP-IT RUHUL ISLAM"
+  },
+  {
+    "id": "5802C8A98D0000EC",
+    "latitude": 2.8698566,
+    "longitude": 95.90663479999999,
+    "nama": "SD NEGERI 15 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D0000ED",
+    "latitude": 2.4627111999999998,
+    "longitude": 96.3830545,
+    "nama": "SDIT INSAN KAMIL"
+  },
+  {
+    "id": "5802C8A98D0000EE",
+    "latitude": 2.5978535,
+    "longitude": 95.9690815,
+    "nama": "TK  ARAFAH"
+  },
+  {
+    "id": "5802C8A98D0000EF",
+    "latitude": 2.4032090999999998,
+    "longitude": 96.47920239999999,
+    "nama": "SD NEGERI 1 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98D0000F1",
+    "latitude": 2.8747222,
+    "longitude": 95.89583329999999,
+    "nama": "TK NEGERI AYAH BUNDA AMABAAN"
+  },
+  {
+    "id": "5802C8A98D0000F3",
+    "latitude": 2.5597323999999997,
+    "longitude": 96.086839,
+    "nama": "SD NEGERI 10 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98D0000F4",
+    "latitude": 2.5432786,
+    "longitude": 96.3358835,
+    "nama": "SD NEGERI 2 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98D0000F5",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama": "SMP NEGERI 5 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D0000F8",
+    "latitude": 2.3520556999999997,
+    "longitude": 96.3491975,
+    "nama": "TK NEGERI PERMATA IBU SENEUBUK"
+  },
+  {
+    "id": "5802C8A98D0000FA",
+    "latitude": 2.4516866999999998,
+    "longitude": 96.37745029999999,
+    "nama": "KB DZURROTUN HIKMAH"
+  },
+  {
+    "id": "5802C8A98D0000FB",
+    "latitude": 2.6159665,
+    "longitude": 95.8910361,
+    "nama": "SMP NEGERI 3 SALANG"
+  },
+  {
+    "id": "5802C8A98D0000FC",
+    "latitude": 2.4783969999999997,
+    "longitude": 96.38150859999999,
+    "nama": "KB SEHATI"
+  },
+  {
+    "id": "5802C8A98D0000FD",
+    "latitude": 2.6881014999999997,
+    "longitude": 96.09440029999999,
+    "nama": "SD NEGERI 5 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98D0000FE",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "KB MANJAGO ANAK"
+  },
+  {
+    "id": "5802C8A98D0000FF",
+    "latitude": 2.6719258,
+    "longitude": 95.8644018,
+    "nama": "SMK NEGERI 1 SALANG"
+  },
+  {
+    "id": "5802C8A98D000100",
+    "latitude": 2.7684838000000003,
+    "longitude": 95.85121,
+    "nama": "SD NEGERI 11 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D000101",
+    "latitude": 2.661813,
+    "longitude": 95.9119161,
+    "nama": "KB DARUL HUDA"
+  },
+  {
+    "id": "5802C8A98D000102",
+    "latitude": 2.5573117,
+    "longitude": 96.30827629999999,
+    "nama": "MAN 1 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000105",
+    "latitude": 2.6172835,
+    "longitude": 95.92776250000001,
+    "nama": "TK NEGERI KADER BANGSA AMA RABU"
+  },
+  {
+    "id": "5802C8A98D000106",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "SMP NEGERI 7 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D000107",
+    "latitude": 2.4092078999999997,
+    "longitude": 96.3291412,
+    "nama": "SD NEGERI 1 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98D000108",
+    "latitude": 2.4596278,
+    "longitude": 96.4450158,
+    "nama": "SMA NEGERI 2 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98D000109",
+    "latitude": 2.7091297,
+    "longitude": 95.84065869999999,
+    "nama": "KB MULYA DARMA"
+  },
+  {
+    "id": "5802C8A98D00010A",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama": "TK SAYANG ANAK"
+  },
+  {
+    "id": "5802C8A98D00010B",
+    "latitude": 2.4771837999999997,
+    "longitude": 96.3731384,
+    "nama": "KB ALIMONAN"
+  },
+  {
+    "id": "5802C8A98D00010C",
+    "latitude": 2.3787561,
+    "longitude": 96.41039789999999,
+    "nama": "SD NEGERI 8 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98D00010D",
+    "latitude": 2.4685333,
+    "longitude": 96.38245119999999,
+    "nama": "MAS MUHAMMADIYAH"
+  },
+  {
+    "id": "5802C8A98D00010E",
+    "latitude": 2.6073858,
+    "longitude": 95.93304549999999,
+    "nama": "KB DOA IBU"
+  },
+  {
+    "id": "5802C8A98D00010F",
+    "latitude": 2.7533385,
+    "longitude": 95.9092754,
+    "nama": "TK NEGERI SAYANG IBU SIGULAI"
+  },
+  {
+    "id": "5802C8A98D000110",
+    "latitude": 2.5298430000000005,
+    "longitude": 96.1686077,
+    "nama": "KB ALENGANAN"
+  },
+  {
+    "id": "5802C8A98D000111",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "KB KASIH IBU"
+  },
+  {
+    "id": "5802C8A98D000112",
+    "latitude": 2.4331188999999998,
+    "longitude": 96.3359009,
+    "nama": "TK NEGERI HARAPAN IBU SUA-SUA"
+  },
+  {
+    "id": "5802C8A98D000113",
+    "latitude": 2.6288735,
+    "longitude": 95.8883307,
+    "nama": "TK  AL - HIKMAH"
+  },
+  {
+    "id": "5802C8A98D000114",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama": "MIS DARUL MAARIF"
+  },
+  {
+    "id": "5802C8A98D000116",
+    "latitude": 2.6518799,
+    "longitude": 95.9224799,
+    "nama": "SD NEGERI 1 SALANG"
+  },
+  {
+    "id": "5802C8A98D000117",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama": "TK NEGERI CUT NYAKDIEN MEUNAFAH"
+  },
+  {
+    "id": "5802C8A98D000118",
+    "latitude": 2.5158139,
+    "longitude": 96.2909258,
+    "nama": "PKBM HARAPAN INDAH"
+  },
+  {
+    "id": "5802C8A98D000119",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "SD NEGERI 14 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D00011A",
+    "latitude": 2.9077154999999997,
+    "longitude": 95.78792999999999,
+    "nama": "TK NEGERI PERMATA BUNDA LEWAK"
+  },
+  {
+    "id": "5802C8A98D00011B",
+    "latitude": 2.6903734,
+    "longitude": 96.13414309999999,
+    "nama": "SD NEGERI 3 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98D00011C",
+    "latitude": 2.5918756999999997,
+    "longitude": 95.9664622,
+    "nama": "TK NEGERI DARMAWANITA KAMPUNG AIE"
+  },
+  {
+    "id": "5802C8A98D00011E",
+    "latitude": 2.442414,
+    "longitude": 96.44767949999999,
+    "nama": "SD NEGERI 11 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98D00011F",
+    "latitude": 2.4092078999999997,
+    "longitude": 96.3291412,
+    "nama": "SPNF SKB KABUPATEN SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000120",
+    "latitude": 2.5432786,
+    "longitude": 96.3358835,
+    "nama": "TK NEGERI ARAUDAH SALSABILA GANTING"
+  },
+  {
+    "id": "5802C8A98D000121",
+    "latitude": 2.4795366,
+    "longitude": 96.37937570000001,
+    "nama": "MIS LAMAMEK"
+  },
+  {
+    "id": "5802C8A98D000122",
+    "latitude": 2.897344,
+    "longitude": 95.8723182,
+    "nama": "TK NEGERI KARYA BERSAMA SANGGIRAN"
+  },
+  {
+    "id": "5802C8A98D000123",
+    "latitude": 2.4344182,
+    "longitude": 96.3710784,
+    "nama": "SMA NEGERI 4 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D000124",
+    "latitude": 2.6159665,
+    "longitude": 95.8910361,
+    "nama": "SMP NEGERI 2 SALANG"
+  },
+  {
+    "id": "5802C8A98D000125",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "MTSN 2 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000126",
+    "latitude": 2.4836899,
+    "longitude": 96.36917679999999,
+    "nama": "KB BUAH HATI BUNDA"
+  },
+  {
+    "id": "5802C8A98D000127",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama": "MIN 2 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000128",
+    "latitude": 2.8614875,
+    "longitude": 95.7549374,
+    "nama": "TK NEGERI SAYANG IBU LHOK PAUH"
+  },
+  {
+    "id": "5802C8A98D00012A",
+    "latitude": 2.628719,
+    "longitude": 96.11559299999999,
+    "nama": "TK NEGERI DIAN MUTIARA BULU HADIK"
+  },
+  {
+    "id": "5802C8A98D00012B",
+    "latitude": 2.408607,
+    "longitude": 96.3252658,
+    "nama": "TK  AR - RAUDHAH"
+  },
+  {
+    "id": "5802C8A98D00012D",
+    "latitude": 2.4346766,
+    "longitude": 96.3733999,
+    "nama": "SLB NEGERI SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D00012E",
+    "latitude": 2.6493463999999998,
+    "longitude": 95.93568719999999,
+    "nama": "MIS BARAQAH"
+  },
+  {
+    "id": "5802C8A98D000130",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama": "SD NEGERI 8 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D000132",
+    "latitude": 2.3443215,
+    "longitude": 96.431699,
+    "nama": "TK NEGERI PERMAI BADEGONG"
+  },
+  {
+    "id": "5802C8A98D000133",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama": "TK JASA BUNDA"
+  },
+  {
+    "id": "5802C8A98D000136",
+    "latitude": 2.6427887,
+    "longitude": 95.85529609999999,
+    "nama": "SD NEGERI 8 SALANG"
+  },
+  {
+    "id": "5802C8A98D000137",
+    "latitude": 2.6518799,
+    "longitude": 95.9224799,
+    "nama": "KB AL - MUNAWARAH"
+  },
+  {
+    "id": "5802C8A98D000138",
+    "latitude": 2.4231427,
+    "longitude": 96.36781739999999,
+    "nama": "SD NEGERI 3 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98D00013B",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMP NEGERI 3 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98D00013C",
+    "latitude": 2.466938,
+    "longitude": 96.3769289,
+    "nama": "SMP PLUS ASHABIL QURAN"
+  },
+  {
+    "id": "5802C8A98D00013D",
+    "latitude": 2.8080762,
+    "longitude": 95.8617632,
+    "nama": "TK NEGERI HARAPAN KITA BABUL MAKMUR"
+  },
+  {
+    "id": "5802C8A98D00013F",
+    "latitude": 2.4103472999999997,
+    "longitude": 96.4769877,
+    "nama": "SMP NEGERI 1 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98D000142",
+    "latitude": 2.8873017,
+    "longitude": 95.8934338,
+    "nama": "TK NEGERI KASIH BUNDA UJUNG HARAPAN"
+  },
+  {
+    "id": "5802C8A98D000143",
+    "latitude": 2.4726729,
+    "longitude": 96.2880569,
+    "nama": "SD NEGERI 1 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98D000144",
+    "latitude": 2.3716299999999997,
+    "longitude": 96.3598367,
+    "nama": "TK PERMATA DEVAYAN"
+  },
+  {
+    "id": "5802C8A98D000145",
+    "latitude": 2.4516866999999998,
+    "longitude": 96.37745029999999,
+    "nama": "SMP NEGERI 3 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98D000146",
+    "latitude": 2.4656097999999997,
+    "longitude": 96.3803959,
+    "nama": "TK NEGERI PERCONTOHAN HOLISTIK INTEGRATIF KABUPATEN SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000147",
+    "latitude": 2.4266875,
+    "longitude": 96.5246875,
+    "nama": "MIN 4 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98D000148",
+    "latitude": 2.4415894,
+    "longitude": 96.2377478,
+    "nama": "TK NEGERI MAWAR SALUR"
+  },
+  {
+    "id": "5802C8A98D00014A",
+    "latitude": 2.4645083999999997,
+    "longitude": 96.3805246,
+    "nama": "SINAR BAHAGIA"
+  },
+  {
+    "id": "5802C8A98D00014B",
+    "latitude": 2.5706275,
+    "longitude": 96.07426840000001,
+    "nama": "SD NEGERI 5 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98D00014C",
+    "latitude": 2.4795366,
+    "longitude": 96.37937570000001,
+    "nama": "SD NEGERI 6 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98D00014E",
+    "latitude": 2.4639412,
+    "longitude": 96.3801644,
+    "nama": "SD NEGERI 5 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98D00014F",
+    "latitude": 2.897344,
+    "longitude": 95.8723182,
+    "nama": "SD NEGERI 13 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98D000150",
+    "latitude": 2.5706275,
+    "longitude": 96.07426840000001,
+    "nama": "PERMATA BANGSA"
+  },
+  {
+    "id": "5802C8A98E000151",
+    "latitude": 2.4393064,
+    "longitude": 96.2490174,
+    "nama": "SD NEGERI 9 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98E000152",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "TK NEGERI PELITA HATI SERAFON"
+  },
+  {
+    "id": "5802C8A98E000153",
+    "latitude": 2.5708067999999997,
+    "longitude": 96.069497,
+    "nama": "SD NEGERI 3 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98E000154",
+    "latitude": 2.3898444,
+    "longitude": 96.3155707,
+    "nama": "KB SAMO MANGITA"
+  },
+  {
+    "id": "5802C8A98E000156",
+    "latitude": 2.7130096,
+    "longitude": 96.0573302,
+    "nama": "TK NEGERI HARAPAN BUNDA LAYABAUNG"
+  },
+  {
+    "id": "5802C8A98E000157",
+    "latitude": 2.3612839,
+    "longitude": 96.4950496,
+    "nama": "SD NEGERI 9 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98E000158",
+    "latitude": 2.4628381,
+    "longitude": 96.3800808,
+    "nama": "SMK NEGERI 1 SINABANG"
+  },
+  {
+    "id": "5802C8A98E00015B",
+    "latitude": 2.7203526,
+    "longitude": 95.75966609999999,
+    "nama": "KB TAMAN HATI"
+  },
+  {
+    "id": "5802C8A98E00015D",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SD NEGERI 6 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98E00015E",
+    "latitude": 2.4032090999999998,
+    "longitude": 96.47920239999999,
+    "nama": "SD NEGERI 12 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98E00015F",
+    "latitude": 2.4516866999999998,
+    "longitude": 96.37745029999999,
+    "nama": "SD NEGERI 16 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98E000160",
+    "latitude": 2.4032090999999998,
+    "longitude": 96.47920239999999,
+    "nama": "SMP NEGERI 2 TEUPAH SELATAN"
+  },
+  {
+    "id": "5802C8A98E000161",
+    "latitude": 2.4529783,
+    "longitude": 96.3774775,
+    "nama": "TK ISLAM AL- MADANI"
+  },
+  {
+    "id": "5802C8A98E000162",
+    "latitude": 2.6209423999999997,
+    "longitude": 95.9370081,
+    "nama": "SD NEGERI 1 SIMEULUE CUT"
+  },
+  {
+    "id": "5802C8A98E000163",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "KB SAHABAT SEJATI"
+  },
+  {
+    "id": "5802C8A98E000164",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "SD NEGERI 4 ALAFAN"
+  },
+  {
+    "id": "5802C8A98E000165",
+    "latitude": 2.6990711999999997,
+    "longitude": 96.1248675,
+    "nama": "PKBM PEDULI ANAK BANGSA"
+  },
+  {
+    "id": "5802C8A98E000166",
+    "latitude": 2.6486264,
+    "longitude": 96.0838065,
+    "nama": "SD NEGERI 2 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98E000167",
+    "latitude": 2.8777511,
+    "longitude": 95.8195616,
+    "nama": "SD NEGERI 7 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98E000169",
+    "latitude": 2.8777511,
+    "longitude": 95.8195616,
+    "nama": "KB CAHAYA HATI"
+  },
+  {
+    "id": "5802C8A98E00016A",
+    "latitude": 2.8279644,
+    "longitude": 95.85121,
+    "nama": "TK RESTU BUNDA"
+  },
+  {
+    "id": "5802C8A98E00016C",
+    "latitude": 2.6903734,
+    "longitude": 96.13414309999999,
+    "nama": "KB PENERUS ANAK BANGSA"
+  },
+  {
+    "id": "5802C8A98E00016D",
+    "latitude": 2.7883023,
+    "longitude": 95.85121,
+    "nama": "SMP NEGERI 1 SIMEULUE BARAT"
+  },
+  {
+    "id": "5802C8A98E00016F",
+    "latitude": 2.8052631,
+    "longitude": 95.71079850000001,
+    "nama": "PKBM SERAFON JAYA"
+  },
+  {
+    "id": "5802C8A98E000170",
+    "latitude": 2.7684838000000003,
+    "longitude": 95.85121,
+    "nama": "KB BUDI MULIA"
+  },
+  {
+    "id": "5802C8A98E000171",
+    "latitude": 2.7342559,
+    "longitude": 95.761583,
+    "nama": "SD NEGERI 3 ALAFAN"
+  },
+  {
+    "id": "5802C8A98E000172",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SD NEGERI 4 SIMEULUE TENGAH"
+  },
+  {
+    "id": "5802C8A98E000174",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "SMP NEGERI 5 SIMEULUE TIMUR"
+  },
+  {
+    "id": "5802C8A98E000175",
+    "latitude": 2.4092078999999997,
+    "longitude": 96.3291412,
+    "nama": "SMK NEGERI 1 TEUPAH TENGAH"
+  },
+  {
+    "id": "5802C8A98E000176",
+    "latitude": 2.4525748999999997,
+    "longitude": 96.3784598,
+    "nama": "MIN 5 SIMEULUE"
+  },
+  {
+    "id": "5802C8A98E000177",
+    "latitude": 2.6087181999999998,
+    "longitude": 96.1686077,
+    "nama": "SD NEGERI 1 TELUK DALAM"
+  },
+  {
+    "id": "5802C8A98E000178",
+    "latitude": 2.7188716,
+    "longitude": 95.8723182,
+    "nama": "MTSS MEUNAFA"
+  },
+  {
+    "id": "5802C8A98E000179",
+    "latitude": 2.5373961,
+    "longitude": 96.13414309999999,
+    "nama": "SD NEGERI 13 TEUPAH BARAT"
+  },
+  {
+    "id": "5802C8A98E00017A",
+    "latitude": 2.442414,
+    "longitude": 96.44767949999999,
+    "nama": "TK TRIO DESTA"
+  },
+  {
+    "id": "5802C8A98E00017B",
+    "latitude": 2.5597323999999997,
+    "longitude": 96.086839,
+    "nama": "KB MAWAR"
+  },
+  {
+    "id": "5802C8A98E00017D",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198
+  },
+  {
+    "id": "5802C8A98E00017E",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198,
+    "nama": "Portal Data Kementerian Pendidikan Dasar dan Menengah Republik Indonesia"
+  },
+  {
+    "id": "5802C8A98E00017F",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198
+  },
+  {
+    "id": "5802C8A98E000180",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198
+  },
+  {
+    "id": "5802C8A98E000181",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198
+  },
+  {
+    "id": "5802C8A98E000182",
+    "latitude": -6.1944491,
+    "longitude": 106.8229198
+  },
+  {
+    "id": "5802CB43D48301D7",
+    "latitude": 2.649752,
+    "longitude": 96.3751817,
+    "nama": "SD SMP Satap Pulau Siumat"
+  },
+  {
+    "id": "PmhL1TuWbGg",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "5802E46F0B000001",
+    "latitude": 4.149416,
+    "longitude": 96.122217,
+    "nama": "SPPG Aceh Barat Johan Pahwalan Kuta Padang"
+  },
+  {
+    "id": "5802E46F0B000002",
+    "latitude": 4.140209,
+    "longitude": 96.160652,
+    "nama": "SPPG Aceh Barat Meureubo Langung"
+  },
+  {
+    "id": "5802E46F0B000003",
+    "latitude": 3.799458,
+    "longitude": 96.774829,
+    "nama": "SPPG Aceh Barat Daya Kuala Batee Alue Padee"
+  },
+  {
+    "id": "5802E46F0B000004",
+    "latitude": 3.730815,
+    "longitude": 96.839119,
+    "nama": "SPPG Aceh Barat Daya Susoh Kepala Bandar"
+  },
+  {
+    "id": "5802E46F0B000005",
+    "latitude": 5.597569,
+    "longitude": 95.375634,
+    "nama": "SPPG Aceh Besar Baitussalam Kajhu"
+  },
+  {
+    "id": "5802E46F0B000006",
+    "latitude": 5.597569,
+    "longitude": 95.375634,
+    "nama": "SPPG Aceh Besar Baitussalam Kajhu"
+  },
+  {
+    "id": "5802E46F0C000007",
+    "latitude": 5.513789,
+    "longitude": 95.314824,
+    "nama": "SPPG Aceh Besar Darul Imarah Daroy Kameu"
+  },
+  {
+    "id": "5802E46F0C000008",
+    "latitude": 5.515825,
+    "longitude": 95.306329,
+    "nama": "SPPG Aceh Besar Darul Imarah Lam Bheu"
+  },
+  {
+    "id": "5802E46F0C000009",
+    "latitude": 5.523432,
+    "longitude": 95.332472,
+    "nama": "SPPG Aceh Besar Darul Imarah Lamcot"
+  },
+  {
+    "id": "5802E46F0C00000A",
+    "latitude": 5.43651,
+    "longitude": 95.416209,
+    "nama": "SPPG Aceh Besar Indrapuri Lingom"
+  },
+  {
+    "id": "5802E46F0C00000B",
+    "latitude": 5.554305,
+    "longitude": 95.387411,
+    "nama": "SPPG Aceh Besar Kuta Baro Cucum"
+  },
+  {
+    "id": "5802E46F0C00000C",
+    "latitude": 5.437285,
+    "longitude": 95.402463,
+    "nama": "SPPG Aceh Besar Kuta Malaka Lam Ara Cut"
+  },
+  {
+    "id": "5802E46F0C00000D",
+    "latitude": 5.5271,
+    "longitude": 95.287383,
+    "nama": "SPPG Aceh Besar Peukan Bada Ajuen"
+  },
+  {
+    "id": "5802E46F0C00000E",
+    "latitude": 5.083212,
+    "longitude": 95.361243,
+    "nama": "SPPG Aceh Jaya Jaya Leupe"
+  },
+  {
+    "id": "5802E46F0C00000F",
+    "latitude": 4.474938,
+    "longitude": 95.816925,
+    "nama": "SPPG Aceh Jaya Teunom Padang Kleng"
+  },
+  {
+    "id": "5802E46F0C000010",
+    "latitude": 2.919913,
+    "longitude": 97.50036,
+    "nama": "SPPG Aceh Tenggara Badar Tanah Merah"
+  },
+  {
+    "id": "5802E46F0C000011",
+    "latitude": 3.099805,
+    "longitude": 97.327353,
+    "nama": "SPPG Aceh Selatan Kluet Utara Jambo Manyang"
+  },
+  {
+    "id": "5802E46F0D000012",
+    "latitude": 3.084809,
+    "longitude": 97.338153,
+    "nama": "SPPG Aceh Selatan Kluet Utara Simpang Empat"
+  },
+  {
+    "id": "5802E46F0D000013",
+    "latitude": 3.562925,
+    "longitude": 96.984675,
+    "nama": "SPPG Aceh Selatan Labuhanhaji Tengah Baru"
+  },
+  {
+    "id": "5802E46F0D000014",
+    "latitude": 3.562925,
+    "longitude": 96.984675,
+    "nama": "SPPG Aceh Selatan Labuhanhaji Tengah Baru"
+  },
+  {
+    "id": "5802E46F0D000015",
+    "latitude": 3.454991,
+    "longitude": 97.070012,
+    "nama": "SPPG Aceh Selatan Meukek Tanjung Harapan"
+  },
+  {
+    "id": "5802E46F0D000016",
+    "latitude": 3.19476,
+    "longitude": 97.278773,
+    "nama": "SPPG Aceh Selatan Pasi Raja Ladang Tuha"
+  },
+  {
+    "id": "5802E46F0D000017",
+    "latitude": 3.139731,
+    "longitude": 97.311156,
+    "nama": "SPPG Aceh Selatan Pasi Raja Ujung Padang Asahan"
+  },
+  {
+    "id": "5802E46F0D000018",
+    "latitude": 2.276216,
+    "longitude": 97.812322,
+    "nama": "SPPG Aceh Singkil Singkil Pulo Sarok"
+  },
+  {
+    "id": "5802E46F0D000019",
+    "latitude": 2.329553,
+    "longitude": 97.883045,
+    "nama": "SPPG Aceh Singkil Singkil Utara Gosong Telaga Barat"
+  },
+  {
+    "id": "5802E46F0D00001A",
+    "latitude": 4.327503,
+    "longitude": 98.072435,
+    "nama": "SPPG Aceh Tamiang Karang Baru Pahlawan"
+  },
+  {
+    "id": "5802E46F0D00001B",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 2"
+  },
+  {
+    "id": "5802E46F0E00001C",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 2"
+  },
+  {
+    "id": "5802E46F0E00001D",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 2"
+  },
+  {
+    "id": "5802E46F0E00001E",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 2"
+  },
+  {
+    "id": "5802E46F0E00001F",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 2"
+  },
+  {
+    "id": "5802E46F0E000020",
+    "latitude": 4.311095,
+    "longitude": 98.060158,
+    "nama": "SPPG Aceh Tamiang Karang Baru Tanah Terban 1"
+  },
+  {
+    "id": "5802E46F0E000021",
+    "latitude": 4.403869,
+    "longitude": 98.075164,
+    "nama": "SPPG Aceh Tamiang Manyak Payed Tualang Baro 2"
+  },
+  {
+    "id": "5802E46F0E000022",
+    "latitude": 4.289375,
+    "longitude": 98.069707,
+    "nama": "SPPG Aceh Tamiang Rantau Benua Raja"
+  },
+  {
+    "id": "5802E46F0E000023",
+    "latitude": 4.289375,
+    "longitude": 98.069707,
+    "nama": "SPPG Aceh Tamiang Rantau Benua Raja 2"
+  },
+  {
+    "id": "5802E46F0E000024",
+    "latitude": 4.290459,
+    "longitude": 98.087444,
+    "nama": "SPPG Aceh Tamiang Rantau Durian"
+  },
+  {
+    "id": "5802E46F0E000025",
+    "latitude": 4.290459,
+    "longitude": 98.087444,
+    "nama": "SPPG Aceh Tamiang Rantau Durian"
+  },
+  {
+    "id": "5802E46F0E000026",
+    "latitude": 4.35438,
+    "longitude": 98.176197,
+    "nama": "SPPG Aceh Tamiang Seruway Tangsi Lama"
+  },
+  {
+    "id": "5802E46F0E000027",
+    "latitude": 4.626234,
+    "longitude": 96.839119,
+    "nama": "SPPG Aceh Tengah Bebesen Blank Kolak II"
+  },
+  {
+    "id": "5802E46F0E000028",
+    "latitude": 4.638907,
+    "longitude": 96.855202,
+    "nama": "SPPG Aceh Tengah Kebayakan Lot Kala"
+  },
+  {
+    "id": "5802E46F0F000029",
+    "latitude": 4.638907,
+    "longitude": 96.855202,
+    "nama": "SPPG Aceh Tengah Kebayakan Lot Kala"
+  },
+  {
+    "id": "5802E46F0F00002A",
+    "latitude": 4.623539,
+    "longitude": 96.852521,
+    "nama": "SPPG Aceh Tengah Laut Tawar Takengon Timur"
+  },
+  {
+    "id": "5802E46F0F00002B",
+    "latitude": 4.575229,
+    "longitude": 96.809645,
+    "nama": "SPPG Aceh Tengah Pegasing Gelelungi 2"
+  },
+  {
+    "id": "5802E46F0F00002C",
+    "latitude": 4.589468,
+    "longitude": 96.794913,
+    "nama": "SPPG Aceh Tengah Pegasing Simpang Kelaping"
+  },
+  {
+    "id": "5802E46F0F00002D",
+    "latitude": 3.471703,
+    "longitude": 97.810963,
+    "nama": "SPPG Aceh Tenggara Babussalam Pekhapat Sepakat"
+  },
+  {
+    "id": "5802E46F0F00002E",
+    "latitude": 3.521895,
+    "longitude": 97.800089,
+    "nama": "SPPG Aceh Tenggara Badar Tanah Merah 2"
+  },
+  {
+    "id": "5802E46F0F00002F",
+    "latitude": 3.464689,
+    "longitude": 97.826597,
+    "nama": "SPPG Aceh Tenggara Bambel Bambel"
+  },
+  {
+    "id": "5802E46F0F000030",
+    "latitude": 3.425467,
+    "longitude": 97.879643,
+    "nama": "SPPG Aceh Tenggara Bukit Tusam Lawe Dua"
+  },
+  {
+    "id": "5802E46F0F000031",
+    "latitude": 3.541592,
+    "longitude": 97.768156,
+    "nama": "SPPG Aceh Tenggara Darul Hasanah Kute Rambe"
+  },
+  {
+    "id": "5802E46F0F000032",
+    "latitude": 3.541592,
+    "longitude": 97.768156,
+    "nama": "SPPG Aceh Tenggara Darul Hasanah Kute Rambe"
+  },
+  {
+    "id": "5802E46F0F000033",
+    "latitude": 3.59824,
+    "longitude": 97.745065,
+    "nama": "SPPG Aceh Tenggara Ketambe Lawe Ger-ger"
+  },
+  {
+    "id": "5802E46F0F000034",
+    "latitude": 3.461712,
+    "longitude": 97.808244,
+    "nama": "SPPG Aceh Tenggara Lawe Alas Kute Batu Baru"
+  },
+  {
+    "id": "5802E46F0F000035",
+    "latitude": 3.423324,
+    "longitude": 97.836115,
+    "nama": "SPPG Aceh Tenggara Lawe Alas Pasir Nunggul"
+  },
+  {
+    "id": "5802E46F0F000036",
+    "latitude": 3.485994,
+    "longitude": 97.823878,
+    "nama": "SPPG Aceh Tenggara Lawe Bulan Simpang Empat"
+  },
+  {
+    "id": "5802E46F0F000037",
+    "latitude": 3.33842,
+    "longitude": 97.906181,
+    "nama": "SPPG Aceh Tenggara Lawe Sigala-Gala Mulie Dame"
+  },
+  {
+    "id": "5802E46F0F000038",
+    "latitude": 3.33842,
+    "longitude": 97.906181,
+    "nama": "SPPG Aceh Tenggara Lawe Sigala-Gala Mulie Dame"
+  },
+  {
+    "id": "5802E46F0F000039",
+    "latitude": 4.950597,
+    "longitude": 97.762043,
+    "nama": "SPPG Aceh Timur Idi Rayeuk Keude Blang"
+  },
+  {
+    "id": "5802E46F0F00003A",
+    "latitude": 5.116566,
+    "longitude": 97.471946,
+    "nama": "SPPG Aceh Timur Madat Seuneubok Pidie"
+  },
+  {
+    "id": "5802E46F1000003B",
+    "latitude": 5.116566,
+    "longitude": 97.471946,
+    "nama": "SPPG Aceh Timur Madat Seuneubok Pidie"
+  },
+  {
+    "id": "5802E46F1000003C",
+    "latitude": 4.885351,
+    "longitude": 97.838155,
+    "nama": "SPPG Aceh Timur Peudawa Paya Bili Sa"
+  },
+  {
+    "id": "5802E46F1000003D",
+    "latitude": 4.593229,
+    "longitude": 97.68737,
+    "nama": "SPPG Aceh Timur Peunaron Peunaron Baru"
+  },
+  {
+    "id": "5802E46F1000003E",
+    "latitude": 4.782016,
+    "longitude": 97.884405,
+    "nama": "SPPG Aceh Timur Peureulak Alue Nibong"
+  },
+  {
+    "id": "5802E46F1000003F",
+    "latitude": 4.797517,
+    "longitude": 97.876241,
+    "nama": "SPPG Aceh Timur Peureulak Uteun Dama"
+  },
+  {
+    "id": "5802E46F10000040",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Simpang Ulim Pucok Alue Barat"
+  },
+  {
+    "id": "5802E46F10000041",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Simpang Ulim Pucok Alue Barat"
+  },
+  {
+    "id": "5802E46F10000042",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000043",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000044",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000045",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000046",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000047",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000048",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F10000049",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1000004A",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1100004B",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1100004C",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1100004D",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1100004E",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F1100004F",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F11000050",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F11000051",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F11000052",
+    "latitude": 4.844938,
+    "longitude": 97.885766,
+    "nama": "SPPG Aceh Timur Peureulak Barat Beusa Seberang"
+  },
+  {
+    "id": "5802E46F11000053",
+    "latitude": 4.670003,
+    "longitude": 97.923878,
+    "nama": "SPPG Aceh Timur Sungai Raya Labuhan Keudee"
+  },
+  {
+    "id": "5802E46F11000054",
+    "latitude": 5.228184,
+    "longitude": 96.992062,
+    "nama": "SPPG Aceh Utara Dewantara Paloh Igeuh"
+  },
+  {
+    "id": "5802E46F11000055",
+    "latitude": 5.056371,
+    "longitude": 97.312505,
+    "nama": "SPPG Aceh Utara Lhoksukon Meunasah Tutong"
+  },
+  {
+    "id": "5802E46F11000056",
+    "latitude": 5.056371,
+    "longitude": 97.312505,
+    "nama": "SPPG Aceh Utara Lhoksukon Meunasah Tutong"
+  },
+  {
+    "id": "5802E46F11000057",
+    "latitude": 5.043243,
+    "longitude": 97.331403,
+    "nama": "SPPG Aceh Utara Lhoksukon Trieng Matang Ubi 2"
+  },
+  {
+    "id": "5802E46F11000058",
+    "latitude": 5.057518,
+    "longitude": 97.210012,
+    "nama": "SPPG Aceh Utara Meurah Mulia Gampong Teungoh"
+  },
+  {
+    "id": "5802E46F11000059",
+    "latitude": 5.249557,
+    "longitude": 96.935673,
+    "nama": "SPPG Aceh Utara Muara Batu Meunasah Drang"
+  },
+  {
+    "id": "5802E46F1100005A",
+    "latitude": 5.238586,
+    "longitude": 96.989376,
+    "nama": "SPPG Aceh Utara Muara Batu Reuleut Timu"
+  },
+  {
+    "id": "5802E46F1100005B",
+    "latitude": 5.238586,
+    "longitude": 96.989376,
+    "nama": "SPPG Aceh Utara Muara Batu Reuleut Timu"
+  },
+  {
+    "id": "5802E46F1200005C",
+    "latitude": 5.202167,
+    "longitude": 97.45301,
+    "nama": "SPPG Aceh Utara Seunuddon Matang Karieng"
+  },
+  {
+    "id": "5802E46F1200005D",
+    "latitude": 4.749447,
+    "longitude": 96.910851,
+    "nama": "SPPG Bener Meriah Bandar Purwosari"
+  },
+  {
+    "id": "5802E46F1200005E",
+    "latitude": 4.730621,
+    "longitude": 96.865255,
+    "nama": "SPPG Bener Meriah Bukit Babussalam"
+  },
+  {
+    "id": "5802E46F1200005F",
+    "latitude": 4.718934,
+    "longitude": 96.812324,
+    "nama": "SPPG Bener Meriah Wih Pesam Burni Telong"
+  },
+  {
+    "id": "5802E46F12000060",
+    "latitude": 5.208335,
+    "longitude": 96.670494,
+    "nama": "SPPG Bireuen Jeumpa Glumpang Payong"
+  },
+  {
+    "id": "5802E46F12000061",
+    "latitude": 5.208335,
+    "longitude": 96.670494,
+    "nama": "SPPG Bireuen Jeumpa Glumpang Payong"
+  },
+  {
+    "id": "5802E46F12000062",
+    "latitude": 5.21321,
+    "longitude": 96.699905,
+    "nama": "SPPG Bireuen Kota Juang Lhok Awe Teungoh"
+  },
+  {
+    "id": "5802E46F12000063",
+    "latitude": 5.206819,
+    "longitude": 96.812324,
+    "nama": "SPPG Bireuen Kuta Blang Meusee"
+  },
+  {
+    "id": "5802E46F12000064",
+    "latitude": 5.198774,
+    "longitude": 96.593021,
+    "nama": "SPPG Bireuen Peudada Meunasah Pulo"
+  },
+  {
+    "id": "5802E46F12000065",
+    "latitude": 5.198774,
+    "longitude": 96.593021,
+    "nama": "SPPG Bireuen Peudada Meunasah Pulo"
+  },
+  {
+    "id": "5802E46F12000066",
+    "latitude": 5.196709,
+    "longitude": 96.788218,
+    "nama": "SPPG Bireuen Peusangan Keude Matang Glumpang Dua"
+  },
+  {
+    "id": "5802E46F12000067",
+    "latitude": 3.976762,
+    "longitude": 97.342203,
+    "nama": "SPPG Gayo Lues Blangkejeren Gele"
+  },
+  {
+    "id": "5802E46F12000068",
+    "latitude": 4.002059,
+    "longitude": 97.344904,
+    "nama": "SPPG Gayo Lues Blangkejeren Kute Lintang"
+  },
+  {
+    "id": "5802E46F12000069",
+    "latitude": 3.984357,
+    "longitude": 97.342203,
+    "nama": "SPPG Gayo Lues Blangkejeren Raklunung"
+  },
+  {
+    "id": "5802E46F1200006A",
+    "latitude": 5.53398,
+    "longitude": 95.322014,
+    "nama": "SPPG Kota Banda Aceh Baiturrahman Ateuk Jawo"
+  },
+  {
+    "id": "5802E46F1200006B",
+    "latitude": 5.518391,
+    "longitude": 95.311557,
+    "nama": "SPPG Kota Banda Aceh Banda Raya Lam Ara"
+  },
+  {
+    "id": "5802E46F1200006C",
+    "latitude": 5.53405,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Banda Aceh Banda Raya Lamlagang 2"
+  },
+  {
+    "id": "5802E46F1300006D",
+    "latitude": 5.53405,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Banda Aceh Banda Raya Lamlagang 2"
+  },
+  {
+    "id": "5802E46F1300006E",
+    "latitude": 5.53405,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Banda Aceh Banda Raya Lamlagang 2"
+  },
+  {
+    "id": "5802E46F1300006F",
+    "latitude": 5.53405,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Banda Aceh Banda Raya Lamlagang 2"
+  },
+  {
+    "id": "5802E46F13000070",
+    "latitude": 5.53405,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Banda Aceh Bada Raya Lamlagang"
+  },
+  {
+    "id": "5802E46F13000071",
+    "latitude": 5.538875,
+    "longitude": 95.286077,
+    "nama": "SPPG Kota Banda Aceh Jaya Baru Lamjamee"
+  },
+  {
+    "id": "5802E46F13000072",
+    "latitude": 5.536757,
+    "longitude": 95.303716,
+    "nama": "SPPG Kota Banda Aceh Jaya Baru Lamteumen Timur"
+  },
+  {
+    "id": "5802E46F13000073",
+    "latitude": 5.560726,
+    "longitude": 95.327896,
+    "nama": "SPPG Kota Banda Aceh Kuta Alam Keuramat"
+  },
+  {
+    "id": "5802E46F13000074",
+    "latitude": 5.582346,
+    "longitude": 95.323321,
+    "nama": "SPPG Kota Banda Aceh Kuta Alam Lampulo"
+  },
+  {
+    "id": "5802E46F13000075",
+    "latitude": 5.565356,
+    "longitude": 95.322014,
+    "nama": "SPPG Kota Banda Aceh Kuta Alam Mulia"
+  },
+  {
+    "id": "5802E46F13000076",
+    "latitude": 5.555106,
+    "longitude": 95.298489,
+    "nama": "SPPG Polda Aceh"
+  },
+  {
+    "id": "5802E46F13000077",
+    "latitude": 5.560008,
+    "longitude": 95.34632,
+    "nama": "SPPG Kota Banda Aceh Syiah Kuala IE Masen Kayee Adang"
+  },
+  {
+    "id": "5802E46F13000078",
+    "latitude": 5.578221,
+    "longitude": 95.345548,
+    "nama": "SPPG Kota Banda Aceh Syiah Kuala Jeulingke"
+  },
+  {
+    "id": "5802E46F13000079",
+    "latitude": 5.571599,
+    "longitude": 95.354703,
+    "nama": "SPPG Kota Banda Aceh Syiah Kuala Tibang"
+  },
+  {
+    "id": "5802E46F1300007A",
+    "latitude": 5.571599,
+    "longitude": 95.354703,
+    "nama": "SPPG Kota Banda Aceh Syiah Kuala Tibang"
+  },
+  {
+    "id": "5802E46F1300007B",
+    "latitude": 5.55605,
+    "longitude": 95.33901,
+    "nama": "SPPG Kota Banda Aceh Ulee Kareng Lambhuk"
+  },
+  {
+    "id": "5802E46F1400007C",
+    "latitude": 4.484065,
+    "longitude": 97.971547,
+    "nama": "SPPG Kota Langsa Langsa Barat Matang Seulimeng"
+  },
+  {
+    "id": "5802E46F1400007D",
+    "latitude": 4.484065,
+    "longitude": 97.971547,
+    "nama": "SPPG Kota Langsa Langsa Barat Matang Seulimeng"
+  },
+  {
+    "id": "5802E46F1400007E",
+    "latitude": 4.473361,
+    "longitude": 97.899375,
+    "nama": "SPPG Kota Langsa Langsa Baro Geudubang Aceh"
+  },
+  {
+    "id": "5802E46F1400007F",
+    "latitude": 4.476645,
+    "longitude": 97.949751,
+    "nama": "SPPG Kota Langsa Langsa Baro Paya Bujok Tunong 2"
+  },
+  {
+    "id": "5802E46F14000080",
+    "latitude": 4.476645,
+    "longitude": 97.949751,
+    "nama": "SPPG Kota Langsa Langsa Baro Paya Bujok Tunong"
+  },
+  {
+    "id": "5802E46F14000081",
+    "latitude": 4.473224,
+    "longitude": 97.970865,
+    "nama": "SPPG Kota Langsa Langsa Kota Daulat"
+  },
+  {
+    "id": "5802E46F14000082",
+    "latitude": 4.422215,
+    "longitude": 98.02879,
+    "nama": "SPPG Kota Langsa Langsa Timur Buket Meutuah"
+  },
+  {
+    "id": "5802E46F14000083",
+    "latitude": 5.190183,
+    "longitude": 97.14536,
+    "nama": "SPPG Kota Lhokseumawe Banda Sakti Hagu Selatan"
+  },
+  {
+    "id": "5802E46F14000084",
+    "latitude": 5.195394,
+    "longitude": 97.142668,
+    "nama": "SPPG Kota Lhokseumawe Banda Sakti Hagu Teungoh"
+  },
+  {
+    "id": "5802E46F14000085",
+    "latitude": 5.178906,
+    "longitude": 97.111712,
+    "nama": "SPPG Kota Lhokseumawe Muara Dua Meunasah Alue"
+  },
+  {
+    "id": "5802E46F14000086",
+    "latitude": 5.180035,
+    "longitude": 97.126515,
+    "nama": "SPPG Kota Lhokseumawe Muara Dua Meunasah Mesjid"
+  },
+  {
+    "id": "5802E46F14000087",
+    "latitude": 5.890629,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Sabang Sukakarya Kuta Barat"
+  },
+  {
+    "id": "5802E46F14000088",
+    "latitude": 5.890629,
+    "longitude": 95.314171,
+    "nama": "SPPG Kota Sabang Sukakarya Kuta Barat"
+  },
+  {
+    "id": "5802E46F14000089",
+    "latitude": 2.65079,
+    "longitude": 97.880323,
+    "nama": "SPPG Kota Subulussalam Rundeng Lae Pemulaan"
+  },
+  {
+    "id": "5802E46F1400008A",
+    "latitude": 2.644992,
+    "longitude": 98.01652,
+    "nama": "SPPG Kota Subulussalam Simpang Kiri Subulussalam"
+  },
+  {
+    "id": "5802E46F1400008B",
+    "latitude": 2.644992,
+    "longitude": 98.01652,
+    "nama": "SPPG Kota Subulussalam Simpang Kiri Subulussalam Timur"
+  },
+  {
+    "id": "5802E46F1500008C",
+    "latitude": 3.948489,
+    "longitude": 96.572243,
+    "nama": "SPPG Nagan Raya Darul Makmur Suka Ramai"
+  },
+  {
+    "id": "5802E46F1500008D",
+    "latitude": 4.098552,
+    "longitude": 96.282743,
+    "nama": "SPPG Nagan Raya Kuala Blang Baro"
+  },
+  {
+    "id": "5802E46F1500008E",
+    "latitude": 4.240211,
+    "longitude": 96.317955,
+    "nama": "SPPG Nagan Raya Seunagan Parom"
+  },
+  {
+    "id": "5802E46F1500008F",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000090",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000091",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000092",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000093",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000094",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000095",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000096",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000097",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000098",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F15000099",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1500009A",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1500009B",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1600009C",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1600009D",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1600009E",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F1600009F",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A0",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A1",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A2",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A3",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A4",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A5",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A6",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A7",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A8",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000A9",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F160000AA",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000AB",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000AC",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000AD",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000AE",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000AF",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B0",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B1",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B2",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B3",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B4",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B5",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F170000B6",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000B7",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000B8",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000B9",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000BA",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000BB",
+    "latitude": 5.34127,
+    "longitude": 95.920498,
+    "nama": "SPPG Pidie Delima Keurumbok"
+  },
+  {
+    "id": "5802E46F180000BC",
+    "latitude": 5.25815,
+    "longitude": 96.044758,
+    "nama": "SPPG Pidie Glumpang Tiga Blang Drang"
+  },
+  {
+    "id": "5802E46F180000BD",
+    "latitude": 5.382401,
+    "longitude": 95.907955,
+    "nama": "SPPG Pidie Grong-grong Grong-grong"
+  },
+  {
+    "id": "5802E46F180000BE",
+    "latitude": 5.338604,
+    "longitude": 95.927102,
+    "nama": "SPPG Pidie Indrajaya Blang Garot"
+  },
+  {
+    "id": "5802E46F180000BF",
+    "latitude": 5.316454,
+    "longitude": 95.9978,
+    "nama": "SPPG Pidie Kembang Tanjong Geuleumpang"
+  },
+  {
+    "id": "5802E46F180000C0",
+    "latitude": 5.377891,
+    "longitude": 95.970039,
+    "nama": "SPPG Pidie Kota Sigli Blang Paseh"
+  },
+  {
+    "id": "5802E46F180000C1",
+    "latitude": 5.288126,
+    "longitude": 95.968718,
+    "nama": "SPPG Pidie Mutiara Blang Lileue"
+  },
+  {
+    "id": "5802E46F180000C2",
+    "latitude": 5.288126,
+    "longitude": 95.968718,
+    "nama": "SPPG Pidie Mutiara Blang Lileue"
+  },
+  {
+    "id": "5802E46F180000C3",
+    "latitude": 5.288126,
+    "longitude": 95.968718,
+    "nama": "SPPG Pidie Mutiara Blang Lileue"
+  },
+  {
+    "id": "5802E46F180000C4",
+    "latitude": 5.285118,
+    "longitude": 96.011024,
+    "nama": "SPPG Pidie Mutiara Timur Alue Adan"
+  },
+  {
+    "id": "5802E46F180000C5",
+    "latitude": 5.285118,
+    "longitude": 96.011024,
+    "nama": "SPPG Pidie Mutiara Timur Alue Adan"
+  },
+  {
+    "id": "5802E46F180000C6",
+    "latitude": 5.261927,
+    "longitude": 95.989867,
+    "nama": "SPPG Pidie Mutiara Timur Mee Tanjong Usi"
+  },
+  {
+    "id": "5802E46F180000C7",
+    "latitude": 5.367629,
+    "longitude": 95.954182,
+    "nama": "SPPG Pidie Pidie Cot Teungoh"
+  },
+  {
+    "id": "5802E46F180000C8",
+    "latitude": 5.255385,
+    "longitude": 96.061962,
+    "nama": "SPPG Pidie Jaya Bandar Baru Keude Lueng Putu"
+  },
+  {
+    "id": "5802E46F190000C9",
+    "latitude": 5.255385,
+    "longitude": 96.061962,
+    "nama": "SPPG Pidie Jaya Bandar Baru Keude Lueng Putu"
+  },
+  {
+    "id": "5802E46F190000CA",
+    "latitude": 5.18339,
+    "longitude": 96.321277,
+    "nama": "SPPG Pidie Jaya Bandar Dua Meuko Buloh"
+  },
+  {
+    "id": "5802E46F190000CB",
+    "latitude": 5.202914,
+    "longitude": 96.314632,
+    "nama": "SPPG Pidie Jaya Bandar Dua Ulee Gle"
+  },
+  {
+    "id": "5802E46F190000CC",
+    "latitude": 5.202914,
+    "longitude": 96.314632,
+    "nama": "SPPG Pidie Jaya Bandar Dua Ulee Gle"
+  },
+  {
+    "id": "5802E46F190000CD",
+    "latitude": 2.713009,
+    "longitude": 96.05733,
+    "nama": "SPPG Simeulue Simeulue Barat Layabaung"
+  },
+  {
+    "id": "5802E46F190000CE",
+    "latitude": 2.592605,
+    "longitude": 95.927762,
+    "nama": "SPPG Simeulue Simeulue Cut Latak Ayah"
+  },
+  {
+    "id": "5802E46F190000CF",
+    "latitude": 2.554194,
+    "longitude": 96.226976,
+    "nama": "SPPG Simeulue Simeulue Timur Air Pinang"
+  },
+  {
+    "id": "5802E46F190000D0",
+    "latitude": 2.492069,
+    "longitude": 96.346537,
+    "nama": "SPPG Simeulue Simeulue Timur Lugu"
+  },
+  {
+    "id": "5802E46F190000D1",
+    "latitude": 2.492069,
+    "longitude": 96.346537,
+    "nama": "SPPG Simeulue Simeulue Timur Lugu"
+  },
+  {
+    "id": "syz2Kka_APo",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "id": "5802E75736968A05",
+    "latitude": 2.4370786,
+    "longitude": 96.3767139,
+    "nama": "Lapas Kelas III Sinabang (Kemenkumham)",
+    "deskripsi": "NAMA LAPAS\nCabang Rutan Sinabang\nNO\n8\nPETA SEKOLAH\nhttps://www.google.com/maps/d/u/0/viewer?mid=1_NjhSWooUGH7GJaKA1xAYLZm3ESWfmk&femb=1&ll=2.6629029695898416%2C96.06197628571&z=10\nDAFTAR SEKOLAH\nhttps://docs.google.com/spreadsheets/d/e/2PACX-1vQsrR-mj0XWGCUZ-INj6fxXMCLcSTc9rUoQ8gdvQa7i7n089ENMeAlNlK-sJGDbiCDCzWKuCboDSyjg/pubhtml?gid=12884822&single=true\nPROVINSI\nACEH\nALAMAT\nJl. Pahlawan No. 180 Sinabang\nALAMAT PLUS\nCabang Rutan Sinabang,Jl. Pahlawan No. 180 Sinabang"
+  }
+]
