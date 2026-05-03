@@ -1,32 +1,12 @@
-# DE-Merge-Aristu
+# DE-Pipeline
 
+# Data Crawling Pipeline with Kafka, Airflow, and PostgreSQL
 
+## 📌 Project Overview
 
-## Getting started
+This project implements a **data pipeline architecture** for web crawling using **Apache Airflow** for scheduling, **Apache Kafka** as a message broker, and **PostgreSQL** as the final storage/database.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin http://git.blackeye.id/aristu/de-merge-aristu.git
-git branch -M master
-git push -uf origin master
-```
-
-# Data Pipeline Crawling dengan Kafka, Airflow, dan PostgreSQL
-
-## 📌 Deskripsi Project
-
-Project ini merupakan implementasi **data pipeline** untuk proses crawling data secara terjadwal menggunakan **Apache Airflow**, pengiriman data hasil crawling ke **Apache Kafka** sebagai message broker, kemudian melakukan ingest data ke dalam **PostgreSQL** sebagai data warehouse/storage.
-
-Pipeline ini dirancang agar scalable, asynchronous, dan mudah dikembangkan untuk kebutuhan data engineering maupun data analytics.
+The pipeline is designed to be scalable, asynchronous, and easy to extend for data engineering and analytics purposes.
 
 ---
 
@@ -184,7 +164,7 @@ CREATE TABLE crawling_data (
 ### Clone Repository
 
 ```bash
-git clone https://github.com/username/project-data-pipeline.git
+git clone https://github.com/aristuchahya/DataPipeline.git
 
 cd project-data-pipeline
 ```
@@ -194,6 +174,7 @@ cd project-data-pipeline
 ### Start Docker Services
 
 ```bash
+sudo docker build -t .
 sudo docker-compose up -d
 ```
 ---
